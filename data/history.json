@@ -1,6 +1,254 @@
 {
   "articles": [
     {
+      "authors": [
+        "cwbuilds"
+      ],
+      "canonical_url": "https://pippin.chat",
+      "cluster_sources": [
+        "Hacker News"
+      ],
+      "description": "Hacker News discussion",
+      "event_cluster_id": "e9cdf64c96a0",
+      "fetched_at": "2026-11-28T18:24:07Z",
+      "id": "hn-50680411",
+      "image_url": "",
+      "is_breaking": false,
+      "is_long_read": false,
+      "is_must_read": false,
+      "published_at": "2026-11-28T18:17:58Z",
+      "research_track": "",
+      "score": 14,
+      "score_reasons": [
+        "medium source",
+        "published within 6 hours",
+        "technical relevance: agent",
+        "startup/product signal: Show HN"
+      ],
+      "section": "startup_product",
+      "source_category": "community",
+      "source_id": "hacker_news",
+      "source_name": "Hacker News",
+      "title": "Show HN: Pippin – Message your agents from any device",
+      "url": "https://pippin.chat"
+    },
+    {
+      "authors": [
+        "thm"
+      ],
+      "canonical_url": "https://www.ft.com/content/c9de05b8-0916-436a-87fc-40337067b0d2",
+      "cluster_sources": [
+        "Hacker News"
+      ],
+      "description": "Hacker News discussion",
+      "event_cluster_id": "2f41a542f4ef",
+      "fetched_at": "2026-11-28T18:24:07Z",
+      "id": "hn-50680342",
+      "image_url": "",
+      "is_breaking": false,
+      "is_long_read": false,
+      "is_must_read": false,
+      "published_at": "2026-11-28T18:11:35Z",
+      "research_track": "",
+      "score": 12,
+      "score_reasons": [
+        "medium source",
+        "published within 6 hours",
+        "technical relevance: agent"
+      ],
+      "section": "ai_engineering",
+      "source_category": "community",
+      "source_id": "hacker_news",
+      "source_name": "Hacker News",
+      "title": "AI agents are coming for big business",
+      "url": "https://www.ft.com/content/c9de05b8-0916-436a-87fc-40337067b0d2"
+    },
+    {
+      "authors": [
+        "holosticwave"
+      ],
+      "canonical_url": "https://news.ycombinator.com/item?id=50680216",
+      "cluster_sources": [
+        "Hacker News"
+      ],
+      "description": "Hacker News discussion",
+      "event_cluster_id": "2e9c2214c719",
+      "fetched_at": "2026-11-28T18:24:07Z",
+      "id": "hn-50680216",
+      "image_url": "",
+      "is_breaking": false,
+      "is_long_read": false,
+      "is_must_read": false,
+      "published_at": "2026-11-28T17:57:57Z",
+      "research_track": "",
+      "score": 14,
+      "score_reasons": [
+        "medium source",
+        "published within 6 hours",
+        "major-event keyword: open source",
+        "startup/product signal: open source"
+      ],
+      "section": "ai_engineering",
+      "source_category": "community",
+      "source_id": "hacker_news",
+      "source_name": "Hacker News",
+      "title": "Tuffcode open source harness remembers what you do – Memory and Council",
+      "url": "https://news.ycombinator.com/item?id=50680216"
+    },
+    {
+      "authors": [
+        "floitsch"
+      ],
+      "canonical_url": "https://cs.stanford.edu/~knuth/moratorium.html",
+      "cluster_sources": [
+        "Hacker News"
+      ],
+      "description": "Hacker News discussion",
+      "event_cluster_id": "0911cae9dbb8",
+      "fetched_at": "2026-11-28T18:24:07Z",
+      "id": "hn-50680168",
+      "image_url": "",
+      "is_breaking": false,
+      "is_long_read": false,
+      "is_must_read": false,
+      "published_at": "2026-11-28T17:53:02Z",
+      "research_track": "",
+      "score": 9,
+      "score_reasons": [
+        "medium source",
+        "published within 6 hours"
+      ],
+      "section": "ai_engineering",
+      "source_category": "community",
+      "source_id": "hacker_news",
+      "source_name": "Hacker News",
+      "title": "Donald Knuth suspends error bounties due to an influx of AI-generated reports",
+      "url": "https://cs.stanford.edu/~knuth/moratorium.html"
+    },
+    {
+      "authors": [
+        "Anthony Ha"
+      ],
+      "canonical_url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors",
+      "cluster_sources": [
+        "TechCrunch AI"
+      ],
+      "description": "After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own.",
+      "event_cluster_id": "7c875fdd7738",
+      "fetched_at": "2026-11-28T18:24:07Z",
+      "id": "7c875fdd7738d5e8023f",
+      "image_url": "",
+      "is_breaking": false,
+      "is_long_read": false,
+      "is_must_read": false,
+      "published_at": "2026-11-28T17:46:47Z",
+      "research_track": "",
+      "score": 12,
+      "score_reasons": [
+        "high source",
+        "published within 6 hours"
+      ],
+      "section": "ai_engineering",
+      "source_category": "industry",
+      "source_id": "techcrunch_ai",
+      "source_name": "TechCrunch AI",
+      "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
+      "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors"
+    },
+    {
+      "authors": [],
+      "canonical_url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations",
+      "cluster_sources": [
+        "Simon Willison"
+      ],
+      "description": "An interesting trend in frontier LLMs released in the second half of 2026 is that they tend to be much better at visual reasoning and creative \"design\" than their predecessors. If you ask these text-output models to create a 2D image (or...",
+      "event_cluster_id": "e9d4642a1f7c",
+      "fetched_at": "2026-11-28T18:24:07Z",
+      "id": "e9d4642a1f7c3555a5a6",
+      "image_url": "https://static.simonwillison.net/static/2026/kakapo-poster-neon.webp",
+      "is_breaking": true,
+      "is_long_read": false,
+      "is_must_read": true,
+      "published_at": "2026-11-28T17:45:40Z",
+      "research_track": "",
+      "score": 20,
+      "score_reasons": [
+        "critical source",
+        "published within 6 hours",
+        "major-event keyword: release, released, model",
+        "technical relevance: reasoning"
+      ],
+      "section": "ai_engineering",
+      "source_category": "engineering",
+      "source_id": "simon_willison",
+      "source_name": "Simon Willison",
+      "title": "Code-driven AI illustrations are more useful than images from dedicated image models",
+      "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations"
+    },
+    {
+      "authors": [
+        "tosh"
+      ],
+      "canonical_url": "https://twitter.com/TimSweeneyEpic/status/2126682647862862063",
+      "cluster_sources": [
+        "Hacker News"
+      ],
+      "description": "Hacker News discussion",
+      "event_cluster_id": "ccbba792834f",
+      "fetched_at": "2026-11-28T18:24:07Z",
+      "id": "hn-50678901",
+      "image_url": "",
+      "is_breaking": false,
+      "is_long_read": false,
+      "is_must_read": false,
+      "published_at": "2026-11-28T15:55:54Z",
+      "research_track": "",
+      "score": 12,
+      "score_reasons": [
+        "medium source",
+        "published within 6 hours",
+        "major-event keyword: model"
+      ],
+      "section": "ai_engineering",
+      "source_category": "community",
+      "source_id": "hacker_news",
+      "source_name": "Hacker News",
+      "title": "Silently degrading the model's capabilities IS sabotage",
+      "url": "https://twitter.com/TimSweeneyEpic/status/2126682647862862063"
+    },
+    {
+      "authors": [
+        "Kate Park"
+      ],
+      "canonical_url": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security",
+      "cluster_sources": [
+        "TechCrunch AI"
+      ],
+      "description": "Sakana AI aims to strengthen Japan’s industrial competitiveness with homegrown AI models.",
+      "event_cluster_id": "3b601806e50e",
+      "fetched_at": "2026-11-28T18:24:07Z",
+      "id": "3b601806e50ea4100b90",
+      "image_url": "",
+      "is_breaking": true,
+      "is_long_read": false,
+      "is_must_read": true,
+      "published_at": "2026-11-28T14:00:00Z",
+      "research_track": "",
+      "score": 20,
+      "score_reasons": [
+        "high source",
+        "published within 6 hours",
+        "major-event keyword: model, security",
+        "research relevance: PET"
+      ],
+      "section": "ai_engineering",
+      "source_category": "industry",
+      "source_id": "techcrunch_ai",
+      "source_name": "TechCrunch AI",
+      "title": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
+      "url": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security"
+    },
+    {
       "also_covered_by": [],
       "authors": [
         "simonpure"
@@ -125,6 +373,7 @@
       "url": "https://github.com/AlexJoom/herdr-space-groups"
     },
     {
+      "also_covered_by": [],
       "authors": [
         "homarp"
       ],
@@ -156,6 +405,7 @@
       "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face"
     },
     {
+      "also_covered_by": [],
       "authors": [
         "nathan_f77"
       ],
@@ -541,7 +791,7 @@
       ],
       "description": "A frontier lab can pay more for training data it gets to keep exclusive, or take a discount on data another lab can buy too. At AI Engineer CODE, G2i founder Gabe Greenberg tells swyx how labs make that decision, how small pilot orders...",
       "event_cluster_id": "bf74e6c19e53",
-      "fetched_at": "2026-11-28T13:29:39Z",
+      "fetched_at": "2026-11-28T18:24:07Z",
       "id": "bf74e6c19e53c3fdc447",
       "image_url": "https://i.ytimg.com/vi/lCtMq8jegvo/maxresdefault.jpg",
       "is_breaking": false,
@@ -19316,292 +19566,7 @@
       "source_name": "arXiv - Multimodal and Foundation Models",
       "title": "How VLMs Plan What's Next",
       "url": "https://arxiv.org/abs/2611.21600v1"
-    },
-    {
-      "also_covered_by": [],
-      "authors": [
-        "Blas Eugenio Vicco Zarate",
-        "Miguel Hernán Vicco"
-      ],
-      "canonical_url": "https://arxiv.org/abs/2611.21598v1",
-      "cluster_sources": [
-        "arXiv - Multimodal and Foundation Models"
-      ],
-      "description": "Continual reinforcement learning requires adaptation to changing conditions while preserving performance under previously encountered dynamics. It was investigated whether specialists generated by evolutionary search can provide a...",
-      "event_cluster_id": "dd0f3dbe278d",
-      "fetched_at": "2026-11-17T13:46:07Z",
-      "id": "dd0f3dbe278d62fc277a",
-      "image_url": "",
-      "is_breaking": false,
-      "is_long_read": false,
-      "is_must_read": false,
-      "published_at": "2026-11-16T18:58:20Z",
-      "research_track": "multimodal_foundation",
-      "score": 11,
-      "score_reasons": [
-        "medium source",
-        "published within 24 hours",
-        "technical relevance: agent, serving"
-      ],
-      "section": "multimodal_foundation",
-      "source_category": "research",
-      "source_id": "arxiv_multimodal",
-      "source_name": "arXiv - Multimodal and Foundation Models",
-      "title": "Mitigating Catastrophic Forgetting with Physics-Indexed Specialist Memory: the Evolutionary Neuroplastic Agent",
-      "url": "https://arxiv.org/abs/2611.21598v1"
-    },
-    {
-      "also_covered_by": [],
-      "authors": [
-        "Junhan Sun",
-        "Yigui Feng",
-        "Mingzhe Liu",
-        "Haoyan Xu",
-        "Lei Ye",
-        "Ziqi Han",
-        "Hanru Bai",
-        "Yanzhao Zhang"
-      ],
-      "canonical_url": "https://arxiv.org/abs/2611.21596v1",
-      "cluster_sources": [
-        "arXiv - Multimodal and Foundation Models"
-      ],
-      "description": "In Joint-Embedding Predictive Architectures (JEPAs), a well-constrained projector output does not by itself prevent representation collapse. We find that, from initialization, the encoder representation is dominated by a component shared...",
-      "event_cluster_id": "87dd6d60d295",
-      "fetched_at": "2026-11-17T13:46:07Z",
-      "id": "87dd6d60d2954bd8fc7c",
-      "image_url": "",
-      "is_breaking": false,
-      "is_long_read": false,
-      "is_must_read": false,
-      "published_at": "2026-11-16T18:58:03Z",
-      "research_track": "multimodal_foundation",
-      "score": 8,
-      "score_reasons": [
-        "medium source",
-        "published within 24 hours"
-      ],
-      "section": "multimodal_foundation",
-      "source_category": "research",
-      "source_id": "arxiv_multimodal",
-      "source_name": "arXiv - Multimodal and Foundation Models",
-      "title": "SADL: On the Demand-Supply Geometry of Representation Collapse",
-      "url": "https://arxiv.org/abs/2611.21596v1"
-    },
-    {
-      "also_covered_by": [],
-      "authors": [
-        "Zeynab Anbiaee",
-        "Sajjad Dadkhah",
-        "Ali A. Ghorbani"
-      ],
-      "canonical_url": "https://arxiv.org/abs/2611.21577v1",
-      "cluster_sources": [
-        "arXiv - Multimodal and Foundation Models"
-      ],
-      "description": "Large language model (LLM) applications increasingly act as agents that select and invoke external tools. The Model Context Protocol (MCP) standardizes this interaction by allowing clients to compose tools advertised by multiple servers....",
-      "event_cluster_id": "375d85edd1a8",
-      "fetched_at": "2026-11-17T13:46:07Z",
-      "id": "375d85edd1a82e94c191",
-      "image_url": "",
-      "is_breaking": false,
-      "is_long_read": false,
-      "is_must_read": false,
-      "published_at": "2026-11-16T18:49:37Z",
-      "research_track": "multimodal_foundation",
-      "score": 14,
-      "score_reasons": [
-        "medium source",
-        "published within 24 hours",
-        "major-event keyword: model",
-        "technical relevance: agent"
-      ],
-      "section": "multimodal_foundation",
-      "source_category": "research",
-      "source_id": "arxiv_multimodal",
-      "source_name": "arXiv - Multimodal and Foundation Models",
-      "title": "When Tool Names Are Not Identities: Measuring Provider Misbinding in MCP-Based AI Agents",
-      "url": "https://arxiv.org/abs/2611.21577v1"
-    },
-    {
-      "also_covered_by": [],
-      "authors": [
-        "Lars Chen",
-        "Valentino F. Foit",
-        "Dorry Segev",
-        "Michal Mankowski"
-      ],
-      "canonical_url": "https://arxiv.org/abs/2611.21565v1",
-      "cluster_sources": [
-        "arXiv - Multimodal and Foundation Models"
-      ],
-      "description": "Test-time augmentation (TTA) aggregates model predictions across multiple transformed views of an input during inference. Because histology images lack a canonical orientation, $D_4$ TTA---pooling across the 8 rotations and reflections...",
-      "event_cluster_id": "1798f2fcfed1",
-      "fetched_at": "2026-11-17T13:46:07Z",
-      "id": "1798f2fcfed1b54d3f32",
-      "image_url": "",
-      "is_breaking": false,
-      "is_long_read": false,
-      "is_must_read": false,
-      "published_at": "2026-11-16T18:41:01Z",
-      "research_track": "multimodal_foundation",
-      "score": 14,
-      "score_reasons": [
-        "medium source",
-        "published within 24 hours",
-        "major-event keyword: model, inference",
-        "technical relevance: foundation model, inference"
-      ],
-      "section": "multimodal_foundation",
-      "source_category": "research",
-      "source_id": "arxiv_multimodal",
-      "source_name": "arXiv - Multimodal and Foundation Models",
-      "title": "When Do Histology Foundation Models Need Geometric Test-Time Augmentation?",
-      "url": "https://arxiv.org/abs/2611.21565v1"
-    },
-    {
-      "also_covered_by": [],
-      "authors": [
-        "Yu-Hsuan Ho",
-        "Yiming Xiao",
-        "Hao-En Lai",
-        "Ali Mostafavi",
-        "Samuel D. Brody"
-      ],
-      "canonical_url": "https://arxiv.org/abs/2611.21563v1",
-      "cluster_sources": [
-        "arXiv - Multimodal and Foundation Models"
-      ],
-      "description": "Structure-level wildfire vulnerability assessment is critical for reducing losses in wildland-urban interface communities, yet existing methods often fail to combine parcel-scale ignition pathways with community-scale geographic...",
-      "event_cluster_id": "01d7f18fc801",
-      "fetched_at": "2026-11-17T13:46:07Z",
-      "id": "01d7f18fc80196026418",
-      "image_url": "",
-      "is_breaking": false,
-      "is_long_read": false,
-      "is_must_read": false,
-      "published_at": "2026-11-16T18:40:49Z",
-      "research_track": "multimodal_foundation",
-      "score": 11,
-      "score_reasons": [
-        "medium source",
-        "published within 24 hours",
-        "technical relevance: multimodal"
-      ],
-      "section": "multimodal_foundation",
-      "source_category": "research",
-      "source_id": "arxiv_multimodal",
-      "source_name": "arXiv - Multimodal and Foundation Models",
-      "title": "Wildfire-SSR: Geolocation-Aware Multimodal Fusion for Structure-Level Wildfire Risk Assessment",
-      "url": "https://arxiv.org/abs/2611.21563v1"
-    },
-    {
-      "also_covered_by": [],
-      "authors": [
-        "Korede R. Bishi",
-        "Dominic Okonkwo",
-        "Adetayo Okunoye"
-      ],
-      "canonical_url": "https://arxiv.org/abs/2611.21562v1",
-      "cluster_sources": [
-        "arXiv - Multimodal and Foundation Models"
-      ],
-      "description": "Zero-shot time-series foundation models (TSFMs) have become attractive alternatives to task-specific models because they handle diverse downstream tasks, including anomaly detection and forecasting, without per-series training. However,...",
-      "event_cluster_id": "4f56a0dca15d",
-      "fetched_at": "2026-11-17T13:46:07Z",
-      "id": "4f56a0dca15d805d7f86",
-      "image_url": "",
-      "is_breaking": false,
-      "is_long_read": false,
-      "is_must_read": false,
-      "published_at": "2026-11-16T18:40:35Z",
-      "research_track": "multimodal_foundation",
-      "score": 14,
-      "score_reasons": [
-        "medium source",
-        "published within 24 hours",
-        "major-event keyword: model, training",
-        "technical relevance: foundation model"
-      ],
-      "section": "multimodal_foundation",
-      "source_category": "research",
-      "source_id": "arxiv_multimodal",
-      "source_name": "arXiv - Multimodal and Foundation Models",
-      "title": "Severe but Harmless: Stress-Testing Shift Severity for Frozen Time-Series Forecasters",
-      "url": "https://arxiv.org/abs/2611.21562v1"
-    },
-    {
-      "also_covered_by": [],
-      "authors": [
-        "James O'Donnell"
-      ],
-      "canonical_url": "https://www.technologyreview.com/2026/11/16/1148624/the-open-source-movement-wants-jensen-huang-back",
-      "cluster_sources": [
-        "MIT Technology Review - Artificial Intelligence"
-      ],
-      "description": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. On Friday, a petition to reinstate Jensen Huang as CEO of Nvidia began circulating on social media,...",
-      "event_cluster_id": "078c70bccadd",
-      "fetched_at": "2026-11-16T20:39:09Z",
-      "id": "078c70bccadd2823d01a",
-      "image_url": "",
-      "is_breaking": true,
-      "is_long_read": true,
-      "is_must_read": true,
-      "published_at": "2026-11-16T18:38:47Z",
-      "research_track": "",
-      "score": 20,
-      "score_reasons": [
-        "high source",
-        "published within 6 hours",
-        "major-event keyword: open-source",
-        "research relevance: PET"
-      ],
-      "section": "business_policy",
-      "source_category": "analysis",
-      "source_id": "mit_tr_ai",
-      "source_name": "MIT Technology Review - Artificial Intelligence",
-      "title": "The open-source movement wants Jensen Huang back",
-      "url": "https://www.technologyreview.com/2026/11/16/1148624/the-open-source-movement-wants-jensen-huang-back"
-    },
-    {
-      "also_covered_by": [],
-      "authors": [
-        "Kanchana Ranasinghe",
-        "Honglu Zhou",
-        "Dominick Reilly",
-        "Le Xue",
-        "Shusheng Yang",
-        "Juan Carlos Niebles",
-        "Silvio Savarese",
-        "Ran Xu"
-      ],
-      "canonical_url": "https://arxiv.org/abs/2611.21553v1",
-      "cluster_sources": [
-        "arXiv - Multimodal and Foundation Models"
-      ],
-      "description": "Streaming video understanding is becoming increasingly important for real-world interactive systems. Such systems must be proactive for natural and useful human interaction: they should respond as soon as sufficient evidence becomes...",
-      "event_cluster_id": "3d7f53357d59",
-      "fetched_at": "2026-11-17T13:46:07Z",
-      "id": "3d7f53357d593732ed51",
-      "image_url": "",
-      "is_breaking": false,
-      "is_long_read": false,
-      "is_must_read": false,
-      "published_at": "2026-11-16T18:33:47Z",
-      "research_track": "multimodal_foundation",
-      "score": 11,
-      "score_reasons": [
-        "medium source",
-        "published within 24 hours",
-        "technical relevance: agent"
-      ],
-      "section": "multimodal_foundation",
-      "source_category": "research",
-      "source_id": "arxiv_multimodal",
-      "source_name": "arXiv - Multimodal and Foundation Models",
-      "title": "BLIP-Live: Balancing Timeliness & Firing Precision in Proactive Streaming Video Agents",
-      "url": "https://arxiv.org/abs/2611.21553v1"
     }
   ],
-  "generated_at": "2026-11-28T13:29:39Z"
+  "generated_at": "2026-11-28T18:24:07Z"
 }

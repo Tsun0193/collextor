@@ -1,6 +1,102 @@
 {
   "articles": [
     {
+      "authors": [],
+      "canonical_url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations",
+      "cluster_sources": [
+        "Simon Willison"
+      ],
+      "description": "An interesting trend in frontier LLMs released in the second half of 2026 is that they tend to be much better at visual reasoning and creative \"design\" than their predecessors. If you ask these text-output models to create a 2D image (or...",
+      "event_cluster_id": "e9d4642a1f7c",
+      "fetched_at": "2026-11-28T18:24:07Z",
+      "id": "e9d4642a1f7c3555a5a6",
+      "image_url": "https://static.simonwillison.net/static/2026/kakapo-poster-neon.webp",
+      "is_breaking": true,
+      "is_long_read": false,
+      "is_must_read": true,
+      "published_at": "2026-11-28T17:45:40Z",
+      "research_track": "",
+      "score": 20,
+      "score_reasons": [
+        "critical source",
+        "published within 6 hours",
+        "major-event keyword: release, released, model",
+        "technical relevance: reasoning"
+      ],
+      "section": "ai_engineering",
+      "source_category": "engineering",
+      "source_id": "simon_willison",
+      "source_name": "Simon Willison",
+      "title": "Code-driven AI illustrations are more useful than images from dedicated image models",
+      "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations"
+    },
+    {
+      "authors": [
+        "Kate Park"
+      ],
+      "canonical_url": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security",
+      "cluster_sources": [
+        "TechCrunch AI"
+      ],
+      "description": "Sakana AI aims to strengthen Japan’s industrial competitiveness with homegrown AI models.",
+      "event_cluster_id": "3b601806e50e",
+      "fetched_at": "2026-11-28T18:24:07Z",
+      "id": "3b601806e50ea4100b90",
+      "image_url": "",
+      "is_breaking": true,
+      "is_long_read": false,
+      "is_must_read": true,
+      "published_at": "2026-11-28T14:00:00Z",
+      "research_track": "",
+      "score": 20,
+      "score_reasons": [
+        "high source",
+        "published within 6 hours",
+        "major-event keyword: model, security",
+        "research relevance: PET"
+      ],
+      "section": "ai_engineering",
+      "source_category": "industry",
+      "source_id": "techcrunch_ai",
+      "source_name": "TechCrunch AI",
+      "title": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
+      "url": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security"
+    },
+    {
+      "also_covered_by": [],
+      "authors": [
+        "Sarah Perez"
+      ],
+      "canonical_url": "https://techcrunch.com/2026/11/23/anthropic-launches-claude-ship-letting-ai-agents-review-fix-and-approve-code-changes",
+      "cluster_sources": [
+        "TechCrunch AI"
+      ],
+      "description": "As AI-generated code piles up, Anthropic's new developer tools aim to eliminate another bottleneck by letting agents handle routine approvals.",
+      "event_cluster_id": "5e2478fb7557",
+      "fetched_at": "2026-11-23T22:12:01Z",
+      "id": "5e2478fb7557e8d39a7d",
+      "image_url": "",
+      "is_breaking": true,
+      "is_long_read": false,
+      "is_must_read": true,
+      "published_at": "2026-11-23T22:05:50Z",
+      "research_track": "",
+      "score": 20,
+      "score_reasons": [
+        "high source",
+        "published within 6 hours",
+        "major-event keyword: launch",
+        "technical relevance: agent",
+        "startup/product signal: launches, developer tool"
+      ],
+      "section": "startup_product",
+      "source_category": "industry",
+      "source_id": "techcrunch_ai",
+      "source_name": "TechCrunch AI",
+      "title": "Anthropic launches Claude Ship, letting AI agents review, fix, and approve code changes",
+      "url": "https://techcrunch.com/2026/11/23/anthropic-launches-claude-ship-letting-ai-agents-review-fix-and-approve-code-changes"
+    },
+    {
       "also_covered_by": [],
       "authors": [
         "Basil Chatha"
@@ -112,6 +208,39 @@
       "url": "https://arxiv.org/abs/2611.33836v1"
     },
     {
+      "authors": [
+        "frenchsalmon"
+      ],
+      "canonical_url": "https://www.vybe.build/competitor-analysis",
+      "cluster_sources": [
+        "Hacker News"
+      ],
+      "description": "Hacker News discussion",
+      "event_cluster_id": "021e0259ea85",
+      "fetched_at": "2026-11-24T20:50:35Z",
+      "id": "hn-50632891",
+      "image_url": "",
+      "is_breaking": true,
+      "is_long_read": false,
+      "is_must_read": true,
+      "published_at": "2026-11-24T19:04:23Z",
+      "research_track": "",
+      "score": 19,
+      "score_reasons": [
+        "medium source",
+        "published within 6 hours",
+        "research relevance: PET",
+        "technical relevance: agent",
+        "startup/product signal: Show HN"
+      ],
+      "section": "startup_product",
+      "source_category": "community",
+      "source_id": "hacker_news",
+      "source_name": "Hacker News",
+      "title": "Show HN: Competitive Intel analysis from 20-skill agent pipeline",
+      "url": "https://www.vybe.build/competitor-analysis"
+    },
+    {
       "also_covered_by": [],
       "authors": [
         "Iman Marivani",
@@ -147,37 +276,6 @@
       "source_name": "arXiv - Medical AI and Neuroimaging",
       "title": "CSC-Mamba: Bridging multimodal convolutional sparse coding and state space models for multi-contrast MRI super-resolution",
       "url": "https://arxiv.org/abs/2611.32144v1"
-    },
-    {
-      "also_covered_by": [],
-      "authors": [],
-      "canonical_url": "https://huggingface.co/blog/nvidia/building-on-nemotron-35-parse-open-data-fine-tunin",
-      "cluster_sources": [
-        "Hugging Face Blog"
-      ],
-      "description": "",
-      "event_cluster_id": "3d2697b636d7",
-      "fetched_at": "2026-11-26T05:23:04Z",
-      "id": "3d2697b636d74b834fc0",
-      "image_url": "",
-      "is_breaking": true,
-      "is_long_read": false,
-      "is_must_read": true,
-      "published_at": "2026-11-26T05:05:36Z",
-      "research_track": "",
-      "score": 18,
-      "score_reasons": [
-        "high source",
-        "published within 6 hours",
-        "major-event keyword: inference",
-        "technical relevance: inference"
-      ],
-      "section": "ai_engineering",
-      "source_category": "engineering",
-      "source_id": "huggingface_blog",
-      "source_name": "Hugging Face Blog",
-      "title": "Building on Nemotron 3.5 Parse: Open Data, Fine-Tuning, and Faster Inference",
-      "url": "https://huggingface.co/blog/nvidia/building-on-nemotron-35-parse-open-data-fine-tunin"
     },
     {
       "also_covered_by": [],
@@ -281,71 +379,6 @@
     {
       "also_covered_by": [],
       "authors": [
-        "Amanda Silberling"
-      ],
-      "canonical_url": "https://techcrunch.com/2026/11/26/as-anthropic-ipos-grand-theft-auto-vi-proves-why-efficiency-isnt-a-virtue",
-      "cluster_sources": [
-        "TechCrunch AI"
-      ],
-      "description": "On the same day that Anthropic entered the public market, a painstakingly human video game became one of most successful entertainment launches of all time.",
-      "event_cluster_id": "7aa896c7cb49",
-      "fetched_at": "2026-11-26T19:47:18Z",
-      "id": "7aa896c7cb490e59f4cc",
-      "image_url": "",
-      "is_breaking": false,
-      "is_long_read": false,
-      "is_must_read": true,
-      "published_at": "2026-11-26T16:00:00Z",
-      "research_track": "",
-      "score": 17,
-      "score_reasons": [
-        "high source",
-        "published within 6 hours",
-        "major-event keyword: launch",
-        "startup/product signal: launches"
-      ],
-      "section": "startup_product",
-      "source_category": "industry",
-      "source_id": "techcrunch_ai",
-      "source_name": "TechCrunch AI",
-      "title": "Grand Theft Auto VI proves why efficiency isn’t a virtue",
-      "url": "https://techcrunch.com/2026/11/26/as-anthropic-ipos-grand-theft-auto-vi-proves-why-efficiency-isnt-a-virtue"
-    },
-    {
-      "authors": [
-        "peter_d_sherman"
-      ],
-      "canonical_url": "https://precisely.ai/explore",
-      "cluster_sources": [
-        "Hacker News"
-      ],
-      "description": "Hacker News discussion",
-      "event_cluster_id": "c0b3c5aee7ca",
-      "fetched_at": "2026-11-26T05:23:04Z",
-      "id": "hn-50651693",
-      "image_url": "",
-      "is_breaking": false,
-      "is_long_read": false,
-      "is_must_read": true,
-      "published_at": "2026-11-26T05:09:51Z",
-      "research_track": "",
-      "score": 17,
-      "score_reasons": [
-        "medium source",
-        "published within 6 hours",
-        "research relevance: PET",
-        "technical relevance: agent"
-      ],
-      "section": "ai_engineering",
-      "source_category": "community",
-      "source_id": "hacker_news",
-      "source_name": "Hacker News",
-      "title": "Precisely.ai Catalog – AI Studio Catalog of App, Agent, Skill and Server",
-      "url": "https://precisely.ai/explore"
-    },
-    {
-      "also_covered_by": [],
-      "authors": [
         "swyx .ai"
       ],
       "canonical_url": "https://latent.space/p/ainews-jensen-is-back-and-openai-shows-its-pretraining-curve-joined-by-microsoft",
@@ -387,7 +420,7 @@
       ],
       "description": "A frontier lab can pay more for training data it gets to keep exclusive, or take a discount on data another lab can buy too. At AI Engineer CODE, G2i founder Gabe Greenberg tells swyx how labs make that decision, how small pilot orders...",
       "event_cluster_id": "bf74e6c19e53",
-      "fetched_at": "2026-11-28T13:29:39Z",
+      "fetched_at": "2026-11-28T18:24:07Z",
       "id": "bf74e6c19e53c3fdc447",
       "image_url": "https://i.ytimg.com/vi/lCtMq8jegvo/maxresdefault.jpg",
       "is_breaking": false,
@@ -512,21 +545,21 @@
     },
     {
       "authors": [
-        "atzoumas"
+        "cwbuilds"
       ],
-      "canonical_url": "https://github.com/AlexJoom/herdr-space-groups",
+      "canonical_url": "https://pippin.chat",
       "cluster_sources": [
         "Hacker News"
       ],
       "description": "Hacker News discussion",
-      "event_cluster_id": "4e367c6dfa4c",
-      "fetched_at": "2026-11-28T13:29:39Z",
-      "id": "hn-50677230",
+      "event_cluster_id": "e9cdf64c96a0",
+      "fetched_at": "2026-11-28T18:24:07Z",
+      "id": "hn-50680411",
       "image_url": "",
       "is_breaking": false,
       "is_long_read": false,
       "is_must_read": false,
-      "published_at": "2026-11-28T13:07:58Z",
+      "published_at": "2026-11-28T18:17:58Z",
       "research_track": "",
       "score": 14,
       "score_reasons": [
@@ -539,40 +572,40 @@
       "source_category": "community",
       "source_id": "hacker_news",
       "source_name": "Hacker News",
-      "title": "Show HN: Space Groups – lists and pins for Herdr's sidebar of agent workspaces",
-      "url": "https://github.com/AlexJoom/herdr-space-groups"
+      "title": "Show HN: Pippin – Message your agents from any device",
+      "url": "https://pippin.chat"
     },
     {
       "authors": [
-        "nathan_f77"
+        "holosticwave"
       ],
-      "canonical_url": "https://fleetlayer.ai",
+      "canonical_url": "https://news.ycombinator.com/item?id=50680216",
       "cluster_sources": [
         "Hacker News"
       ],
       "description": "Hacker News discussion",
-      "event_cluster_id": "f840e500fe6f",
-      "fetched_at": "2026-11-28T13:29:39Z",
-      "id": "hn-50675831",
+      "event_cluster_id": "2e9c2214c719",
+      "fetched_at": "2026-11-28T18:24:07Z",
+      "id": "hn-50680216",
       "image_url": "",
       "is_breaking": false,
       "is_long_read": false,
       "is_must_read": false,
-      "published_at": "2026-11-28T08:37:09Z",
+      "published_at": "2026-11-28T17:57:57Z",
       "research_track": "",
       "score": 14,
       "score_reasons": [
         "medium source",
         "published within 6 hours",
-        "technical relevance: agent",
-        "startup/product signal: Show HN"
+        "major-event keyword: open source",
+        "startup/product signal: open source"
       ],
-      "section": "startup_product",
+      "section": "ai_engineering",
       "source_category": "community",
       "source_id": "hacker_news",
       "source_name": "Hacker News",
-      "title": "Show HN: Fleetlayer – Framework for running many AI agents on multiple machines",
-      "url": "https://fleetlayer.ai"
+      "title": "Tuffcode open source harness remembers what you do – Memory and Council",
+      "url": "https://news.ycombinator.com/item?id=50680216"
     },
     {
       "also_covered_by": [],
@@ -605,35 +638,6 @@
       "source_name": "TechCrunch AI",
       "title": "Nvidia hits pause on chip shipments to Southeast Asia",
       "url": "https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia"
-    },
-    {
-      "also_covered_by": [],
-      "authors": [],
-      "canonical_url": "https://simonwillison.net/2026/Nov/26/jack-despain-zhou",
-      "cluster_sources": [
-        "Simon Willison"
-      ],
-      "description": "Among the many already existing effects of AI has been a great de-individualization. I open a YouTube video, and I hear Claude. I sit in a conference presentation, and I hear Claude. I open my email inbox, and I find pitches and articles...",
-      "event_cluster_id": "dbe542754cd1",
-      "fetched_at": "2026-11-26T19:47:18Z",
-      "id": "dbe542754cd1612143a2",
-      "image_url": "",
-      "is_breaking": false,
-      "is_long_read": false,
-      "is_must_read": false,
-      "published_at": "2026-11-26T15:09:31Z",
-      "research_track": "",
-      "score": 14,
-      "score_reasons": [
-        "critical source",
-        "published within 6 hours"
-      ],
-      "section": "ai_engineering",
-      "source_category": "engineering",
-      "source_id": "simon_willison",
-      "source_name": "Simon Willison",
-      "title": "Quoting Jack Despain Zhou",
-      "url": "https://simonwillison.net/2026/Nov/26/jack-despain-zhou"
     },
     {
       "also_covered_by": [],
@@ -716,6 +720,36 @@
       "url": "https://arxiv.org/abs/2611.34935v1"
     },
     {
+      "authors": [
+        "Anthony Ha"
+      ],
+      "canonical_url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors",
+      "cluster_sources": [
+        "TechCrunch AI"
+      ],
+      "description": "After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own.",
+      "event_cluster_id": "7c875fdd7738",
+      "fetched_at": "2026-11-28T18:24:07Z",
+      "id": "7c875fdd7738d5e8023f",
+      "image_url": "",
+      "is_breaking": false,
+      "is_long_read": false,
+      "is_must_read": false,
+      "published_at": "2026-11-28T17:46:47Z",
+      "research_track": "",
+      "score": 12,
+      "score_reasons": [
+        "high source",
+        "published within 6 hours"
+      ],
+      "section": "ai_engineering",
+      "source_category": "industry",
+      "source_id": "techcrunch_ai",
+      "source_name": "TechCrunch AI",
+      "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
+      "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors"
+    },
+    {
       "also_covered_by": [],
       "authors": [],
       "canonical_url": "https://huggingface.co/blog/video-trainium3",
@@ -745,13 +779,13 @@
       "url": "https://huggingface.co/blog/video-trainium3"
     }
   ],
-  "date_label": "Saturday, November 28, 2026",
-  "generated_at": "2026-11-28T13:29:39Z",
+  "date_label": "Sunday, November 29, 2026",
+  "generated_at": "2026-11-28T18:24:07Z",
   "summary": {
-    "duplicates_removed": 1,
+    "duplicates_removed": 0,
     "failed_sources": 1,
-    "fetched_items": 201,
-    "retained_items": 22,
+    "fetched_items": 200,
+    "retained_items": 23,
     "successful_sources": 20
   },
   "timezone": "Asia/Bangkok"
