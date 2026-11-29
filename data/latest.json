@@ -1,6 +1,7 @@
 {
   "articles": [
     {
+      "also_covered_by": [],
       "authors": [],
       "canonical_url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations",
       "cluster_sources": [
@@ -31,6 +32,7 @@
       "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations"
     },
     {
+      "also_covered_by": [],
       "authors": [
         "Kate Park"
       ],
@@ -95,40 +97,6 @@
       "source_name": "TechCrunch AI",
       "title": "Anthropic launches Claude Ship, letting AI agents review, fix, and approve code changes",
       "url": "https://techcrunch.com/2026/11/23/anthropic-launches-claude-ship-letting-ai-agents-review-fix-and-approve-code-changes"
-    },
-    {
-      "also_covered_by": [],
-      "authors": [
-        "Basil Chatha"
-      ],
-      "canonical_url": "https://latent.space/p/how-clay-builds-gtm-agents-jeff-barg-head-of-ai",
-      "cluster_sources": [
-        "Latent Space"
-      ],
-      "description": "How $1,500 could qualify every company in the world, why customers hate the model selector, and how Clay is building go-to-market infrastructure for every agent",
-      "event_cluster_id": "5a4d59a63415",
-      "fetched_at": "2026-11-27T19:37:21Z",
-      "id": "5a4d59a63415e415d375",
-      "image_url": "https://i.ytimg.com/vi/qjPcaZf_plo/maxresdefault.jpg",
-      "is_breaking": false,
-      "is_long_read": true,
-      "is_must_read": true,
-      "published_at": "2026-11-26T23:02:48Z",
-      "research_track": "",
-      "score": 19,
-      "score_reasons": [
-        "high source",
-        "published within 24 hours",
-        "major-event keyword: model",
-        "technical relevance: agent",
-        "long-read source"
-      ],
-      "section": "ai_engineering",
-      "source_category": "long-read",
-      "source_id": "latent_space",
-      "source_name": "Latent Space",
-      "title": "How Clay Builds GTM Agents — Jeff Barg, Head of AI",
-      "url": "https://latent.space/p/how-clay-builds-gtm-agents-jeff-barg-head-of-ai"
     },
     {
       "also_covered_by": [],
@@ -311,6 +279,39 @@
       "url": "https://techcrunch.com/2026/11/24/why-a-crusoe-investor-is-betting-on-solar-and-batteries-to-power-future-ai-data-centers"
     },
     {
+      "authors": [
+        "webbrain-one"
+      ],
+      "canonical_url": "https://github.com/webbrain-one/webbrain",
+      "cluster_sources": [
+        "Hacker News"
+      ],
+      "description": "Hacker News discussion",
+      "event_cluster_id": "94823de199e2",
+      "fetched_at": "2026-11-29T03:54:21Z",
+      "id": "hn-50684551",
+      "image_url": "",
+      "is_breaking": false,
+      "is_long_read": false,
+      "is_must_read": true,
+      "published_at": "2026-11-29T02:52:45Z",
+      "research_track": "",
+      "score": 17,
+      "score_reasons": [
+        "medium source",
+        "published within 6 hours",
+        "major-event keyword: open-source",
+        "technical relevance: agent",
+        "startup/product signal: Show HN"
+      ],
+      "section": "startup_product",
+      "source_category": "community",
+      "source_id": "hacker_news",
+      "source_name": "Hacker News",
+      "title": "Show HN: WebBrain – Open-source browser agent for local LLMs (Ollama, llama.cpp)",
+      "url": "https://github.com/webbrain-one/webbrain"
+    },
+    {
       "also_covered_by": [],
       "authors": [
         "swyx .ai"
@@ -477,6 +478,38 @@
       "url": "https://arxiv.org/abs/2611.33133v1"
     },
     {
+      "authors": [
+        "wintercharm"
+      ],
+      "canonical_url": "https://twitter.com/WinterCharmVT/status/2126820958627664204",
+      "cluster_sources": [
+        "Hacker News"
+      ],
+      "description": "Hacker News discussion",
+      "event_cluster_id": "cd8ae8758915",
+      "fetched_at": "2026-11-29T03:54:21Z",
+      "id": "hn-50684592",
+      "image_url": "",
+      "is_breaking": false,
+      "is_long_read": false,
+      "is_must_read": false,
+      "published_at": "2026-11-29T03:00:42Z",
+      "research_track": "",
+      "score": 15,
+      "score_reasons": [
+        "medium source",
+        "published within 6 hours",
+        "major-event keyword: inference",
+        "technical relevance: inference"
+      ],
+      "section": "ai_engineering",
+      "source_category": "community",
+      "source_id": "hacker_news",
+      "source_name": "Hacker News",
+      "title": "Claude Sandbagged my Local Inference Kernels – An engineering breakdown",
+      "url": "https://twitter.com/WinterCharmVT/status/2126820958627664204"
+    },
+    {
       "also_covered_by": [
         "Google Research Blog"
       ],
@@ -544,100 +577,36 @@
       "url": "https://www.technologyreview.com/2026/11/25/1149836/data-centers-gas-power-plants"
     },
     {
-      "authors": [
-        "cwbuilds"
-      ],
-      "canonical_url": "https://pippin.chat",
-      "cluster_sources": [
-        "Hacker News"
-      ],
-      "description": "Hacker News discussion",
-      "event_cluster_id": "e9cdf64c96a0",
-      "fetched_at": "2026-11-28T18:24:07Z",
-      "id": "hn-50680411",
-      "image_url": "",
-      "is_breaking": false,
-      "is_long_read": false,
-      "is_must_read": false,
-      "published_at": "2026-11-28T18:17:58Z",
-      "research_track": "",
-      "score": 14,
-      "score_reasons": [
-        "medium source",
-        "published within 6 hours",
-        "technical relevance: agent",
-        "startup/product signal: Show HN"
-      ],
-      "section": "startup_product",
-      "source_category": "community",
-      "source_id": "hacker_news",
-      "source_name": "Hacker News",
-      "title": "Show HN: Pippin – Message your agents from any device",
-      "url": "https://pippin.chat"
-    },
-    {
-      "authors": [
-        "holosticwave"
-      ],
-      "canonical_url": "https://news.ycombinator.com/item?id=50680216",
-      "cluster_sources": [
-        "Hacker News"
-      ],
-      "description": "Hacker News discussion",
-      "event_cluster_id": "2e9c2214c719",
-      "fetched_at": "2026-11-28T18:24:07Z",
-      "id": "hn-50680216",
-      "image_url": "",
-      "is_breaking": false,
-      "is_long_read": false,
-      "is_must_read": false,
-      "published_at": "2026-11-28T17:57:57Z",
-      "research_track": "",
-      "score": 14,
-      "score_reasons": [
-        "medium source",
-        "published within 6 hours",
-        "major-event keyword: open source",
-        "startup/product signal: open source"
-      ],
-      "section": "ai_engineering",
-      "source_category": "community",
-      "source_id": "hacker_news",
-      "source_name": "Hacker News",
-      "title": "Tuffcode open source harness remembers what you do – Memory and Council",
-      "url": "https://news.ycombinator.com/item?id=50680216"
-    },
-    {
       "also_covered_by": [],
       "authors": [
-        "Connie Loizos"
+        "Theresa Loconsolo, Rebecca Bellan"
       ],
-      "canonical_url": "https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia",
+      "canonical_url": "https://techcrunch.com/podcast/ai-data-centers-are-becoming-harder-to-build-and-neoclouds-are-feeling-it",
       "cluster_sources": [
         "TechCrunch AI"
       ],
-      "description": "Nvidia has told manufacturing partners to pause server shipments to Malaysia, Singapore, Thailand and Indonesia as the U.S. tightens its push to keep AI chips out of China.",
-      "event_cluster_id": "33b3d08d99ae",
-      "fetched_at": "2026-11-27T19:37:21Z",
-      "id": "33b3d08d99aeb285e8be",
+      "description": "⁠Nvidia has made clear⁠ it won’t backstop an AI data center until it’s nearly ready to run, and that’s landing just as neoclouds report construction delays and more expensive debt. The message to developers is that land, power, and a...",
+      "event_cluster_id": "551b41b55629",
+      "fetched_at": "2026-11-25T20:07:44Z",
+      "id": "551b41b55629eb2adfe6",
       "image_url": "",
       "is_breaking": false,
       "is_long_read": false,
       "is_must_read": false,
-      "published_at": "2026-11-26T20:03:54Z",
+      "published_at": "2026-11-25T15:41:43Z",
       "research_track": "",
-      "score": 14,
+      "score": 15,
       "score_reasons": [
         "high source",
-        "published within 24 hours",
-        "major-event keyword: chip"
+        "published within 6 hours",
+        "major-event keyword: data center"
       ],
       "section": "business_policy",
       "source_category": "industry",
       "source_id": "techcrunch_ai",
       "source_name": "TechCrunch AI",
-      "title": "Nvidia hits pause on chip shipments to Southeast Asia",
-      "url": "https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia"
+      "title": "AI data centers are becoming harder to build, and neoclouds are feeling it",
+      "url": "https://techcrunch.com/podcast/ai-data-centers-are-becoming-harder-to-build-and-neoclouds-are-feeling-it"
     },
     {
       "also_covered_by": [],
@@ -720,6 +689,7 @@
       "url": "https://arxiv.org/abs/2611.34935v1"
     },
     {
+      "also_covered_by": [],
       "authors": [
         "Anthony Ha"
       ],
@@ -750,21 +720,22 @@
       "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors"
     },
     {
-      "also_covered_by": [],
-      "authors": [],
-      "canonical_url": "https://huggingface.co/blog/video-trainium3",
-      "cluster_sources": [
-        "Hugging Face Blog"
+      "authors": [
+        "Anthony Ha"
       ],
-      "description": "",
-      "event_cluster_id": "c2bd79531046",
-      "fetched_at": "2026-11-27T19:37:21Z",
-      "id": "c2bd7953104652e48b06",
+      "canonical_url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work",
+      "cluster_sources": [
+        "TechCrunch AI"
+      ],
+      "description": "Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work.",
+      "event_cluster_id": "2af49dfd9704",
+      "fetched_at": "2026-11-29T03:54:21Z",
+      "id": "2af49dfd9704840b118c",
       "image_url": "",
       "is_breaking": false,
       "is_long_read": false,
       "is_must_read": false,
-      "published_at": "2026-11-27T00:00:00Z",
+      "published_at": "2026-11-28T20:45:00Z",
       "research_track": "",
       "score": 11,
       "score_reasons": [
@@ -772,20 +743,20 @@
         "published within 24 hours"
       ],
       "section": "ai_engineering",
-      "source_category": "engineering",
-      "source_id": "huggingface_blog",
-      "source_name": "Hugging Face Blog",
-      "title": "Taking Trainium3 to the Track: Generating Videos with LTX-2.5",
-      "url": "https://huggingface.co/blog/video-trainium3"
+      "source_category": "industry",
+      "source_id": "techcrunch_ai",
+      "source_name": "TechCrunch AI",
+      "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
+      "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work"
     }
   ],
   "date_label": "Sunday, November 29, 2026",
-  "generated_at": "2026-11-28T18:24:07Z",
+  "generated_at": "2026-11-29T03:54:21Z",
   "summary": {
     "duplicates_removed": 0,
     "failed_sources": 1,
     "fetched_items": 200,
-    "retained_items": 23,
+    "retained_items": 22,
     "successful_sources": 20
   },
   "timezone": "Asia/Bangkok"
