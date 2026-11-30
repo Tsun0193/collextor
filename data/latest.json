@@ -67,40 +67,6 @@
     {
       "also_covered_by": [],
       "authors": [
-        "Sarah Perez"
-      ],
-      "canonical_url": "https://techcrunch.com/2026/11/23/anthropic-launches-claude-ship-letting-ai-agents-review-fix-and-approve-code-changes",
-      "cluster_sources": [
-        "TechCrunch AI"
-      ],
-      "description": "As AI-generated code piles up, Anthropic's new developer tools aim to eliminate another bottleneck by letting agents handle routine approvals.",
-      "event_cluster_id": "5e2478fb7557",
-      "fetched_at": "2026-11-23T22:12:01Z",
-      "id": "5e2478fb7557e8d39a7d",
-      "image_url": "",
-      "is_breaking": true,
-      "is_long_read": false,
-      "is_must_read": true,
-      "published_at": "2026-11-23T22:05:50Z",
-      "research_track": "",
-      "score": 20,
-      "score_reasons": [
-        "high source",
-        "published within 6 hours",
-        "major-event keyword: launch",
-        "technical relevance: agent",
-        "startup/product signal: launches, developer tool"
-      ],
-      "section": "startup_product",
-      "source_category": "industry",
-      "source_id": "techcrunch_ai",
-      "source_name": "TechCrunch AI",
-      "title": "Anthropic launches Claude Ship, letting AI agents review, fix, and approve code changes",
-      "url": "https://techcrunch.com/2026/11/23/anthropic-launches-claude-ship-letting-ai-agents-review-fix-and-approve-code-changes"
-    },
-    {
-      "also_covered_by": [],
-      "authors": [
         "Mingyuan Li",
         "Tong Jia",
         "Ziyuan Yang",
@@ -246,6 +212,7 @@
       "url": "https://techcrunch.com/2026/11/24/why-a-crusoe-investor-is-betting-on-solar-and-batteries-to-power-future-ai-data-centers"
     },
     {
+      "also_covered_by": [],
       "authors": [
         "valliveeti"
       ],
@@ -279,6 +246,7 @@
       "url": "https://wideband.dev/app?promo=HACKERNEWS"
     },
     {
+      "also_covered_by": [],
       "authors": [
         "Jagmeet Singh"
       ],
@@ -348,39 +316,6 @@
       "authors": [
         "swyx .ai"
       ],
-      "canonical_url": "https://latent.space/p/ainews-inside-the-exploding-coding-data-market",
-      "cluster_sources": [
-        "Latent Space"
-      ],
-      "description": "November 27, 2026 — How frontier labs buy training data.",
-      "event_cluster_id": "ca54f43c56df",
-      "fetched_at": "2026-11-28T04:55:29Z",
-      "id": "ca54f43c56dfbb3b92f6",
-      "image_url": "",
-      "is_breaking": false,
-      "is_long_read": true,
-      "is_must_read": true,
-      "published_at": "2026-11-28T03:45:59Z",
-      "research_track": "",
-      "score": 17,
-      "score_reasons": [
-        "high source",
-        "published within 6 hours",
-        "major-event keyword: training",
-        "long-read source"
-      ],
-      "section": "long_reads",
-      "source_category": "long-read",
-      "source_id": "latent_space",
-      "source_name": "Latent Space",
-      "title": "[AINews] Inside the exploding Coding Data Market",
-      "url": "https://latent.space/p/ainews-inside-the-exploding-coding-data-market"
-    },
-    {
-      "also_covered_by": [],
-      "authors": [
-        "swyx .ai"
-      ],
       "canonical_url": "https://latent.space/p/ainews-jensen-is-back-and-openai-shows-its-pretraining-curve-joined-by-microsoft",
       "cluster_sources": [
         "Latent Space"
@@ -410,37 +345,39 @@
       "url": "https://latent.space/p/ainews-jensen-is-back-and-openai-shows-its-pretraining-curve-joined-by-microsoft"
     },
     {
-      "also_covered_by": [],
       "authors": [
-        "Latent.Space"
+        "Jianhao Wu",
+        "Vinicius Mikuni",
+        "Benjamin Nachman",
+        "Mariel Pettee"
       ],
-      "canonical_url": "https://latent.space/p/inside_the_ai_training_data_market_gabe_greenberg_g2i",
+      "canonical_url": "https://arxiv.org/abs/2611.36663v1",
       "cluster_sources": [
-        "Latent Space"
+        "arXiv - Multimodal and Foundation Models"
       ],
-      "description": "A frontier lab can pay more for training data it gets to keep exclusive, or take a discount on data another lab can buy too. At AI Engineer CODE, G2i founder Gabe Greenberg tells swyx how labs make that decision, how small pilot orders...",
-      "event_cluster_id": "bf74e6c19e53",
-      "fetched_at": "2026-11-28T18:24:07Z",
-      "id": "bf74e6c19e53c3fdc447",
-      "image_url": "https://i.ytimg.com/vi/lCtMq8jegvo/maxresdefault.jpg",
+      "description": "Large-scale pre-trained foundation models can facilitate the process of training task-specific models in scientific research, but many downstream tasks still lack a suitable in-domain foundation model. In these settings, possible...",
+      "event_cluster_id": "d84c032370be",
+      "fetched_at": "2026-11-30T04:28:51Z",
+      "id": "d84c032370be94b4a09b",
+      "image_url": "",
       "is_breaking": false,
-      "is_long_read": true,
+      "is_long_read": false,
       "is_must_read": true,
-      "published_at": "2026-11-27T22:19:18Z",
-      "research_track": "",
+      "published_at": "2026-11-26T21:38:57Z",
+      "research_track": "multimodal_foundation",
       "score": 16,
       "score_reasons": [
-        "high source",
-        "published within 24 hours",
-        "major-event keyword: training",
-        "long-read source"
+        "medium source",
+        "major-event keyword: model, training",
+        "research relevance: PET",
+        "technical relevance: foundation model"
       ],
-      "section": "long_reads",
-      "source_category": "long-read",
-      "source_id": "latent_space",
-      "source_name": "Latent Space",
-      "title": "Inside the AI Training Data Market — Gabe Greenberg, G2i",
-      "url": "https://latent.space/p/inside_the_ai_training_data_market_gabe_greenberg_g2i"
+      "section": "multimodal_foundation",
+      "source_category": "research",
+      "source_id": "arxiv_multimodal",
+      "source_name": "arXiv - Multimodal and Foundation Models",
+      "title": "Borrowed Models & Synthetic Pre-Training: Efficient Alternatives to Domain-Specific Foundation Models",
+      "url": "https://arxiv.org/abs/2611.36663v1"
     },
     {
       "also_covered_by": [],
@@ -509,41 +446,6 @@
       "url": "https://twitter.com/WinterCharmVT/status/2126820958627664204"
     },
     {
-      "also_covered_by": [
-        "Google Research Blog"
-      ],
-      "authors": [
-        "ComputedCamp995"
-      ],
-      "canonical_url": "https://research.google/blog/supercharging-transformer-residual-connections",
-      "cluster_sources": [
-        "Hacker News"
-      ],
-      "description": "Hacker News discussion",
-      "event_cluster_id": "8a952e6dea4c",
-      "fetched_at": "2026-11-28T04:55:29Z",
-      "id": "hn-50672565",
-      "image_url": "",
-      "is_breaking": false,
-      "is_long_read": false,
-      "is_must_read": false,
-      "published_at": "2026-11-27T23:06:29Z",
-      "research_track": "",
-      "score": 15,
-      "score_reasons": [
-        "medium source",
-        "published within 6 hours",
-        "major-event keyword: model",
-        "covered by multiple configured sources"
-      ],
-      "section": "ai_engineering",
-      "source_category": "community",
-      "source_id": "hacker_news",
-      "source_name": "Hacker News",
-      "title": "Google's DeepCrossAttention achieves comparable model quality up to 3x faster",
-      "url": "https://research.google/blog/supercharging-transformer-residual-connections"
-    },
-    {
       "also_covered_by": [],
       "authors": [
         "Casey Crownhart"
@@ -608,6 +510,66 @@
       "url": "https://techcrunch.com/podcast/ai-data-centers-are-becoming-harder-to-build-and-neoclouds-are-feeling-it"
     },
     {
+      "authors": [
+        "whwhyb"
+      ],
+      "canonical_url": "https://jwheel.org/blog/2020/04/open-source-minecraft-bukkit-gpl",
+      "cluster_sources": [
+        "Hacker News"
+      ],
+      "description": "Hacker News discussion",
+      "event_cluster_id": "2191d6931215",
+      "fetched_at": "2026-11-30T04:28:51Z",
+      "id": "hn-50695608",
+      "image_url": "",
+      "is_breaking": false,
+      "is_long_read": false,
+      "is_must_read": false,
+      "published_at": "2026-11-30T04:02:15Z",
+      "research_track": "",
+      "score": 14,
+      "score_reasons": [
+        "medium source",
+        "published within 6 hours",
+        "major-event keyword: open source",
+        "startup/product signal: open source"
+      ],
+      "section": "ai_engineering",
+      "source_category": "community",
+      "source_id": "hacker_news",
+      "source_name": "Hacker News",
+      "title": "The day open source died: a story about Minecraft, Bukkit, and the GPL",
+      "url": "https://jwheel.org/blog/2020/04/open-source-minecraft-bukkit-gpl"
+    },
+    {
+      "authors": [],
+      "canonical_url": "https://simonwillison.net/2026/Nov/29/lennys-podcast",
+      "cluster_sources": [
+        "Simon Willison"
+      ],
+      "description": "Lenny's Podcast: Coding is solved—now what do we do? - Simon Willison I made my second appearance on Lenny Rachitsky's podcast this morning (recorded on the 16th of November), a follow-up to our conversation back in April . We talked...",
+      "event_cluster_id": "e079ec726cf1",
+      "fetched_at": "2026-11-30T04:28:51Z",
+      "id": "e079ec726cf17149085d",
+      "image_url": "",
+      "is_breaking": false,
+      "is_long_read": false,
+      "is_must_read": false,
+      "published_at": "2026-11-29T23:58:09Z",
+      "research_track": "",
+      "score": 14,
+      "score_reasons": [
+        "critical source",
+        "published within 6 hours"
+      ],
+      "section": "ai_engineering",
+      "source_category": "engineering",
+      "source_id": "simon_willison",
+      "source_name": "Simon Willison",
+      "title": "Lenny's Podcast: Coding is solved—now what do we do? - Simon Willison",
+      "url": "https://simonwillison.net/2026/Nov/29/lennys-podcast"
+    },
+    {
       "also_covered_by": [],
       "authors": [
         "Xuweiyi Chen",
@@ -648,44 +610,35 @@
       "url": "https://arxiv.org/abs/2611.34943v1"
     },
     {
-      "also_covered_by": [],
       "authors": [
-        "Xueyang Yu",
-        "Yifan Jing",
-        "Taiming Lu",
-        "Linrong Cai",
-        "Zhipeng Cai",
-        "Yunyang Xiong",
-        "Gabriel Sarch",
-        "Zhuang Liu"
+        "Kate Park"
       ],
-      "canonical_url": "https://arxiv.org/abs/2611.34935v1",
+      "canonical_url": "https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body",
       "cluster_sources": [
-        "arXiv - Multimodal and Foundation Models"
+        "TechCrunch AI"
       ],
-      "description": "Language models think in words; then multimodal models might think in images. We test whether a generated helper improves the answer to a visual question. A model describes the helper it needs and then answers using the original and...",
-      "event_cluster_id": "1fd2087c540f",
-      "fetched_at": "2026-11-26T14:17:45Z",
-      "id": "1fd2087c540f058f6d52",
+      "description": "Two startups are exploring the next frontier of wearable technology, bringing electronics directly onto the human eye and skin.",
+      "event_cluster_id": "a3fee5fc8afb",
+      "fetched_at": "2026-11-30T04:28:51Z",
+      "id": "a3fee5fc8afbd7315b29",
       "image_url": "",
       "is_breaking": false,
       "is_long_read": false,
       "is_must_read": false,
-      "published_at": "2026-11-25T18:59:31Z",
-      "research_track": "multimodal_foundation",
-      "score": 14,
+      "published_at": "2026-11-29T21:54:57Z",
+      "research_track": "",
+      "score": 13,
       "score_reasons": [
-        "medium source",
+        "high source",
         "published within 24 hours",
-        "major-event keyword: model",
-        "technical relevance: multimodal, reasoning"
+        "startup/product signal: startup"
       ],
-      "section": "multimodal_foundation",
-      "source_category": "research",
-      "source_id": "arxiv_multimodal",
-      "source_name": "arXiv - Multimodal and Foundation Models",
-      "title": "Can image generation help visual reasoning? An empirical study",
-      "url": "https://arxiv.org/abs/2611.34935v1"
+      "section": "startup_product",
+      "source_category": "industry",
+      "source_id": "techcrunch_ai",
+      "source_name": "TechCrunch AI",
+      "title": "From smart contact lenses to smart bandages, tech is getting closer to the human body",
+      "url": "https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body"
     },
     {
       "also_covered_by": [],
@@ -717,6 +670,36 @@
       "source_name": "TechCrunch AI",
       "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
       "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors"
+    },
+    {
+      "authors": [
+        "Anthony Ha"
+      ],
+      "canonical_url": "https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates",
+      "cluster_sources": [
+        "TechCrunch AI"
+      ],
+      "description": "A hedge fund manager was so obsessed with optimizing his pursuit of romance that he secretly recorded his dates.",
+      "event_cluster_id": "8e4bba6cb444",
+      "fetched_at": "2026-11-30T04:28:51Z",
+      "id": "8e4bba6cb4448b8e0e4d",
+      "image_url": "",
+      "is_breaking": false,
+      "is_long_read": false,
+      "is_must_read": false,
+      "published_at": "2026-11-29T21:29:31Z",
+      "research_track": "",
+      "score": 11,
+      "score_reasons": [
+        "high source",
+        "published within 24 hours"
+      ],
+      "section": "ai_engineering",
+      "source_category": "industry",
+      "source_id": "techcrunch_ai",
+      "source_name": "TechCrunch AI",
+      "title": "Whatever you do with AI, don’t use it to secretly record your dates",
+      "url": "https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates"
     },
     {
       "also_covered_by": [],
@@ -751,13 +734,13 @@
     }
   ],
   "date_label": "Monday, November 30, 2026",
-  "generated_at": "2026-11-29T18:50:47Z",
+  "generated_at": "2026-11-30T04:28:51Z",
   "summary": {
     "duplicates_removed": 0,
-    "failed_sources": 0,
+    "failed_sources": 1,
     "fetched_items": 205,
     "retained_items": 22,
-    "successful_sources": 21
+    "successful_sources": 20
   },
   "timezone": "Asia/Bangkok"
 }
