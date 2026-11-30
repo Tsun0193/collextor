@@ -1,6 +1,72 @@
 {
   "articles": [
     {
+      "authors": [
+        "Richard MacManus"
+      ],
+      "canonical_url": "https://latent.space/p/canva",
+      "cluster_sources": [
+        "Latent Space"
+      ],
+      "description": "We talk to Canva’s head of AI Research about its new AI models: Craft, which plans and generates images; and Brush, which edits designs.",
+      "event_cluster_id": "3a1de30a38f6",
+      "fetched_at": "2026-11-30T16:01:39Z",
+      "id": "3a1de30a38f6210caefa",
+      "image_url": "https://beehiiv-images-production.s3.amazonaws.com/uploads/asset/file/1d37cc93-b320-4777-830d-3180560ed9a4/canva-feature3.png?t=1795800442",
+      "is_breaking": true,
+      "is_long_read": true,
+      "is_must_read": true,
+      "published_at": "2026-11-30T15:00:00Z",
+      "research_track": "",
+      "score": 22,
+      "score_reasons": [
+        "high source",
+        "published within 6 hours",
+        "major-event keyword: model",
+        "research relevance: PET",
+        "long-read source"
+      ],
+      "section": "long_reads",
+      "source_category": "long-read",
+      "source_id": "latent_space",
+      "source_name": "Latent Space",
+      "title": "How Canva Competes in the AI Era: Models, Evals & MCP",
+      "url": "https://latent.space/p/canva"
+    },
+    {
+      "authors": [
+        "Lauren Forristal"
+      ],
+      "canonical_url": "https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google",
+      "cluster_sources": [
+        "TechCrunch AI"
+      ],
+      "description": "Microsoft and Google now have a new rival in the productivity space: On Monday, Amazon Web Services (AWS) announced updates to its agentic AI workspace, AWS Quick, that brings a new set of AI-powered productivity apps. The company is...",
+      "event_cluster_id": "85e8ca34c90f",
+      "fetched_at": "2026-11-30T16:01:39Z",
+      "id": "85e8ca34c90fa0366f76",
+      "image_url": "",
+      "is_breaking": true,
+      "is_long_read": false,
+      "is_must_read": true,
+      "published_at": "2026-11-30T13:47:50Z",
+      "research_track": "",
+      "score": 20,
+      "score_reasons": [
+        "high source",
+        "published within 6 hours",
+        "major-event keyword: launch",
+        "technical relevance: agent",
+        "startup/product signal: launches, product"
+      ],
+      "section": "startup_product",
+      "source_category": "industry",
+      "source_id": "techcrunch_ai",
+      "source_name": "TechCrunch AI",
+      "title": "Amazon launches AI-native Docs, Sheets, and Slides to challenge Microsoft and Google",
+      "url": "https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google"
+    },
+    {
       "also_covered_by": [],
       "authors": [],
       "canonical_url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations",
@@ -30,39 +96,6 @@
       "source_name": "Simon Willison",
       "title": "Code-driven AI illustrations are more useful than images from dedicated image models",
       "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations"
-    },
-    {
-      "also_covered_by": [],
-      "authors": [
-        "Kate Park"
-      ],
-      "canonical_url": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security",
-      "cluster_sources": [
-        "TechCrunch AI"
-      ],
-      "description": "Sakana AI aims to strengthen Japan’s industrial competitiveness with homegrown AI models.",
-      "event_cluster_id": "3b601806e50e",
-      "fetched_at": "2026-11-28T18:24:07Z",
-      "id": "3b601806e50ea4100b90",
-      "image_url": "",
-      "is_breaking": true,
-      "is_long_read": false,
-      "is_must_read": true,
-      "published_at": "2026-11-28T14:00:00Z",
-      "research_track": "",
-      "score": 20,
-      "score_reasons": [
-        "high source",
-        "published within 6 hours",
-        "major-event keyword: model, security",
-        "research relevance: PET"
-      ],
-      "section": "ai_engineering",
-      "source_category": "industry",
-      "source_id": "techcrunch_ai",
-      "source_name": "TechCrunch AI",
-      "title": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
-      "url": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security"
     },
     {
       "also_covered_by": [],
@@ -179,6 +212,36 @@
       "url": "https://arxiv.org/abs/2611.32144v1"
     },
     {
+      "authors": [],
+      "canonical_url": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
+      "cluster_sources": [
+        "Hugging Face Blog"
+      ],
+      "description": "",
+      "event_cluster_id": "d8ce1ccdf4ac",
+      "fetched_at": "2026-11-30T16:01:39Z",
+      "id": "d8ce1ccdf4ac4fcbf88f",
+      "image_url": "",
+      "is_breaking": true,
+      "is_long_read": false,
+      "is_must_read": true,
+      "published_at": "2026-11-30T15:10:01Z",
+      "research_track": "",
+      "score": 18,
+      "score_reasons": [
+        "high source",
+        "published within 6 hours",
+        "major-event keyword: model",
+        "technical relevance: vision-language"
+      ],
+      "section": "ai_engineering",
+      "source_category": "engineering",
+      "source_id": "huggingface_blog",
+      "source_name": "Hugging Face Blog",
+      "title": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
+      "url": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models"
+    },
+    {
       "also_covered_by": [],
       "authors": [
         "Tim De Chant"
@@ -210,6 +273,36 @@
       "source_name": "TechCrunch AI",
       "title": "Why a Crusoe investor is betting on solar and batteries to power future AI data centers",
       "url": "https://techcrunch.com/2026/11/24/why-a-crusoe-investor-is-betting-on-solar-and-batteries-to-power-future-ai-data-centers"
+    },
+    {
+      "authors": [],
+      "canonical_url": "https://mistral.ai/news/mistral-multimodal-embed",
+      "cluster_sources": [
+        "Mistral AI News"
+      ],
+      "description": "Research",
+      "event_cluster_id": "47bb3376ffa7",
+      "fetched_at": "2026-11-30T16:01:39Z",
+      "id": "47bb3376ffa7931ebf73",
+      "image_url": "https://mistral.ai/_astro/Thumbnail-Blog-%20Clipstral_Z7R0PO.webp?dpl=6b0d8e766ca594657c6dc97e",
+      "is_breaking": false,
+      "is_long_read": false,
+      "is_must_read": true,
+      "published_at": "2026-11-30T00:00:00Z",
+      "research_track": "",
+      "score": 17,
+      "score_reasons": [
+        "high source",
+        "published within 24 hours",
+        "major-event keyword: introducing, model, open-weight",
+        "technical relevance: multimodal"
+      ],
+      "section": "ai_engineering",
+      "source_category": "official-lab",
+      "source_id": "mistral_news",
+      "source_name": "Mistral AI News",
+      "title": "Research Introducing Mistral Multimodal Embed Mistral Multimodal Embed, aka Clipstral, is an open-weight 1.2B multimodal embedding model for images, videos and multilingual text, leading zero-shot classification and retrieval. November 30, ",
+      "url": "https://mistral.ai/news/mistral-multimodal-embed"
     },
     {
       "also_covered_by": [],
@@ -346,6 +439,45 @@
     },
     {
       "authors": [
+        "Daniel Dauner",
+        "Maximilian Igl",
+        "Peter Karkus",
+        "Kashyap Chitta",
+        "Lan Feng",
+        "Yuxiao Chen",
+        "Alexander Naumann",
+        "Jef Packer"
+      ],
+      "canonical_url": "https://arxiv.org/abs/2611.37909v1",
+      "cluster_sources": [
+        "arXiv - Multimodal and Foundation Models"
+      ],
+      "description": "End-to-end driving policies that imitate human driving logs are limited by the state coverage of the recordings, which makes these models prone to compounding errors in closed-loop deployment. Addressing this via closed-loop training,...",
+      "event_cluster_id": "c2a742bef87f",
+      "fetched_at": "2026-11-30T16:01:39Z",
+      "id": "c2a742bef87f2ab6ef11",
+      "image_url": "",
+      "is_breaking": false,
+      "is_long_read": false,
+      "is_must_read": true,
+      "published_at": "2026-11-27T18:50:21Z",
+      "research_track": "multimodal_foundation",
+      "score": 16,
+      "score_reasons": [
+        "medium source",
+        "major-event keyword: model, training",
+        "research relevance: PET",
+        "technical relevance: RAG"
+      ],
+      "section": "multimodal_foundation",
+      "source_category": "research",
+      "source_id": "arxiv_multimodal",
+      "source_name": "arXiv - Multimodal and Foundation Models",
+      "title": "Pisco Sour: Blending Distillation and Demonstrations for End-to-End Driving",
+      "url": "https://arxiv.org/abs/2611.37909v1"
+    },
+    {
+      "authors": [
         "Jianhao Wu",
         "Vinicius Mikuni",
         "Benjamin Nachman",
@@ -478,70 +610,132 @@
       "url": "https://www.technologyreview.com/2026/11/25/1149836/data-centers-gas-power-plants"
     },
     {
-      "also_covered_by": [],
       "authors": [
-        "Theresa Loconsolo, Rebecca Bellan"
+        "Marina Temkin"
       ],
-      "canonical_url": "https://techcrunch.com/podcast/ai-data-centers-are-becoming-harder-to-build-and-neoclouds-are-feeling-it",
+      "canonical_url": "https://techcrunch.com/2026/11/30/this-startup-uses-ai-to-predict-building-and-bridge-collapses-from-space",
       "cluster_sources": [
         "TechCrunch AI"
       ],
-      "description": "⁠Nvidia has made clear⁠ it won’t backstop an AI data center until it’s nearly ready to run, and that’s landing just as neoclouds report construction delays and more expensive debt. The message to developers is that land, power, and a...",
-      "event_cluster_id": "551b41b55629",
-      "fetched_at": "2026-11-25T20:07:44Z",
-      "id": "551b41b55629eb2adfe6",
+      "description": "Caelus Space uses AI and satellite images to detect tiny structural shifts",
+      "event_cluster_id": "65dc89df7966",
+      "fetched_at": "2026-11-30T16:01:39Z",
+      "id": "65dc89df7966b1536595",
       "image_url": "",
       "is_breaking": false,
       "is_long_read": false,
       "is_must_read": false,
-      "published_at": "2026-11-25T15:41:43Z",
+      "published_at": "2026-11-30T14:23:06Z",
       "research_track": "",
-      "score": 15,
+      "score": 14,
       "score_reasons": [
         "high source",
         "published within 6 hours",
-        "major-event keyword: data center"
+        "startup/product signal: startup"
       ],
-      "section": "business_policy",
+      "section": "startup_product",
       "source_category": "industry",
       "source_id": "techcrunch_ai",
       "source_name": "TechCrunch AI",
-      "title": "AI data centers are becoming harder to build, and neoclouds are feeling it",
-      "url": "https://techcrunch.com/podcast/ai-data-centers-are-becoming-harder-to-build-and-neoclouds-are-feeling-it"
+      "title": "This startup uses AI to predict building and bridge collapses from space",
+      "url": "https://techcrunch.com/2026/11/30/this-startup-uses-ai-to-predict-building-and-bridge-collapses-from-space"
     },
     {
       "authors": [
-        "whwhyb"
+        "Marina Temkin"
       ],
-      "canonical_url": "https://jwheel.org/blog/2020/04/open-source-minecraft-bukkit-gpl",
+      "canonical_url": "https://techcrunch.com/2026/11/30/next-gen-cpu-startup-nuvacore-hits-2-2b-valuation",
+      "cluster_sources": [
+        "TechCrunch AI"
+      ],
+      "description": "The eight-months-old startup raised a $200 million Series A led by Coatue.",
+      "event_cluster_id": "3a6bbf2492cf",
+      "fetched_at": "2026-11-30T16:01:39Z",
+      "id": "3a6bbf2492cfd8dc6879",
+      "image_url": "",
+      "is_breaking": false,
+      "is_long_read": false,
+      "is_must_read": false,
+      "published_at": "2026-11-30T14:11:43Z",
+      "research_track": "",
+      "score": 14,
+      "score_reasons": [
+        "high source",
+        "published within 6 hours",
+        "startup/product signal: startup, Series A, raised"
+      ],
+      "section": "startup_product",
+      "source_category": "industry",
+      "source_id": "techcrunch_ai",
+      "source_name": "TechCrunch AI",
+      "title": "Next-gen CPU startup Nuvacore hits $2.2B valuation",
+      "url": "https://techcrunch.com/2026/11/30/next-gen-cpu-startup-nuvacore-hits-2-2b-valuation"
+    },
+    {
+      "authors": [
+        "stavros"
+      ],
+      "canonical_url": "https://symphony.stavros.io",
       "cluster_sources": [
         "Hacker News"
       ],
       "description": "Hacker News discussion",
-      "event_cluster_id": "2191d6931215",
-      "fetched_at": "2026-11-30T04:28:51Z",
-      "id": "hn-50695608",
+      "event_cluster_id": "4616c83272b5",
+      "fetched_at": "2026-11-30T16:01:39Z",
+      "id": "hn-50699367",
       "image_url": "",
       "is_breaking": false,
       "is_long_read": false,
       "is_must_read": false,
-      "published_at": "2026-11-30T04:02:15Z",
+      "published_at": "2026-11-30T13:12:59Z",
       "research_track": "",
       "score": 14,
       "score_reasons": [
         "medium source",
         "published within 6 hours",
-        "major-event keyword: open source",
-        "startup/product signal: open source"
+        "technical relevance: agent",
+        "startup/product signal: Show HN"
       ],
-      "section": "ai_engineering",
+      "section": "startup_product",
       "source_category": "community",
       "source_id": "hacker_news",
       "source_name": "Hacker News",
-      "title": "The day open source died: a story about Minecraft, Bukkit, and the GPL",
-      "url": "https://jwheel.org/blog/2020/04/open-source-minecraft-bukkit-gpl"
+      "title": "Show HN: Symphony – sandboxed coding agents you manage like tickets",
+      "url": "https://symphony.stavros.io"
     },
     {
+      "authors": [
+        "Greater Zurich Area"
+      ],
+      "canonical_url": "https://www.technologyreview.com/2026/11/30/1148915/greater-zurich-a-frontier-lab-for-physical-ai",
+      "cluster_sources": [
+        "MIT Technology Review - Artificial Intelligence"
+      ],
+      "description": "Zurich-based startup Enact Intelligence recently closed a $30 million pre-seed round backed by AI pioneer Yann LeCun, Mistral CEO Arthur Mensch, and Hugging Face co-founder Thomas Wolf. Their bet is giving robots a sense of touch. A robot..",
+      "event_cluster_id": "6e62ade8a830",
+      "fetched_at": "2026-11-30T16:01:39Z",
+      "id": "6e62ade8a830917d72c5",
+      "image_url": "",
+      "is_breaking": false,
+      "is_long_read": true,
+      "is_must_read": false,
+      "published_at": "2026-11-30T13:00:00Z",
+      "research_track": "",
+      "score": 14,
+      "score_reasons": [
+        "high source",
+        "published within 6 hours",
+        "startup/product signal: startup, seed"
+      ],
+      "section": "startup_product",
+      "source_category": "analysis",
+      "source_id": "mit_tr_ai",
+      "source_name": "MIT Technology Review - Artificial Intelligence",
+      "title": "Greater Zurich: A frontier lab for physical AI",
+      "url": "https://www.technologyreview.com/2026/11/30/1148915/greater-zurich-a-frontier-lab-for-physical-ai"
+    },
+    {
+      "also_covered_by": [],
       "authors": [],
       "canonical_url": "https://simonwillison.net/2026/Nov/29/lennys-podcast",
       "cluster_sources": [
@@ -572,45 +766,6 @@
     {
       "also_covered_by": [],
       "authors": [
-        "Xuweiyi Chen",
-        "Jin Yao",
-        "Linzhan Mou",
-        "Lei Gong",
-        "Di Liu",
-        "Cheng Zhang",
-        "Ziqiao Ma",
-        "Sihan Xu"
-      ],
-      "canonical_url": "https://arxiv.org/abs/2611.34943v1",
-      "cluster_sources": [
-        "arXiv - Multimodal and Foundation Models"
-      ],
-      "description": "A general-purpose Vision-Language Model (VLM) has surpassed expert vision models in many domains such as object detection and video recognition. However, point correspondence is known to be challenging for VLMs since it goes beyond...",
-      "event_cluster_id": "c18edf695ffb",
-      "fetched_at": "2026-11-26T14:17:45Z",
-      "id": "c18edf695ffbc752bf1f",
-      "image_url": "",
-      "is_breaking": false,
-      "is_long_read": false,
-      "is_must_read": false,
-      "published_at": "2026-11-25T18:59:58Z",
-      "research_track": "multimodal_foundation",
-      "score": 14,
-      "score_reasons": [
-        "medium source",
-        "published within 24 hours",
-        "major-event keyword: model",
-        "technical relevance: vision-language, VLM, agent"
-      ],
-      "section": "multimodal_foundation",
-      "source_category": "research",
-      "source_id": "arxiv_multimodal",
-      "source_name": "arXiv - Multimodal and Foundation Models",
-      "title": "Tracking Any Point with Agentic Visual Reasoning",
-      "url": "https://arxiv.org/abs/2611.34943v1"
-    },
-    {
-      "authors": [
         "Kate Park"
       ],
       "canonical_url": "https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body",
@@ -619,7 +774,7 @@
       ],
       "description": "Two startups are exploring the next frontier of wearable technology, bringing electronics directly onto the human eye and skin.",
       "event_cluster_id": "a3fee5fc8afb",
-      "fetched_at": "2026-11-30T04:28:51Z",
+      "fetched_at": "2026-11-30T16:01:39Z",
       "id": "a3fee5fc8afbd7315b29",
       "image_url": "",
       "is_breaking": false,
@@ -641,23 +796,50 @@
       "url": "https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body"
     },
     {
-      "also_covered_by": [],
       "authors": [
-        "Anthony Ha"
+        "Kate Park"
       ],
-      "canonical_url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors",
+      "canonical_url": "https://techcrunch.com/2026/11/30/taiwans-gigabyte-says-nvidia-server-reportedly-in-china-was-shipped-to-malaysia",
       "cluster_sources": [
         "TechCrunch AI"
       ],
-      "description": "After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own.",
-      "event_cluster_id": "7c875fdd7738",
-      "fetched_at": "2026-11-28T18:24:07Z",
-      "id": "7c875fdd7738d5e8023f",
+      "description": "Gigabyte says an Nvidia AI server reportedly found in China was originally shipped to a Malaysian customer.",
+      "event_cluster_id": "680377d631f7",
+      "fetched_at": "2026-11-30T16:01:39Z",
+      "id": "680377d631f793a3b83b",
       "image_url": "",
       "is_breaking": false,
       "is_long_read": false,
       "is_must_read": false,
-      "published_at": "2026-11-28T17:46:47Z",
+      "published_at": "2026-11-30T15:45:19Z",
+      "research_track": "",
+      "score": 12,
+      "score_reasons": [
+        "high source",
+        "published within 6 hours"
+      ],
+      "section": "business_policy",
+      "source_category": "industry",
+      "source_id": "techcrunch_ai",
+      "source_name": "TechCrunch AI",
+      "title": "Taiwan’s Gigabyte says Nvidia server reportedly in China was shipped to Malaysia",
+      "url": "https://techcrunch.com/2026/11/30/taiwans-gigabyte-says-nvidia-server-reportedly-in-china-was-shipped-to-malaysia"
+    },
+    {
+      "authors": [],
+      "canonical_url": "https://huggingface.co/blog/nvidia/autofa",
+      "cluster_sources": [
+        "Hugging Face Blog"
+      ],
+      "description": "",
+      "event_cluster_id": "08fba4038b5b",
+      "fetched_at": "2026-11-30T16:01:39Z",
+      "id": "08fba4038b5b168c1126",
+      "image_url": "",
+      "is_breaking": false,
+      "is_long_read": false,
+      "is_must_read": false,
+      "published_at": "2026-11-30T13:56:10Z",
       "research_track": "",
       "score": 12,
       "score_reasons": [
@@ -665,81 +847,108 @@
         "published within 6 hours"
       ],
       "section": "ai_engineering",
-      "source_category": "industry",
-      "source_id": "techcrunch_ai",
-      "source_name": "TechCrunch AI",
-      "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
-      "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors"
+      "source_category": "engineering",
+      "source_id": "huggingface_blog",
+      "source_name": "Hugging Face Blog",
+      "title": "AutoFA: Towards Targeted AI Improvement",
+      "url": "https://huggingface.co/blog/nvidia/autofa"
     },
     {
       "authors": [
-        "Anthony Ha"
+        "Thomas Macaulay"
       ],
-      "canonical_url": "https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates",
+      "canonical_url": "https://www.technologyreview.com/2026/11/30/1150009/the-download-ai-prediction-revolution-starlink-iran",
       "cluster_sources": [
-        "TechCrunch AI"
+        "MIT Technology Review - Artificial Intelligence"
       ],
-      "description": "A hedge fund manager was so obsessed with optimizing his pursuit of romance that he secretly recorded his dates.",
-      "event_cluster_id": "8e4bba6cb444",
-      "fetched_at": "2026-11-30T04:28:51Z",
-      "id": "8e4bba6cb4448b8e0e4d",
+      "description": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. AI learns from us. How can we learn from AI? In this excerpt from their new book, The Prediction...",
+      "event_cluster_id": "0cdd8b4e54fe",
+      "fetched_at": "2026-11-30T16:01:39Z",
+      "id": "0cdd8b4e54fe98fe72ff",
+      "image_url": "",
+      "is_breaking": false,
+      "is_long_read": true,
+      "is_must_read": false,
+      "published_at": "2026-11-30T13:10:00Z",
+      "research_track": "",
+      "score": 12,
+      "score_reasons": [
+        "high source",
+        "published within 6 hours"
+      ],
+      "section": "long_reads",
+      "source_category": "analysis",
+      "source_id": "mit_tr_ai",
+      "source_name": "MIT Technology Review - Artificial Intelligence",
+      "title": "The Download: AI’s prediction revolution and Starlink’s Iran controversy",
+      "url": "https://www.technologyreview.com/2026/11/30/1150009/the-download-ai-prediction-revolution-starlink-iran"
+    },
+    {
+      "authors": [],
+      "canonical_url": "https://huggingface.co/blog/Arm/edge-ai-in-wonderland",
+      "cluster_sources": [
+        "Hugging Face Blog"
+      ],
+      "description": "",
+      "event_cluster_id": "6852b0c2f676",
+      "fetched_at": "2026-11-30T16:01:39Z",
+      "id": "6852b0c2f6764cdd54ca",
       "image_url": "",
       "is_breaking": false,
       "is_long_read": false,
       "is_must_read": false,
-      "published_at": "2026-11-29T21:29:31Z",
+      "published_at": "2026-11-30T11:16:32Z",
+      "research_track": "",
+      "score": 12,
+      "score_reasons": [
+        "high source",
+        "published within 6 hours"
+      ],
+      "section": "ai_engineering",
+      "source_category": "engineering",
+      "source_id": "huggingface_blog",
+      "source_name": "Hugging Face Blog",
+      "title": "Edge AI in wonderland",
+      "url": "https://huggingface.co/blog/Arm/edge-ai-in-wonderland"
+    },
+    {
+      "authors": [
+        "Grace Huckins"
+      ],
+      "canonical_url": "https://www.technologyreview.com/2026/11/30/1149877/ai-learns-from-us-how-can-we-learn-from-ai",
+      "cluster_sources": [
+        "MIT Technology Review - Artificial Intelligence"
+      ],
+      "description": "“Is data failing us?” That was the question AI reporter Grace Huckins set out to answer in their award-winning book proposal, which explored how AI was fundamentally changing science. The resulting book, The Prediction Revolution: AI and...",
+      "event_cluster_id": "212234cfad4c",
+      "fetched_at": "2026-11-30T16:01:39Z",
+      "id": "212234cfad4c34d41ec5",
+      "image_url": "",
+      "is_breaking": false,
+      "is_long_read": true,
+      "is_must_read": false,
+      "published_at": "2026-11-30T10:00:00Z",
       "research_track": "",
       "score": 11,
       "score_reasons": [
         "high source",
         "published within 24 hours"
       ],
-      "section": "ai_engineering",
-      "source_category": "industry",
-      "source_id": "techcrunch_ai",
-      "source_name": "TechCrunch AI",
-      "title": "Whatever you do with AI, don’t use it to secretly record your dates",
-      "url": "https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates"
-    },
-    {
-      "also_covered_by": [],
-      "authors": [
-        "Anthony Ha"
-      ],
-      "canonical_url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work",
-      "cluster_sources": [
-        "TechCrunch AI"
-      ],
-      "description": "Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work.",
-      "event_cluster_id": "2af49dfd9704",
-      "fetched_at": "2026-11-29T18:50:47Z",
-      "id": "2af49dfd9704840b118c",
-      "image_url": "",
-      "is_breaking": false,
-      "is_long_read": false,
-      "is_must_read": false,
-      "published_at": "2026-11-28T20:45:00Z",
-      "research_track": "",
-      "score": 11,
-      "score_reasons": [
-        "high source",
-        "published within 24 hours"
-      ],
-      "section": "ai_engineering",
-      "source_category": "industry",
-      "source_id": "techcrunch_ai",
-      "source_name": "TechCrunch AI",
-      "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
-      "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work"
+      "section": "long_reads",
+      "source_category": "analysis",
+      "source_id": "mit_tr_ai",
+      "source_name": "MIT Technology Review - Artificial Intelligence",
+      "title": "AI learns from us. How can we learn from AI?",
+      "url": "https://www.technologyreview.com/2026/11/30/1149877/ai-learns-from-us-how-can-we-learn-from-ai"
     }
   ],
   "date_label": "Monday, November 30, 2026",
-  "generated_at": "2026-11-30T04:28:51Z",
+  "generated_at": "2026-11-30T16:01:39Z",
   "summary": {
     "duplicates_removed": 0,
     "failed_sources": 1,
-    "fetched_items": 205,
-    "retained_items": 22,
+    "fetched_items": 202,
+    "retained_items": 29,
     "successful_sources": 20
   },
   "timezone": "Asia/Bangkok"
