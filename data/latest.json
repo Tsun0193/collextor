@@ -1,6 +1,7 @@
 {
   "articles": [
     {
+      "also_covered_by": [],
       "authors": [
         "Richard MacManus"
       ],
@@ -34,6 +35,7 @@
       "url": "https://latent.space/p/canva"
     },
     {
+      "also_covered_by": [],
       "authors": [
         "Lauren Forristal"
       ],
@@ -65,37 +67,6 @@
       "source_name": "TechCrunch AI",
       "title": "Amazon launches AI-native Docs, Sheets, and Slides to challenge Microsoft and Google",
       "url": "https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google"
-    },
-    {
-      "also_covered_by": [],
-      "authors": [],
-      "canonical_url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations",
-      "cluster_sources": [
-        "Simon Willison"
-      ],
-      "description": "An interesting trend in frontier LLMs released in the second half of 2026 is that they tend to be much better at visual reasoning and creative \"design\" than their predecessors. If you ask these text-output models to create a 2D image (or...",
-      "event_cluster_id": "e9d4642a1f7c",
-      "fetched_at": "2026-11-28T18:24:07Z",
-      "id": "e9d4642a1f7c3555a5a6",
-      "image_url": "https://static.simonwillison.net/static/2026/kakapo-poster-neon.webp",
-      "is_breaking": true,
-      "is_long_read": false,
-      "is_must_read": true,
-      "published_at": "2026-11-28T17:45:40Z",
-      "research_track": "",
-      "score": 20,
-      "score_reasons": [
-        "critical source",
-        "published within 6 hours",
-        "major-event keyword: release, released, model",
-        "technical relevance: reasoning"
-      ],
-      "section": "ai_engineering",
-      "source_category": "engineering",
-      "source_id": "simon_willison",
-      "source_name": "Simon Willison",
-      "title": "Code-driven AI illustrations are more useful than images from dedicated image models",
-      "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations"
     },
     {
       "also_covered_by": [],
@@ -212,6 +183,7 @@
       "url": "https://arxiv.org/abs/2611.32144v1"
     },
     {
+      "also_covered_by": [],
       "authors": [],
       "canonical_url": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
       "cluster_sources": [
@@ -276,13 +248,76 @@
     },
     {
       "authors": [],
+      "canonical_url": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
+      "cluster_sources": [
+        "Hugging Face Blog"
+      ],
+      "description": "",
+      "event_cluster_id": "10d2162787d2",
+      "fetched_at": "2026-11-30T23:38:24Z",
+      "id": "10d2162787d225ebcdd5",
+      "image_url": "",
+      "is_breaking": false,
+      "is_long_read": false,
+      "is_must_read": true,
+      "published_at": "2026-11-30T22:15:02Z",
+      "research_track": "",
+      "score": 17,
+      "score_reasons": [
+        "high source",
+        "published within 6 hours",
+        "major-event keyword: open source",
+        "startup/product signal: open source"
+      ],
+      "section": "ai_engineering",
+      "source_category": "engineering",
+      "source_id": "huggingface_blog",
+      "source_name": "Hugging Face Blog",
+      "title": "State of Open Source on Hugging Face: Fall 2026",
+      "url": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026"
+    },
+    {
+      "authors": [
+        "Scharon Harding"
+      ],
+      "canonical_url": "https://arstechnica.com/information-technology/2026/11/amazon-takes-another-shot-at-productivity-software-this-time-with-ai-agents",
+      "cluster_sources": [
+        "Ars Technica AI"
+      ],
+      "description": "AI agents can make edits, leave comments on documents, spreadsheets, presentations.",
+      "event_cluster_id": "5390c0ef2791",
+      "fetched_at": "2026-11-30T23:38:24Z",
+      "id": "5390c0ef279175291f19",
+      "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/07/AWS-logo-500x500.jpg",
+      "is_breaking": false,
+      "is_long_read": false,
+      "is_must_read": true,
+      "published_at": "2026-11-30T20:13:36Z",
+      "research_track": "",
+      "score": 17,
+      "score_reasons": [
+        "high source",
+        "published within 6 hours",
+        "technical relevance: agent",
+        "startup/product signal: product"
+      ],
+      "section": "ai_engineering",
+      "source_category": "industry",
+      "source_id": "ars_ai",
+      "source_name": "Ars Technica AI",
+      "title": "Amazon takes another shot at productivity software, this time with AI agents",
+      "url": "https://arstechnica.com/information-technology/2026/11/amazon-takes-another-shot-at-productivity-software-this-time-with-ai-agents"
+    },
+    {
+      "also_covered_by": [],
+      "authors": [],
       "canonical_url": "https://mistral.ai/news/mistral-multimodal-embed",
       "cluster_sources": [
         "Mistral AI News"
       ],
       "description": "Research",
       "event_cluster_id": "47bb3376ffa7",
-      "fetched_at": "2026-11-30T16:01:39Z",
+      "fetched_at": "2026-11-30T23:38:24Z",
       "id": "47bb3376ffa7931ebf73",
       "image_url": "https://mistral.ai/_astro/Thumbnail-Blog-%20Clipstral_Z7R0PO.webp?dpl=6b0d8e766ca594657c6dc97e",
       "is_breaking": false,
@@ -438,6 +473,7 @@
       "url": "https://latent.space/p/ainews-jensen-is-back-and-openai-shows-its-pretraining-curve-joined-by-microsoft"
     },
     {
+      "also_covered_by": [],
       "authors": [
         "Daniel Dauner",
         "Maximilian Igl",
@@ -454,7 +490,7 @@
       ],
       "description": "End-to-end driving policies that imitate human driving logs are limited by the state coverage of the recordings, which makes these models prone to compounding errors in closed-loop deployment. Addressing this via closed-loop training,...",
       "event_cluster_id": "c2a742bef87f",
-      "fetched_at": "2026-11-30T16:01:39Z",
+      "fetched_at": "2026-11-30T23:38:24Z",
       "id": "c2a742bef87f2ab6ef11",
       "image_url": "",
       "is_breaking": false,
@@ -547,6 +583,69 @@
     },
     {
       "authors": [
+        "mesmertech"
+      ],
+      "canonical_url": "https://huggingface.co/mesmertech/mesmer-ai-image-detector",
+      "cluster_sources": [
+        "Hacker News"
+      ],
+      "description": "Hacker News discussion",
+      "event_cluster_id": "9096e66fbab5",
+      "fetched_at": "2026-11-30T23:38:24Z",
+      "id": "hn-50708141",
+      "image_url": "",
+      "is_breaking": false,
+      "is_long_read": false,
+      "is_must_read": false,
+      "published_at": "2026-11-30T23:20:56Z",
+      "research_track": "",
+      "score": 15,
+      "score_reasons": [
+        "medium source",
+        "published within 6 hours",
+        "major-event keyword: model",
+        "technical relevance: open weights"
+      ],
+      "section": "ai_engineering",
+      "source_category": "community",
+      "source_id": "hacker_news",
+      "source_name": "Hacker News",
+      "title": "(Probably) SOTA AI image detector open weights model",
+      "url": "https://huggingface.co/mesmertech/mesmer-ai-image-detector"
+    },
+    {
+      "authors": [
+        "Tim Fernholz"
+      ],
+      "canonical_url": "https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future",
+      "cluster_sources": [
+        "TechCrunch AI"
+      ],
+      "description": "OpenAI's latest model found the obscure French nobleman behind an anonymous 1808 sketchbook.",
+      "event_cluster_id": "31b76658de04",
+      "fetched_at": "2026-11-30T23:38:24Z",
+      "id": "31b76658de041f9b7a4b",
+      "image_url": "",
+      "is_breaking": false,
+      "is_long_read": false,
+      "is_must_read": false,
+      "published_at": "2026-11-30T20:09:28Z",
+      "research_track": "",
+      "score": 15,
+      "score_reasons": [
+        "high source",
+        "published within 6 hours",
+        "major-event keyword: model"
+      ],
+      "section": "ai_engineering",
+      "source_category": "industry",
+      "source_id": "techcrunch_ai",
+      "source_name": "TechCrunch AI",
+      "title": "OpenAI’s latest model cracked a  historical mystery. That’s a warning for the future.",
+      "url": "https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future"
+    },
+    {
+      "authors": [
         "wintercharm"
       ],
       "canonical_url": "https://twitter.com/WinterCharmVT/status/2126820958627664204",
@@ -578,38 +677,160 @@
       "url": "https://twitter.com/WinterCharmVT/status/2126820958627664204"
     },
     {
-      "also_covered_by": [],
       "authors": [
-        "Casey Crownhart"
+        "swyx .ai"
       ],
-      "canonical_url": "https://www.technologyreview.com/2026/11/25/1149836/data-centers-gas-power-plants",
+      "canonical_url": "https://latent.space/p/ainews-situational-awareness-2-years-in-to-the-decade-ahead",
       "cluster_sources": [
-        "MIT Technology Review - Artificial Intelligence"
+        "Latent Space"
       ],
-      "description": "In May 2025, my colleague David Rotman wrote a feature story describing how AI could keep us dependent on natural gas. Just 18 months later, I’ve lost count of how many times he’s already been proved right. Sure, it’s technically possible..",
-      "event_cluster_id": "1e25548e5ab4",
-      "fetched_at": "2026-11-25T20:07:44Z",
-      "id": "1e25548e5ab4fab48c3f",
+      "description": "November 30, 2026 — What Situational Awareness called early, why it expects a faster 2027, and where investors disagree.",
+      "event_cluster_id": "fa677352e65f",
+      "fetched_at": "2026-11-30T23:38:24Z",
+      "id": "fa677352e65f0c863b34",
       "image_url": "",
       "is_breaking": false,
       "is_long_read": true,
       "is_must_read": false,
-      "published_at": "2026-11-25T17:00:00Z",
+      "published_at": "2026-11-30T22:02:40Z",
       "research_track": "",
-      "score": 15,
+      "score": 14,
       "score_reasons": [
         "high source",
         "published within 6 hours",
-        "major-event keyword: data center"
+        "long-read source"
       ],
-      "section": "business_policy",
-      "source_category": "analysis",
-      "source_id": "mit_tr_ai",
-      "source_name": "MIT Technology Review - Artificial Intelligence",
-      "title": "How data centers are driving a US natural-gas boom",
-      "url": "https://www.technologyreview.com/2026/11/25/1149836/data-centers-gas-power-plants"
+      "section": "long_reads",
+      "source_category": "long-read",
+      "source_id": "latent_space",
+      "source_name": "Latent Space",
+      "title": "[AINews] Situational Awareness: 2 years in to \"The Decade Ahead\"",
+      "url": "https://latent.space/p/ainews-situational-awareness-2-years-in-to-the-decade-ahead"
     },
     {
+      "authors": [
+        "Latent.Space"
+      ],
+      "canonical_url": "https://latent.space/p/your_brain_is_not_ram_your_personality_is_in_the_wetware_viren_jain_google_research",
+      "cluster_sources": [
+        "Latent Space"
+      ],
+      "description": "A map of a fly brain went viral as a brain upload. What did Google Research and its collaborators actually build, and what would it take to turn that wiring diagram into a simulation that can predict behavior? On Latent Space AI for...",
+      "event_cluster_id": "fa7600b4695b",
+      "fetched_at": "2026-11-30T23:38:24Z",
+      "id": "fa7600b4695bfee5934a",
+      "image_url": "https://i.ytimg.com/vi/wxGF8K5Yk-0/maxresdefault.jpg",
+      "is_breaking": false,
+      "is_long_read": true,
+      "is_must_read": false,
+      "published_at": "2026-11-30T18:51:36Z",
+      "research_track": "",
+      "score": 14,
+      "score_reasons": [
+        "high source",
+        "published within 6 hours",
+        "long-read source"
+      ],
+      "section": "long_reads",
+      "source_category": "long-read",
+      "source_id": "latent_space",
+      "source_name": "Latent Space",
+      "title": "🔬 Your Brain Is Not RAM: Your Personality Is In the Wetware — Viren Jain, Google Research",
+      "url": "https://latent.space/p/your_brain_is_not_ram_your_personality_is_in_the_wetware_viren_jain_google_research"
+    },
+    {
+      "authors": [
+        "Sarah Perez"
+      ],
+      "canonical_url": "https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy",
+      "cluster_sources": [
+        "TechCrunch AI"
+      ],
+      "description": "The reversal follows criticism from consumer advocates and a law firm's investigation into Google's AI training practices.",
+      "event_cluster_id": "f30145d2ccad",
+      "fetched_at": "2026-11-30T23:38:24Z",
+      "id": "f30145d2ccadc44f9eca",
+      "image_url": "",
+      "is_breaking": false,
+      "is_long_read": false,
+      "is_must_read": false,
+      "published_at": "2026-11-30T16:44:41Z",
+      "research_track": "",
+      "score": 14,
+      "score_reasons": [
+        "high source",
+        "published within 24 hours",
+        "major-event keyword: training"
+      ],
+      "section": "business_policy",
+      "source_category": "industry",
+      "source_id": "techcrunch_ai",
+      "source_name": "TechCrunch AI",
+      "title": "Google backtracks on controversial AI training policy",
+      "url": "https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy"
+    },
+    {
+      "authors": [],
+      "canonical_url": "https://huggingface.co/blog/allenai/olmicro",
+      "cluster_sources": [
+        "Hugging Face Blog"
+      ],
+      "description": "",
+      "event_cluster_id": "b0781d4fb6cf",
+      "fetched_at": "2026-11-30T23:38:24Z",
+      "id": "b0781d4fb6cfd1395c8e",
+      "image_url": "",
+      "is_breaking": false,
+      "is_long_read": false,
+      "is_must_read": false,
+      "published_at": "2026-11-30T16:17:39Z",
+      "research_track": "",
+      "score": 14,
+      "score_reasons": [
+        "high source",
+        "published within 24 hours",
+        "major-event keyword: introducing, model"
+      ],
+      "section": "ai_engineering",
+      "source_category": "engineering",
+      "source_id": "huggingface_blog",
+      "source_name": "Hugging Face Blog",
+      "title": "Introducing Olmicro: Small, efficient hybrid models built in the open",
+      "url": "https://huggingface.co/blog/allenai/olmicro"
+    },
+    {
+      "authors": [
+        "Russell Brandom"
+      ],
+      "canonical_url": "https://techcrunch.com/2026/11/30/nvidia-tightens-chip-controls-with-new-hires-and-tracking-requirements",
+      "cluster_sources": [
+        "TechCrunch AI"
+      ],
+      "description": "\"We look forward to working with Congress and the Administration to combat smuggling and diversion,\" the company said.",
+      "event_cluster_id": "ab534a9f94d3",
+      "fetched_at": "2026-11-30T23:38:24Z",
+      "id": "ab534a9f94d36bb9573d",
+      "image_url": "",
+      "is_breaking": false,
+      "is_long_read": false,
+      "is_must_read": false,
+      "published_at": "2026-11-30T16:15:45Z",
+      "research_track": "",
+      "score": 14,
+      "score_reasons": [
+        "high source",
+        "published within 24 hours",
+        "major-event keyword: chip"
+      ],
+      "section": "business_policy",
+      "source_category": "industry",
+      "source_id": "techcrunch_ai",
+      "source_name": "TechCrunch AI",
+      "title": "Nvidia tightens chip controls with new hires and tracking requirements",
+      "url": "https://techcrunch.com/2026/11/30/nvidia-tightens-chip-controls-with-new-hires-and-tracking-requirements"
+    },
+    {
+      "also_covered_by": [],
       "authors": [
         "Marina Temkin"
       ],
@@ -641,69 +862,7 @@
       "url": "https://techcrunch.com/2026/11/30/this-startup-uses-ai-to-predict-building-and-bridge-collapses-from-space"
     },
     {
-      "authors": [
-        "Marina Temkin"
-      ],
-      "canonical_url": "https://techcrunch.com/2026/11/30/next-gen-cpu-startup-nuvacore-hits-2-2b-valuation",
-      "cluster_sources": [
-        "TechCrunch AI"
-      ],
-      "description": "The eight-months-old startup raised a $200 million Series A led by Coatue.",
-      "event_cluster_id": "3a6bbf2492cf",
-      "fetched_at": "2026-11-30T16:01:39Z",
-      "id": "3a6bbf2492cfd8dc6879",
-      "image_url": "",
-      "is_breaking": false,
-      "is_long_read": false,
-      "is_must_read": false,
-      "published_at": "2026-11-30T14:11:43Z",
-      "research_track": "",
-      "score": 14,
-      "score_reasons": [
-        "high source",
-        "published within 6 hours",
-        "startup/product signal: startup, Series A, raised"
-      ],
-      "section": "startup_product",
-      "source_category": "industry",
-      "source_id": "techcrunch_ai",
-      "source_name": "TechCrunch AI",
-      "title": "Next-gen CPU startup Nuvacore hits $2.2B valuation",
-      "url": "https://techcrunch.com/2026/11/30/next-gen-cpu-startup-nuvacore-hits-2-2b-valuation"
-    },
-    {
-      "authors": [
-        "stavros"
-      ],
-      "canonical_url": "https://symphony.stavros.io",
-      "cluster_sources": [
-        "Hacker News"
-      ],
-      "description": "Hacker News discussion",
-      "event_cluster_id": "4616c83272b5",
-      "fetched_at": "2026-11-30T16:01:39Z",
-      "id": "hn-50699367",
-      "image_url": "",
-      "is_breaking": false,
-      "is_long_read": false,
-      "is_must_read": false,
-      "published_at": "2026-11-30T13:12:59Z",
-      "research_track": "",
-      "score": 14,
-      "score_reasons": [
-        "medium source",
-        "published within 6 hours",
-        "technical relevance: agent",
-        "startup/product signal: Show HN"
-      ],
-      "section": "startup_product",
-      "source_category": "community",
-      "source_id": "hacker_news",
-      "source_name": "Hacker News",
-      "title": "Show HN: Symphony – sandboxed coding agents you manage like tickets",
-      "url": "https://symphony.stavros.io"
-    },
-    {
+      "also_covered_by": [],
       "authors": [
         "Greater Zurich Area"
       ],
@@ -764,68 +923,37 @@
       "url": "https://simonwillison.net/2026/Nov/29/lennys-podcast"
     },
     {
-      "also_covered_by": [],
       "authors": [
-        "Kate Park"
+        "Will Douglas Heaven"
       ],
-      "canonical_url": "https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body",
+      "canonical_url": "https://www.technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now",
       "cluster_sources": [
-        "TechCrunch AI"
+        "MIT Technology Review - Artificial Intelligence"
       ],
-      "description": "Two startups are exploring the next frontier of wearable technology, bringing electronics directly onto the human eye and skin.",
-      "event_cluster_id": "a3fee5fc8afb",
-      "fetched_at": "2026-11-30T16:01:39Z",
-      "id": "a3fee5fc8afbd7315b29",
+      "description": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. At a conference in the UK’s Houses of Parliament last week, Timothy Gowers, a mathematician at the...",
+      "event_cluster_id": "7c1321a2c59a",
+      "fetched_at": "2026-11-30T23:38:24Z",
+      "id": "7c1321a2c59ac1a5299b",
       "image_url": "",
       "is_breaking": false,
-      "is_long_read": false,
+      "is_long_read": true,
       "is_must_read": false,
-      "published_at": "2026-11-29T21:54:57Z",
-      "research_track": "",
-      "score": 13,
-      "score_reasons": [
-        "high source",
-        "published within 24 hours",
-        "startup/product signal: startup"
-      ],
-      "section": "startup_product",
-      "source_category": "industry",
-      "source_id": "techcrunch_ai",
-      "source_name": "TechCrunch AI",
-      "title": "From smart contact lenses to smart bandages, tech is getting closer to the human body",
-      "url": "https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body"
-    },
-    {
-      "authors": [
-        "Kate Park"
-      ],
-      "canonical_url": "https://techcrunch.com/2026/11/30/taiwans-gigabyte-says-nvidia-server-reportedly-in-china-was-shipped-to-malaysia",
-      "cluster_sources": [
-        "TechCrunch AI"
-      ],
-      "description": "Gigabyte says an Nvidia AI server reportedly found in China was originally shipped to a Malaysian customer.",
-      "event_cluster_id": "680377d631f7",
-      "fetched_at": "2026-11-30T16:01:39Z",
-      "id": "680377d631f793a3b83b",
-      "image_url": "",
-      "is_breaking": false,
-      "is_long_read": false,
-      "is_must_read": false,
-      "published_at": "2026-11-30T15:45:19Z",
+      "published_at": "2026-11-30T18:19:07Z",
       "research_track": "",
       "score": 12,
       "score_reasons": [
         "high source",
         "published within 6 hours"
       ],
-      "section": "business_policy",
-      "source_category": "industry",
-      "source_id": "techcrunch_ai",
-      "source_name": "TechCrunch AI",
-      "title": "Taiwan’s Gigabyte says Nvidia server reportedly in China was shipped to Malaysia",
-      "url": "https://techcrunch.com/2026/11/30/taiwans-gigabyte-says-nvidia-server-reportedly-in-china-was-shipped-to-malaysia"
+      "section": "long_reads",
+      "source_category": "analysis",
+      "source_id": "mit_tr_ai",
+      "source_name": "MIT Technology Review - Artificial Intelligence",
+      "title": "AI has helped crack the No. 1 problem in math. What now?",
+      "url": "https://www.technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now"
     },
     {
+      "also_covered_by": [],
       "authors": [],
       "canonical_url": "https://huggingface.co/blog/nvidia/autofa",
       "cluster_sources": [
@@ -854,6 +982,7 @@
       "url": "https://huggingface.co/blog/nvidia/autofa"
     },
     {
+      "also_covered_by": [],
       "authors": [
         "Thomas Macaulay"
       ],
@@ -884,6 +1013,7 @@
       "url": "https://www.technologyreview.com/2026/11/30/1150009/the-download-ai-prediction-revolution-starlink-iran"
     },
     {
+      "also_covered_by": [],
       "authors": [],
       "canonical_url": "https://huggingface.co/blog/Arm/edge-ai-in-wonderland",
       "cluster_sources": [
@@ -912,6 +1042,7 @@
       "url": "https://huggingface.co/blog/Arm/edge-ai-in-wonderland"
     },
     {
+      "also_covered_by": [],
       "authors": [
         "Grace Huckins"
       ],
@@ -921,7 +1052,7 @@
       ],
       "description": "“Is data failing us?” That was the question AI reporter Grace Huckins set out to answer in their award-winning book proposal, which explored how AI was fundamentally changing science. The resulting book, The Prediction Revolution: AI and...",
       "event_cluster_id": "212234cfad4c",
-      "fetched_at": "2026-11-30T16:01:39Z",
+      "fetched_at": "2026-11-30T23:38:24Z",
       "id": "212234cfad4c34d41ec5",
       "image_url": "",
       "is_breaking": false,
@@ -940,15 +1071,103 @@
       "source_name": "MIT Technology Review - Artificial Intelligence",
       "title": "AI learns from us. How can we learn from AI?",
       "url": "https://www.technologyreview.com/2026/11/30/1149877/ai-learns-from-us-how-can-we-learn-from-ai"
+    },
+    {
+      "authors": [],
+      "canonical_url": "https://www.microsoft.com/en-us/research/blog/forgotten-or-just-hidden-stress-testing-how-ai-models-unlearn",
+      "cluster_sources": [
+        "Microsoft Research Blog"
+      ],
+      "description": "",
+      "event_cluster_id": "d32bb701a094",
+      "fetched_at": "2026-11-30T23:38:24Z",
+      "id": "d32bb701a09401ca70fe",
+      "image_url": "",
+      "is_breaking": false,
+      "is_long_read": false,
+      "is_must_read": false,
+      "published_at": "2026-11-30T00:00:00Z",
+      "research_track": "",
+      "score": 11,
+      "score_reasons": [
+        "medium source",
+        "published within 24 hours",
+        "major-event keyword: model"
+      ],
+      "section": "ai_engineering",
+      "source_category": "research-lab",
+      "source_id": "microsoft_research",
+      "source_name": "Microsoft Research Blog",
+      "title": "Forgotten, or just hidden? Stress testing how AI models unlearn",
+      "url": "https://www.microsoft.com/en-us/research/blog/forgotten-or-just-hidden-stress-testing-how-ai-models-unlearn"
+    },
+    {
+      "authors": [],
+      "canonical_url": "https://research.google/blog/bringing-climate-risk-into-focus-with-genfocal",
+      "cluster_sources": [
+        "Google Research Blog"
+      ],
+      "description": "November 30, 2026",
+      "event_cluster_id": "e8ade8d5cf9c",
+      "fetched_at": "2026-11-30T23:38:24Z",
+      "id": "e8ade8d5cf9c3da968ea",
+      "image_url": "https://storage.googleapis.com/gweb-research2023-media/original_images/GenFocal0-Hero_cropped.jpg",
+      "is_breaking": false,
+      "is_long_read": false,
+      "is_must_read": false,
+      "published_at": "2026-11-30T00:00:00Z",
+      "research_track": "",
+      "score": 8,
+      "score_reasons": [
+        "medium source",
+        "published within 24 hours"
+      ],
+      "section": "ai_engineering",
+      "source_category": "research-lab",
+      "source_id": "google_research",
+      "source_name": "Google Research Blog",
+      "title": "November 30, 2026 Bringing climate risk into focus with GenFocal Climate & Sustainability · Generative AI",
+      "url": "https://research.google/blog/bringing-climate-risk-into-focus-with-genfocal"
+    },
+    {
+      "authors": [
+        "Amit Katwala"
+      ],
+      "canonical_url": "https://www.technologyreview.com/2026/11/30/1150115/explain-ai-potential-threat-encryption",
+      "cluster_sources": [
+        "MIT Technology Review - Artificial Intelligence"
+      ],
+      "description": "MIT Technology Review Explains: Let our writers untangle the complex, messy world of science and technology to help you understand what’s coming next. You can read more from the series here. A frontier lab is rumored to be sitting on a...",
+      "event_cluster_id": "290e789f9c7c",
+      "fetched_at": "2026-11-30T23:38:24Z",
+      "id": "290e789f9c7ca5f7c78a",
+      "image_url": "",
+      "is_breaking": false,
+      "is_long_read": true,
+      "is_must_read": false,
+      "published_at": "2026-11-30T16:40:30Z",
+      "research_track": "",
+      "score": 5,
+      "score_reasons": [
+        "high source",
+        "published within 24 hours",
+        "negative signal: rumor"
+      ],
+      "section": "long_reads",
+      "source_category": "analysis",
+      "source_id": "mit_tr_ai",
+      "source_name": "MIT Technology Review - Artificial Intelligence",
+      "title": "Here’s what you need to know about AI’s potential threat to encryption",
+      "url": "https://www.technologyreview.com/2026/11/30/1150115/explain-ai-potential-threat-encryption"
     }
   ],
-  "date_label": "Monday, November 30, 2026",
-  "generated_at": "2026-11-30T16:01:39Z",
+  "date_label": "Tuesday, December 1, 2026",
+  "generated_at": "2026-11-30T23:38:24Z",
   "summary": {
     "duplicates_removed": 0,
     "failed_sources": 1,
-    "fetched_items": 202,
-    "retained_items": 29,
+    "fetched_items": 207,
+    "retained_items": 36,
     "successful_sources": 20
   },
   "timezone": "Asia/Bangkok"
