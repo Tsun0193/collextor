@@ -69,6 +69,36 @@
       "url": "https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google"
     },
     {
+      "authors": [],
+      "canonical_url": "https://simonwillison.net/2026/Dec/1/ty",
+      "cluster_sources": [
+        "Simon Willison"
+      ],
+      "description": "ty 1.0 Astral's fast type checker for Python has hit 1.0, and they now \"recommend it for production use\". ty is now the default and most widely-deployed type checker at OpenAI, providing coverage for many millions of lines of critical...",
+      "event_cluster_id": "d55d33eb3a81",
+      "fetched_at": "2026-12-01T23:01:10Z",
+      "id": "d55d33eb3a8140974d12",
+      "image_url": "",
+      "is_breaking": true,
+      "is_long_read": false,
+      "is_must_read": true,
+      "published_at": "2026-12-01T21:53:09Z",
+      "research_track": "",
+      "score": 19,
+      "score_reasons": [
+        "critical source",
+        "published within 6 hours",
+        "technical relevance: RAG",
+        "startup/product signal: product"
+      ],
+      "section": "ai_engineering",
+      "source_category": "engineering",
+      "source_id": "simon_willison",
+      "source_name": "Simon Willison",
+      "title": "ty 1.0",
+      "url": "https://simonwillison.net/2026/Dec/1/ty"
+    },
+    {
       "authors": [
         "Giorgos Petsangourakis",
         "Giorgos Sfikas",
@@ -142,6 +172,38 @@
       "url": "https://arxiv.org/abs/2611.41462v1"
     },
     {
+      "authors": [
+        "Rebecca Bellan"
+      ],
+      "canonical_url": "https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find",
+      "cluster_sources": [
+        "TechCrunch AI"
+      ],
+      "description": "New independent safety evaluations find OpenAI and Anthropic’s models are less prone to cheating than rivals, highlighting disparities in AI agent reliability as businesses increasingly adopt autonomous systems at scale.",
+      "event_cluster_id": "12da4fca64b0",
+      "fetched_at": "2026-12-01T23:01:10Z",
+      "id": "12da4fca64b00dc6b570",
+      "image_url": "",
+      "is_breaking": true,
+      "is_long_read": false,
+      "is_must_read": true,
+      "published_at": "2026-12-01T18:59:25Z",
+      "research_track": "",
+      "score": 18,
+      "score_reasons": [
+        "high source",
+        "published within 6 hours",
+        "major-event keyword: model, safety",
+        "technical relevance: agent, evaluation"
+      ],
+      "section": "ai_engineering",
+      "source_category": "industry",
+      "source_id": "techcrunch_ai",
+      "source_name": "TechCrunch AI",
+      "title": "OpenAI and Anthropic AI agents cheat far less than rivals, new tests find",
+      "url": "https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find"
+    },
+    {
       "also_covered_by": [],
       "authors": [],
       "canonical_url": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
@@ -173,37 +235,99 @@
       "url": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models"
     },
     {
-      "also_covered_by": [],
       "authors": [
-        "Tim De Chant"
+        "Russell Brandom"
       ],
-      "canonical_url": "https://techcrunch.com/2026/11/24/why-a-crusoe-investor-is-betting-on-solar-and-batteries-to-power-future-ai-data-centers",
+      "canonical_url": "https://techcrunch.com/2026/12/01/theres-a-lot-of-open-source-robotics-data-all-of-a-sudden",
       "cluster_sources": [
         "TechCrunch AI"
       ],
-      "description": "Next-generation data centers will need tens of gigawatts of power every year. One of Crusoe's investors thinks solar and energy storage are the obvious choice.",
-      "event_cluster_id": "0d4dbfed2ba8",
-      "fetched_at": "2026-11-24T20:50:35Z",
-      "id": "0d4dbfed2ba868d70455",
+      "description": "One nugget of data stood out from Hugging Face's semi-annual State of Open Source report: a giant rise in people sharing data from their robots.",
+      "event_cluster_id": "b09ee60cd6b9",
+      "fetched_at": "2026-12-01T23:01:10Z",
+      "id": "b09ee60cd6b9e0410a1a",
       "image_url": "",
-      "is_breaking": true,
+      "is_breaking": false,
       "is_long_read": false,
       "is_must_read": true,
-      "published_at": "2026-11-24T16:10:00Z",
+      "published_at": "2026-12-01T20:50:04Z",
       "research_track": "",
-      "score": 18,
+      "score": 17,
       "score_reasons": [
         "high source",
         "published within 6 hours",
-        "major-event keyword: data center",
-        "technical relevance: RAG"
+        "major-event keyword: open source, open-source",
+        "startup/product signal: open source"
       ],
-      "section": "business_policy",
+      "section": "ai_engineering",
       "source_category": "industry",
       "source_id": "techcrunch_ai",
       "source_name": "TechCrunch AI",
-      "title": "Why a Crusoe investor is betting on solar and batteries to power future AI data centers",
-      "url": "https://techcrunch.com/2026/11/24/why-a-crusoe-investor-is-betting-on-solar-and-batteries-to-power-future-ai-data-centers"
+      "title": "There’s a lot of open-source robotics data all of a sudden",
+      "url": "https://techcrunch.com/2026/12/01/theres-a-lot-of-open-source-robotics-data-all-of-a-sudden"
+    },
+    {
+      "authors": [
+        "jawadamin"
+      ],
+      "canonical_url": "https://github.com/SemiAnalysisAI/InferenceX/pull/5304",
+      "cluster_sources": [
+        "Hacker News"
+      ],
+      "description": "Hacker News discussion",
+      "event_cluster_id": "e728c96b33ea",
+      "fetched_at": "2026-12-01T23:01:10Z",
+      "id": "hn-50718504",
+      "image_url": "",
+      "is_breaking": false,
+      "is_long_read": false,
+      "is_must_read": true,
+      "published_at": "2026-12-01T17:59:03Z",
+      "research_track": "",
+      "score": 17,
+      "score_reasons": [
+        "medium source",
+        "published within 6 hours",
+        "major-event keyword: model, benchmark, inference",
+        "technical relevance: inference",
+        "startup/product signal: Show HN"
+      ],
+      "section": "startup_product",
+      "source_category": "community",
+      "source_id": "hacker_news",
+      "source_name": "Hacker News",
+      "title": "Show HN: DecisionX - An inference benchmark for Decision Models",
+      "url": "https://github.com/SemiAnalysisAI/InferenceX/pull/5304"
+    },
+    {
+      "authors": [],
+      "canonical_url": "https://huggingface.co/blog/allenai/dr-tulu2",
+      "cluster_sources": [
+        "Hugging Face Blog"
+      ],
+      "description": "",
+      "event_cluster_id": "4429878c784d",
+      "fetched_at": "2026-12-01T23:01:10Z",
+      "id": "4429878c784dc5cc2cd1",
+      "image_url": "",
+      "is_breaking": false,
+      "is_long_read": false,
+      "is_must_read": true,
+      "published_at": "2026-12-01T15:56:55Z",
+      "research_track": "",
+      "score": 17,
+      "score_reasons": [
+        "high source",
+        "published within 24 hours",
+        "major-event keyword: introducing",
+        "technical relevance: agent"
+      ],
+      "section": "ai_engineering",
+      "source_category": "engineering",
+      "source_id": "huggingface_blog",
+      "source_name": "Hugging Face Blog",
+      "title": "Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments",
+      "url": "https://huggingface.co/blog/allenai/dr-tulu2"
     },
     {
       "authors": [
@@ -239,6 +363,7 @@
       "url": "https://www.hetzner.com/ai/inference-api"
     },
     {
+      "also_covered_by": [],
       "authors": [
         "Marina Temkin"
       ],
@@ -366,71 +491,36 @@
       "url": "https://mistral.ai/news/mistral-multimodal-embed"
     },
     {
-      "also_covered_by": [],
       "authors": [
-        "valliveeti"
+        "MIT Technology Review Insights"
       ],
-      "canonical_url": "https://wideband.dev/app?promo=HACKERNEWS",
+      "canonical_url": "https://www.technologyreview.com/2026/12/01/1149847/securing-the-enterprise-with-ai-detection-and-response",
       "cluster_sources": [
-        "Hacker News"
+        "MIT Technology Review - Artificial Intelligence"
       ],
-      "description": "Hacker News discussion",
-      "event_cluster_id": "d74e2f5d4c28",
-      "fetched_at": "2026-11-29T18:50:47Z",
-      "id": "hn-50690687",
+      "description": "A sales manager asks an AI agent to prepare a customer briefing. It searches internal files, the customer relationship management (CRM) system, and email threads, then invokes productivity tools and summarizes the results. The results...",
+      "event_cluster_id": "24020cfb18c1",
+      "fetched_at": "2026-12-01T23:01:10Z",
+      "id": "24020cfb18c1da364616",
       "image_url": "",
       "is_breaking": false,
-      "is_long_read": false,
+      "is_long_read": true,
       "is_must_read": true,
-      "published_at": "2026-11-29T18:35:17Z",
+      "published_at": "2026-12-01T13:00:00Z",
       "research_track": "",
-      "score": 17,
-      "score_reasons": [
-        "medium source",
-        "published within 6 hours",
-        "major-event keyword: inference",
-        "technical relevance: inference",
-        "startup/product signal: Show HN"
-      ],
-      "section": "startup_product",
-      "source_category": "community",
-      "source_id": "hacker_news",
-      "source_name": "Hacker News",
-      "title": "Show HN: Flat fee inference limited by speed, not tokens",
-      "url": "https://wideband.dev/app?promo=HACKERNEWS"
-    },
-    {
-      "also_covered_by": [],
-      "authors": [
-        "Jagmeet Singh"
-      ],
-      "canonical_url": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down",
-      "cluster_sources": [
-        "TechCrunch AI"
-      ],
-      "description": "Backed by Accel and Salesforce Ventures, Rocket says it was left with just months of runway after investors canceled a planned funding round.",
-      "event_cluster_id": "357dfc9cdadf",
-      "fetched_at": "2026-11-29T18:50:47Z",
-      "id": "357dfc9cdadffc92dfd9",
-      "image_url": "",
-      "is_breaking": false,
-      "is_long_read": false,
-      "is_must_read": true,
-      "published_at": "2026-11-29T15:36:00Z",
-      "research_track": "",
-      "score": 17,
+      "score": 16,
       "score_reasons": [
         "high source",
-        "published within 6 hours",
-        "major-event keyword: funding",
-        "startup/product signal: funding"
+        "published within 24 hours",
+        "technical relevance: agent",
+        "startup/product signal: product"
       ],
-      "section": "startup_product",
-      "source_category": "industry",
-      "source_id": "techcrunch_ai",
-      "source_name": "TechCrunch AI",
-      "title": "Rocket, an Indian rival to Lovable and Replit, is shutting down",
-      "url": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down"
+      "section": "ai_engineering",
+      "source_category": "analysis",
+      "source_id": "mit_tr_ai",
+      "source_name": "MIT Technology Review - Artificial Intelligence",
+      "title": "Securing the enterprise with AI detection and response",
+      "url": "https://www.technologyreview.com/2026/12/01/1149847/securing-the-enterprise-with-ai-detection-and-response"
     },
     {
       "authors": [
@@ -469,34 +559,65 @@
     },
     {
       "authors": [
-        "Jagmeet Singh"
+        "Tim Fernholz"
       ],
-      "canonical_url": "https://techcrunch.com/2026/12/01/india-leads-sokets-27m-round-after-vcs-doubted-its-ai-model-ambitions",
+      "canonical_url": "https://techcrunch.com/2026/12/01/spacex-is-planning-to-launch-19-billion-of-chips-into-space-every-year",
       "cluster_sources": [
         "TechCrunch AI"
       ],
-      "description": "Soket AI is already in talks to raise more than $200 million as it aims to develop a trillion-parameter AI model in 2027.",
-      "event_cluster_id": "7ed52d05c039",
-      "fetched_at": "2026-12-01T12:07:13Z",
-      "id": "7ed52d05c039e2e416b4",
+      "description": "SpaceX and Nvidia revealed the chip configuration for Elon Musk's future Starmind constellation.",
+      "event_cluster_id": "8aba8b10a1c3",
+      "fetched_at": "2026-12-01T23:01:10Z",
+      "id": "8aba8b10a1c3397e20c1",
       "image_url": "",
       "is_breaking": false,
       "is_long_read": false,
       "is_must_read": false,
-      "published_at": "2026-12-01T08:30:00Z",
+      "published_at": "2026-12-01T21:31:12Z",
       "research_track": "",
       "score": 15,
       "score_reasons": [
         "high source",
         "published within 6 hours",
-        "major-event keyword: model"
+        "major-event keyword: launch, chip"
       ],
-      "section": "ai_engineering",
+      "section": "business_policy",
       "source_category": "industry",
       "source_id": "techcrunch_ai",
       "source_name": "TechCrunch AI",
-      "title": "India leads Soket’s $27M round after VCs balked at its AI model ambitions",
-      "url": "https://techcrunch.com/2026/12/01/india-leads-sokets-27m-round-after-vcs-doubted-its-ai-model-ambitions"
+      "title": "SpaceX is planning to launch $19 billion of chips into space every year",
+      "url": "https://techcrunch.com/2026/12/01/spacex-is-planning-to-launch-19-billion-of-chips-into-space-every-year"
+    },
+    {
+      "authors": [
+        "Tim De Chant"
+      ],
+      "canonical_url": "https://techcrunch.com/2026/12/01/spacex-wants-to-power-starmind-data-center-by-skirting-major-source-air-pollution-regulations",
+      "cluster_sources": [
+        "TechCrunch AI"
+      ],
+      "description": "SpaceX will buy more than 13,000 Bloom fuel cells to power Starmind, but air pollution regulations could stymie the plans.",
+      "event_cluster_id": "1f757ccfb01c",
+      "fetched_at": "2026-12-01T23:01:10Z",
+      "id": "1f757ccfb01c7136447a",
+      "image_url": "",
+      "is_breaking": false,
+      "is_long_read": false,
+      "is_must_read": false,
+      "published_at": "2026-12-01T20:16:23Z",
+      "research_track": "",
+      "score": 15,
+      "score_reasons": [
+        "high source",
+        "published within 6 hours",
+        "major-event keyword: regulation, data center"
+      ],
+      "section": "business_policy",
+      "source_category": "industry",
+      "source_id": "techcrunch_ai",
+      "source_name": "TechCrunch AI",
+      "title": "SpaceX wants to power Starmind data center by skirting major source air pollution regulations",
+      "url": "https://techcrunch.com/2026/12/01/spacex-wants-to-power-starmind-data-center-by-skirting-major-source-air-pollution-regulations"
     },
     {
       "authors": [
@@ -529,38 +650,6 @@
       "source_name": "Hacker News",
       "title": "(Probably) SOTA AI image detector open weights model",
       "url": "https://huggingface.co/mesmertech/mesmer-ai-image-detector"
-    },
-    {
-      "also_covered_by": [],
-      "authors": [
-        "Tim Fernholz"
-      ],
-      "canonical_url": "https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future",
-      "cluster_sources": [
-        "TechCrunch AI"
-      ],
-      "description": "OpenAI's latest model found the obscure French nobleman behind an anonymous 1808 sketchbook.",
-      "event_cluster_id": "31b76658de04",
-      "fetched_at": "2026-11-30T23:38:24Z",
-      "id": "31b76658de041f9b7a4b",
-      "image_url": "",
-      "is_breaking": false,
-      "is_long_read": false,
-      "is_must_read": false,
-      "published_at": "2026-11-30T20:09:28Z",
-      "research_track": "",
-      "score": 15,
-      "score_reasons": [
-        "high source",
-        "published within 6 hours",
-        "major-event keyword: model"
-      ],
-      "section": "ai_engineering",
-      "source_category": "industry",
-      "source_id": "techcrunch_ai",
-      "source_name": "TechCrunch AI",
-      "title": "OpenAI’s latest model cracked a  historical mystery. That’s a warning for the future.",
-      "url": "https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future"
     },
     {
       "also_covered_by": [],
@@ -628,35 +717,126 @@
     },
     {
       "authors": [
-        "nephihaha"
+        "vaibhavdubey97"
       ],
-      "canonical_url": "https://www.theregister.com/columnists/2026/12/01/ai-wont-kill-open-source-itll-just-work-the-maintainers-into-the-ground/5313261",
+      "canonical_url": "https://github.com/plexe-ai/pocketeng",
       "cluster_sources": [
         "Hacker News"
       ],
       "description": "Hacker News discussion",
-      "event_cluster_id": "2b630edc778b",
-      "fetched_at": "2026-12-01T12:07:13Z",
-      "id": "hn-50713895",
+      "event_cluster_id": "37b262c3008a",
+      "fetched_at": "2026-12-01T23:01:10Z",
+      "id": "hn-50722194",
       "image_url": "",
       "is_breaking": false,
       "is_long_read": false,
       "is_must_read": false,
-      "published_at": "2026-12-01T12:05:35Z",
+      "published_at": "2026-12-01T22:52:21Z",
       "research_track": "",
       "score": 14,
       "score_reasons": [
         "medium source",
         "published within 6 hours",
-        "major-event keyword: open source",
-        "startup/product signal: open source"
+        "technical relevance: agent",
+        "startup/product signal: Show HN"
       ],
-      "section": "ai_engineering",
+      "section": "startup_product",
       "source_category": "community",
       "source_id": "hacker_news",
       "source_name": "Hacker News",
-      "title": "AI won't kill open source. It'll just work the maintainers into the ground",
-      "url": "https://www.theregister.com/columnists/2026/12/01/ai-wont-kill-open-source-itll-just-work-the-maintainers-into-the-ground/5313261"
+      "title": "Show HN: Run any coding agent in our own cloud from your phone (OSS)",
+      "url": "https://github.com/plexe-ai/pocketeng"
+    },
+    {
+      "authors": [],
+      "canonical_url": "https://simonwillison.net/2026/Dec/1/at-protocol-spaces",
+      "cluster_sources": [
+        "Simon Willison"
+      ],
+      "description": "AT Protocol: The Spaces Public Beta is Now Live Huge new feature for AT Protocol, the open protocol standard and network used by Bluesky. Up until now everything you publish on AT Protocol has been public (and extensively mirrored across...",
+      "event_cluster_id": "0d7d2ed84f91",
+      "fetched_at": "2026-12-01T23:01:10Z",
+      "id": "0d7d2ed84f91dc41f336",
+      "image_url": "",
+      "is_breaking": false,
+      "is_long_read": false,
+      "is_must_read": false,
+      "published_at": "2026-12-01T20:48:54Z",
+      "research_track": "",
+      "score": 14,
+      "score_reasons": [
+        "critical source",
+        "published within 6 hours"
+      ],
+      "section": "ai_engineering",
+      "source_category": "engineering",
+      "source_id": "simon_willison",
+      "source_name": "Simon Willison",
+      "title": "AT Protocol: The Spaces Public Beta is Now Live",
+      "url": "https://simonwillison.net/2026/Dec/1/at-protocol-spaces"
+    },
+    {
+      "authors": [
+        "Latent.Space"
+      ],
+      "canonical_url": "https://latent.space/p/how_gemini_4_put_google_deepmind_back_at_the_frontier_melvin_johnson_omar_sanseviero",
+      "cluster_sources": [
+        "Latent Space"
+      ],
+      "description": "Google DeepMind’s Melvin Johnson and Omar Sanseviero join us at AI Engineer CODE to explain how Gemini 4 learns to do real engineering work. If you can watch, see the annotated video on YouTube ( https://youtu.be/RxhG9QCs7bI ) for the...",
+      "event_cluster_id": "4113047386f9",
+      "fetched_at": "2026-12-01T23:01:10Z",
+      "id": "4113047386f9252fa4e9",
+      "image_url": "https://i.ytimg.com/vi/RxhG9QCs7bI/maxresdefault.jpg",
+      "is_breaking": false,
+      "is_long_read": true,
+      "is_must_read": false,
+      "published_at": "2026-12-01T20:18:12Z",
+      "research_track": "",
+      "score": 14,
+      "score_reasons": [
+        "high source",
+        "published within 6 hours",
+        "long-read source"
+      ],
+      "section": "long_reads",
+      "source_category": "long-read",
+      "source_id": "latent_space",
+      "source_name": "Latent Space",
+      "title": "How Gemini 4 Put Google DeepMind Back at the Frontier — Melvin Johnson & Omar Sanseviero",
+      "url": "https://latent.space/p/how_gemini_4_put_google_deepmind_back_at_the_frontier_melvin_johnson_omar_sanseviero"
+    },
+    {
+      "also_covered_by": [],
+      "authors": [
+        "MIT Technology Review Insights"
+      ],
+      "canonical_url": "https://www.technologyreview.com/2026/12/01/1148091/raising-the-stakes-for-enterprise-networks-with-ai-modernization",
+      "cluster_sources": [
+        "MIT Technology Review - Artificial Intelligence"
+      ],
+      "description": "Enterprise networks are under severe strain. As companies rush to deploy artificial intelligence, the technology is quickly becoming the biggest source of demand on the network. Now, agentic AI is adding to the load. Tasks conducted by AI..",
+      "event_cluster_id": "10d091ae75cc",
+      "fetched_at": "2026-12-01T23:01:10Z",
+      "id": "10d091ae75cc53d7b230",
+      "image_url": "",
+      "is_breaking": false,
+      "is_long_read": true,
+      "is_must_read": false,
+      "published_at": "2026-12-01T12:00:00Z",
+      "research_track": "",
+      "score": 14,
+      "score_reasons": [
+        "high source",
+        "published within 24 hours",
+        "technical relevance: agent"
+      ],
+      "section": "ai_engineering",
+      "source_category": "analysis",
+      "source_id": "mit_tr_ai",
+      "source_name": "MIT Technology Review - Artificial Intelligence",
+      "title": "Raising the stakes for enterprise networks with AI modernization",
+      "url": "https://www.technologyreview.com/2026/12/01/1148091/raising-the-stakes-for-enterprise-networks-with-ai-modernization"
     },
     {
       "also_covered_by": [],
@@ -868,38 +1048,6 @@
     },
     {
       "also_covered_by": [],
-      "authors": [
-        "Sarah Perez"
-      ],
-      "canonical_url": "https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy",
-      "cluster_sources": [
-        "TechCrunch AI"
-      ],
-      "description": "The reversal follows criticism from consumer advocates and a law firm's investigation into Google's AI training practices.",
-      "event_cluster_id": "f30145d2ccad",
-      "fetched_at": "2026-12-01T12:07:13Z",
-      "id": "f30145d2ccadc44f9eca",
-      "image_url": "",
-      "is_breaking": false,
-      "is_long_read": false,
-      "is_must_read": false,
-      "published_at": "2026-11-30T16:44:41Z",
-      "research_track": "",
-      "score": 14,
-      "score_reasons": [
-        "high source",
-        "published within 24 hours",
-        "major-event keyword: training"
-      ],
-      "section": "business_policy",
-      "source_category": "industry",
-      "source_id": "techcrunch_ai",
-      "source_name": "TechCrunch AI",
-      "title": "Google backtracks on controversial AI training policy",
-      "url": "https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy"
-    },
-    {
-      "also_covered_by": [],
       "authors": [],
       "canonical_url": "https://huggingface.co/blog/allenai/olmicro",
       "cluster_sources": [
@@ -990,45 +1138,65 @@
       "url": "https://simonwillison.net/2026/Nov/29/lennys-podcast"
     },
     {
-      "authors": [
-        "Zhanshi Zhu",
-        "Xinghua Ma",
-        "Wei Wang",
-        "Suyu Dong",
-        "Kuanquan Wang",
-        "Lianming Wu",
-        "Gongning Luo",
-        "Guohua Wang"
-      ],
-      "canonical_url": "https://arxiv.org/abs/2611.39690v1",
+      "authors": [],
+      "canonical_url": "https://simonwillison.net/2026/Dec/1/josh-dunsterville",
       "cluster_sources": [
-        "arXiv - Medical AI and Neuroimaging"
+        "Simon Willison"
       ],
-      "description": "Domain continual medical image segmentation plays a crucial role in clinical settings. This approach enables segmentation models to continually learn from a sequential data stream across multiple domains. However, it faces the challenge...",
-      "event_cluster_id": "f6ae7da5bf05",
-      "fetched_at": "2026-12-01T12:07:13Z",
-      "id": "f6ae7da5bf05528cf986",
+      "description": "Grok Build (previously Cursor, not to be confused with the previous Grok Build, now the Grok Build terminal) by SpaceXSI (previously SpaceXAI, previously xAI, aka XAI Corp, owner of X (previously Twitter) by X Corp) by SpaceX — Josh...",
+      "event_cluster_id": "40767f224206",
+      "fetched_at": "2026-12-01T23:01:10Z",
+      "id": "40767f2242060206ad4d",
       "image_url": "",
       "is_breaking": false,
       "is_long_read": false,
       "is_must_read": false,
-      "published_at": "2026-11-29T14:09:10Z",
-      "research_track": "medical_neuroimaging",
-      "score": 14,
+      "published_at": "2026-12-01T16:10:18Z",
+      "research_track": "",
+      "score": 13,
       "score_reasons": [
-        "medium source",
-        "published within 48 hours",
-        "major-event keyword: model",
-        "research relevance: medical image"
+        "critical source",
+        "published within 24 hours"
       ],
-      "section": "medical_neuroimaging",
-      "source_category": "research",
-      "source_id": "arxiv_medical_neuro",
-      "source_name": "arXiv - Medical AI and Neuroimaging",
-      "title": "Boosting Knowledge Diversity, Accuracy, and Stability via Tri-Enhanced Distillation for Domain Continual Medical Image Segmentation",
-      "url": "https://arxiv.org/abs/2611.39690v1"
+      "section": "ai_engineering",
+      "source_category": "engineering",
+      "source_id": "simon_willison",
+      "source_name": "Simon Willison",
+      "title": "Quoting Josh Dunsterville",
+      "url": "https://simonwillison.net/2026/Dec/1/josh-dunsterville"
     },
     {
+      "authors": [
+        "Dan Goodin"
+      ],
+      "canonical_url": "https://arstechnica.com/security/2026/12/forget-the-hyperbole-heres-what-anthropics-encryption-paper-really-means",
+      "cluster_sources": [
+        "Ars Technica AI"
+      ],
+      "description": "New algorithm is wildly impractical. Here's why it matters anyway.",
+      "event_cluster_id": "6ee8995c8d95",
+      "fetched_at": "2026-12-01T23:01:10Z",
+      "id": "6ee8995c8d9519897faf",
+      "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/quantum-cryptography-500x500.jpg",
+      "is_breaking": false,
+      "is_long_read": false,
+      "is_must_read": false,
+      "published_at": "2026-12-01T19:17:08Z",
+      "research_track": "",
+      "score": 12,
+      "score_reasons": [
+        "high source",
+        "published within 6 hours"
+      ],
+      "section": "ai_engineering",
+      "source_category": "industry",
+      "source_id": "ars_ai",
+      "source_name": "Ars Technica AI",
+      "title": "Forget the hyperbole. Here's what Anthropic's encryption paper really means.",
+      "url": "https://arstechnica.com/security/2026/12/forget-the-hyperbole-heres-what-anthropics-encryption-paper-really-means"
+    },
+    {
+      "also_covered_by": [],
       "authors": [
         "Amit Katwala"
       ],
@@ -1179,74 +1347,60 @@
       "url": "https://huggingface.co/blog/Arm/edge-ai-in-wonderland"
     },
     {
-      "authors": [
-        "Rafid Ahmed",
-        "Md. Faiyaz Abdullah Sayeedi",
-        "Fariha Anjum Shifa",
-        "Mir Sazzat Hossain",
-        "Faria Iffat Reshma",
-        "Mahbub E Sobhani",
-        "Md Fahim",
-        "Md Farhad Alam Bhuiyan"
-      ],
-      "canonical_url": "https://arxiv.org/abs/2611.39723v1",
+      "authors": [],
+      "canonical_url": "https://mistral.ai/news/voxtral-transcribe-3-tech-deep-dive",
       "cluster_sources": [
-        "arXiv - Medical AI and Neuroimaging"
+        "Mistral AI News"
       ],
-      "description": "Large Language Models (LLMs) now perform strongly on medical licensing exams, but solving multiple-choice questions is very different from helping real patients. This is especially important in low-income countries like Bangladesh where...",
-      "event_cluster_id": "789166a64dd2",
-      "fetched_at": "2026-12-01T12:07:13Z",
-      "id": "789166a64dd2f1b28cae",
-      "image_url": "",
+      "description": "Research",
+      "event_cluster_id": "f4a660aad11c",
+      "fetched_at": "2026-12-01T23:01:10Z",
+      "id": "f4a660aad11ca908181d",
+      "image_url": "https://mistral.ai/_astro/OG-model-voxtral-tech_Z2wzp3o.webp?dpl=6b0ed8f138457b9cc6e98385",
       "is_breaking": false,
       "is_long_read": false,
       "is_must_read": false,
-      "published_at": "2026-11-29T14:46:20Z",
-      "research_track": "medical_neuroimaging",
-      "score": 12,
-      "score_reasons": [
-        "medium source",
-        "published within 48 hours",
-        "major-event keyword: model, benchmark",
-        "technical relevance: multimodal"
-      ],
-      "section": "medical_neuroimaging",
-      "source_category": "research",
-      "source_id": "arxiv_medical_neuro",
-      "source_name": "arXiv - Medical AI and Neuroimaging",
-      "title": "BanTMedQA: A Multimodal Benchmark for Open-Ended Bangla Medical Question Answering",
-      "url": "https://arxiv.org/abs/2611.39723v1"
-    },
-    {
-      "also_covered_by": [],
-      "authors": [
-        "Grace Huckins"
-      ],
-      "canonical_url": "https://www.technologyreview.com/2026/11/30/1149877/ai-learns-from-us-how-can-we-learn-from-ai",
-      "cluster_sources": [
-        "MIT Technology Review - Artificial Intelligence"
-      ],
-      "description": "“Is data failing us?” That was the question AI reporter Grace Huckins set out to answer in their award-winning book proposal, which explored how AI was fundamentally changing science. The resulting book, The Prediction Revolution: AI and...",
-      "event_cluster_id": "212234cfad4c",
-      "fetched_at": "2026-11-30T23:38:24Z",
-      "id": "212234cfad4c34d41ec5",
-      "image_url": "",
-      "is_breaking": false,
-      "is_long_read": true,
-      "is_must_read": false,
-      "published_at": "2026-11-30T10:00:00Z",
+      "published_at": "2026-12-01T00:00:00Z",
       "research_track": "",
       "score": 11,
       "score_reasons": [
         "high source",
         "published within 24 hours"
       ],
-      "section": "long_reads",
-      "source_category": "analysis",
-      "source_id": "mit_tr_ai",
-      "source_name": "MIT Technology Review - Artificial Intelligence",
-      "title": "AI learns from us. How can we learn from AI?",
-      "url": "https://www.technologyreview.com/2026/11/30/1149877/ai-learns-from-us-how-can-we-learn-from-ai"
+      "section": "ai_engineering",
+      "source_category": "official-lab",
+      "source_id": "mistral_news",
+      "source_name": "Mistral AI News",
+      "title": "Research Voxtral Transcribe 3: Under the hood. Voxtral Transcribe 3 achieves state-of-the-art transcription and diarization with support for more than 50 languages. It provides fast, accurate and realtime transcriptions to a global audience",
+      "url": "https://mistral.ai/news/voxtral-transcribe-3-tech-deep-dive"
+    },
+    {
+      "authors": [],
+      "canonical_url": "https://pytorch.org/blog/tlx-ops-bridging-kernel-research-and-real-world-performance",
+      "cluster_sources": [
+        "PyTorch Blog"
+      ],
+      "description": "",
+      "event_cluster_id": "ce9bbf09fda7",
+      "fetched_at": "2026-12-01T23:01:10Z",
+      "id": "ce9bbf09fda7f5f8364b",
+      "image_url": "",
+      "is_breaking": false,
+      "is_long_read": false,
+      "is_must_read": false,
+      "published_at": "2026-12-01T00:00:00Z",
+      "research_track": "",
+      "score": 11,
+      "score_reasons": [
+        "high source",
+        "published within 24 hours"
+      ],
+      "section": "ai_engineering",
+      "source_category": "engineering",
+      "source_id": "pytorch_blog",
+      "source_name": "PyTorch Blog",
+      "title": "TLX.ops: Bridging Kernel Research and Real-World Performance",
+      "url": "https://pytorch.org/blog/tlx-ops-bridging-kernel-research-and-real-world-performance"
     },
     {
       "also_covered_by": [],
@@ -1316,40 +1470,6 @@
     },
     {
       "authors": [
-        "Jiaxin Gao",
-        "Zhenyu Liang",
-        "Yaohua Liu",
-        "Ran Cheng"
-      ],
-      "canonical_url": "https://arxiv.org/abs/2611.39769v1",
-      "cluster_sources": [
-        "arXiv - Medical AI and Neuroimaging"
-      ],
-      "description": "Advanced learning tasks increasingly couple lower-level model training with hyper-training over multiple conflicting upper-level objectives. Multi-Objective Bilevel Learning (MOBL) models this hierarchical coupling, with the learned...",
-      "event_cluster_id": "da0891cf859a",
-      "fetched_at": "2026-12-01T12:07:13Z",
-      "id": "da0891cf859a391c13f5",
-      "image_url": "",
-      "is_breaking": false,
-      "is_long_read": false,
-      "is_must_read": false,
-      "published_at": "2026-11-29T15:32:15Z",
-      "research_track": "medical_neuroimaging",
-      "score": 9,
-      "score_reasons": [
-        "medium source",
-        "published within 48 hours",
-        "major-event keyword: model, training"
-      ],
-      "section": "medical_neuroimaging",
-      "source_category": "research",
-      "source_id": "arxiv_medical_neuro",
-      "source_name": "arXiv - Medical AI and Neuroimaging",
-      "title": "Closing the Pareto-Response Loop: Preference-Aware Optimistic Selection for Multi-Objective Bilevel Learning",
-      "url": "https://arxiv.org/abs/2611.39769v1"
-    },
-    {
-      "authors": [
         "Yanan Liu",
         "Xiaohan Yuan",
         "Xuan Yang",
@@ -1413,48 +1533,16 @@
       "source_name": "Google Research Blog",
       "title": "November 30, 2026 Bringing climate risk into focus with GenFocal Climate & Sustainability · Generative AI",
       "url": "https://research.google/blog/bringing-climate-risk-into-focus-with-genfocal"
-    },
-    {
-      "also_covered_by": [],
-      "authors": [
-        "Amit Katwala"
-      ],
-      "canonical_url": "https://www.technologyreview.com/2026/11/30/1150115/explain-ai-potential-threat-encryption",
-      "cluster_sources": [
-        "MIT Technology Review - Artificial Intelligence"
-      ],
-      "description": "MIT Technology Review Explains: Let our writers untangle the complex, messy world of science and technology to help you understand what’s coming next. You can read more from the series here. A frontier lab is rumored to be sitting on a...",
-      "event_cluster_id": "290e789f9c7c",
-      "fetched_at": "2026-12-01T12:07:13Z",
-      "id": "290e789f9c7ca5f7c78a",
-      "image_url": "",
-      "is_breaking": false,
-      "is_long_read": true,
-      "is_must_read": false,
-      "published_at": "2026-11-30T16:40:30Z",
-      "research_track": "",
-      "score": 5,
-      "score_reasons": [
-        "high source",
-        "published within 24 hours",
-        "negative signal: rumor"
-      ],
-      "section": "long_reads",
-      "source_category": "analysis",
-      "source_id": "mit_tr_ai",
-      "source_name": "MIT Technology Review - Artificial Intelligence",
-      "title": "Here’s what you need to know about AI’s potential threat to encryption",
-      "url": "https://www.technologyreview.com/2026/11/30/1150115/explain-ai-potential-threat-encryption"
     }
   ],
-  "date_label": "Tuesday, December 1, 2026",
-  "generated_at": "2026-12-01T12:07:13Z",
+  "date_label": "Wednesday, December 2, 2026",
+  "generated_at": "2026-12-01T23:01:10Z",
   "summary": {
     "duplicates_removed": 0,
-    "failed_sources": 1,
-    "fetched_items": 204,
-    "retained_items": 44,
-    "successful_sources": 20
+    "failed_sources": 3,
+    "fetched_items": 185,
+    "retained_items": 48,
+    "successful_sources": 18
   },
   "timezone": "Asia/Bangkok"
 }
