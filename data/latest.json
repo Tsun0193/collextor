@@ -69,6 +69,7 @@
       "url": "https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google"
     },
     {
+      "also_covered_by": [],
       "authors": [],
       "canonical_url": "https://simonwillison.net/2026/Dec/1/ty",
       "cluster_sources": [
@@ -172,6 +173,37 @@
       "url": "https://arxiv.org/abs/2611.41462v1"
     },
     {
+      "authors": [],
+      "canonical_url": "https://simonwillison.net/2026/Dec/1/large-csv-imports-in-datasette-datasette-advent-day-1",
+      "cluster_sources": [
+        "Simon Willison"
+      ],
+      "description": "Large CSV imports in Datasette (Datasette Advent Day 1) My open source project Datasette has accumulated a lot of new features this year that I haven't done a great job in explaining. I've decided to fix that this December through an...",
+      "event_cluster_id": "62e8e92eeec2",
+      "fetched_at": "2026-12-02T08:12:23Z",
+      "id": "62e8e92eeec2c78afa97",
+      "image_url": "",
+      "is_breaking": true,
+      "is_long_read": false,
+      "is_must_read": true,
+      "published_at": "2026-12-01T23:59:01Z",
+      "research_track": "",
+      "score": 18,
+      "score_reasons": [
+        "critical source",
+        "published within 24 hours",
+        "major-event keyword: open source",
+        "startup/product signal: open source"
+      ],
+      "section": "ai_engineering",
+      "source_category": "engineering",
+      "source_id": "simon_willison",
+      "source_name": "Simon Willison",
+      "title": "Large CSV imports in Datasette (Datasette Advent Day 1)",
+      "url": "https://simonwillison.net/2026/Dec/1/large-csv-imports-in-datasette-datasette-advent-day-1"
+    },
+    {
+      "also_covered_by": [],
       "authors": [
         "Rebecca Bellan"
       ],
@@ -235,6 +267,7 @@
       "url": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models"
     },
     {
+      "also_covered_by": [],
       "authors": [
         "Russell Brandom"
       ],
@@ -298,36 +331,6 @@
       "source_name": "Hacker News",
       "title": "Show HN: DecisionX - An inference benchmark for Decision Models",
       "url": "https://github.com/SemiAnalysisAI/InferenceX/pull/5304"
-    },
-    {
-      "authors": [],
-      "canonical_url": "https://huggingface.co/blog/allenai/dr-tulu2",
-      "cluster_sources": [
-        "Hugging Face Blog"
-      ],
-      "description": "",
-      "event_cluster_id": "4429878c784d",
-      "fetched_at": "2026-12-01T23:01:10Z",
-      "id": "4429878c784dc5cc2cd1",
-      "image_url": "",
-      "is_breaking": false,
-      "is_long_read": false,
-      "is_must_read": true,
-      "published_at": "2026-12-01T15:56:55Z",
-      "research_track": "",
-      "score": 17,
-      "score_reasons": [
-        "high source",
-        "published within 24 hours",
-        "major-event keyword: introducing",
-        "technical relevance: agent"
-      ],
-      "section": "ai_engineering",
-      "source_category": "engineering",
-      "source_id": "huggingface_blog",
-      "source_name": "Hugging Face Blog",
-      "title": "Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments",
-      "url": "https://huggingface.co/blog/allenai/dr-tulu2"
     },
     {
       "authors": [
@@ -460,37 +463,39 @@
       "url": "https://arstechnica.com/information-technology/2026/11/amazon-takes-another-shot-at-productivity-software-this-time-with-ai-agents"
     },
     {
-      "also_covered_by": [],
-      "authors": [],
-      "canonical_url": "https://mistral.ai/news/mistral-multimodal-embed",
-      "cluster_sources": [
-        "Mistral AI News"
+      "authors": [
+        "swyx .ai, Richard MacManus"
       ],
-      "description": "Research",
-      "event_cluster_id": "47bb3376ffa7",
-      "fetched_at": "2026-11-30T23:38:24Z",
-      "id": "47bb3376ffa7931ebf73",
-      "image_url": "https://mistral.ai/_astro/Thumbnail-Blog-%20Clipstral_Z7R0PO.webp?dpl=6b0d8e766ca594657c6dc97e",
+      "canonical_url": "https://latent.space/p/ainews-amazon-ergo-1-1t-a55b-new-us-open-weights-leader-beating-thinky",
+      "cluster_sources": [
+        "Latent Space"
+      ],
+      "description": "December 1, 2026 — Amazon, the open frontier lab?",
+      "event_cluster_id": "686d9e84c7a1",
+      "fetched_at": "2026-12-02T08:12:23Z",
+      "id": "686d9e84c7a18864ef62",
+      "image_url": "",
       "is_breaking": false,
-      "is_long_read": false,
+      "is_long_read": true,
       "is_must_read": true,
-      "published_at": "2026-11-30T00:00:00Z",
+      "published_at": "2026-12-02T00:02:51Z",
       "research_track": "",
-      "score": 17,
+      "score": 16,
       "score_reasons": [
         "high source",
         "published within 24 hours",
-        "major-event keyword: introducing, model, open-weight",
-        "technical relevance: multimodal"
+        "technical relevance: open weights",
+        "long-read source"
       ],
-      "section": "ai_engineering",
-      "source_category": "official-lab",
-      "source_id": "mistral_news",
-      "source_name": "Mistral AI News",
-      "title": "Research Introducing Mistral Multimodal Embed Mistral Multimodal Embed, aka Clipstral, is an open-weight 1.2B multimodal embedding model for images, videos and multilingual text, leading zero-shot classification and retrieval. November 30, ",
-      "url": "https://mistral.ai/news/mistral-multimodal-embed"
+      "section": "long_reads",
+      "source_category": "long-read",
+      "source_id": "latent_space",
+      "source_name": "Latent Space",
+      "title": "[AINews] Amazon Ergo 1.1T-A55B: new US Open Weights Leader... beating Thinky?",
+      "url": "https://latent.space/p/ainews-amazon-ergo-1-1t-a55b-new-us-open-weights-leader-beating-thinky"
     },
     {
+      "also_covered_by": [],
       "authors": [
         "MIT Technology Review Insights"
       ],
@@ -500,7 +505,7 @@
       ],
       "description": "A sales manager asks an AI agent to prepare a customer briefing. It searches internal files, the customer relationship management (CRM) system, and email threads, then invokes productivity tools and summarizes the results. The results...",
       "event_cluster_id": "24020cfb18c1",
-      "fetched_at": "2026-12-01T23:01:10Z",
+      "fetched_at": "2026-12-02T08:12:23Z",
       "id": "24020cfb18c1da364616",
       "image_url": "",
       "is_breaking": false,
@@ -558,6 +563,42 @@
       "url": "https://arxiv.org/abs/2611.41871v1"
     },
     {
+      "also_covered_by": [
+        "Hugging Face Blog"
+      ],
+      "authors": [
+        "tokepi"
+      ],
+      "canonical_url": "https://allenai.org/blog/dr-tulu2",
+      "cluster_sources": [
+        "Hacker News"
+      ],
+      "description": "Hacker News discussion",
+      "event_cluster_id": "b33cf235c00d",
+      "fetched_at": "2026-12-02T08:12:23Z",
+      "id": "hn-50726492",
+      "image_url": "",
+      "is_breaking": false,
+      "is_long_read": false,
+      "is_must_read": false,
+      "published_at": "2026-12-02T08:09:52Z",
+      "research_track": "",
+      "score": 15,
+      "score_reasons": [
+        "medium source",
+        "published within 6 hours",
+        "technical relevance: agent",
+        "covered by multiple configured sources"
+      ],
+      "section": "ai_engineering",
+      "source_category": "community",
+      "source_id": "hacker_news",
+      "source_name": "Hacker News",
+      "title": "DR Tulu 2: An open deep research agent trained in diverse simulated environments",
+      "url": "https://allenai.org/blog/dr-tulu2"
+    },
+    {
+      "also_covered_by": [],
       "authors": [
         "Tim Fernholz"
       ],
@@ -589,6 +630,7 @@
       "url": "https://techcrunch.com/2026/12/01/spacex-is-planning-to-launch-19-billion-of-chips-into-space-every-year"
     },
     {
+      "also_covered_by": [],
       "authors": [
         "Tim De Chant"
       ],
@@ -716,38 +758,7 @@
       "url": "https://techcrunch.com/podcast/ai-data-centers-are-becoming-harder-to-build-and-neoclouds-are-feeling-it"
     },
     {
-      "authors": [
-        "vaibhavdubey97"
-      ],
-      "canonical_url": "https://github.com/plexe-ai/pocketeng",
-      "cluster_sources": [
-        "Hacker News"
-      ],
-      "description": "Hacker News discussion",
-      "event_cluster_id": "37b262c3008a",
-      "fetched_at": "2026-12-01T23:01:10Z",
-      "id": "hn-50722194",
-      "image_url": "",
-      "is_breaking": false,
-      "is_long_read": false,
-      "is_must_read": false,
-      "published_at": "2026-12-01T22:52:21Z",
-      "research_track": "",
-      "score": 14,
-      "score_reasons": [
-        "medium source",
-        "published within 6 hours",
-        "technical relevance: agent",
-        "startup/product signal: Show HN"
-      ],
-      "section": "startup_product",
-      "source_category": "community",
-      "source_id": "hacker_news",
-      "source_name": "Hacker News",
-      "title": "Show HN: Run any coding agent in our own cloud from your phone (OSS)",
-      "url": "https://github.com/plexe-ai/pocketeng"
-    },
-    {
+      "also_covered_by": [],
       "authors": [],
       "canonical_url": "https://simonwillison.net/2026/Dec/1/at-protocol-spaces",
       "cluster_sources": [
@@ -776,6 +787,7 @@
       "url": "https://simonwillison.net/2026/Dec/1/at-protocol-spaces"
     },
     {
+      "also_covered_by": [],
       "authors": [
         "Latent.Space"
       ],
@@ -817,7 +829,7 @@
       ],
       "description": "Enterprise networks are under severe strain. As companies rush to deploy artificial intelligence, the technology is quickly becoming the biggest source of demand on the network. Now, agentic AI is adding to the load. Tasks conducted by AI..",
       "event_cluster_id": "10d091ae75cc",
-      "fetched_at": "2026-12-01T23:01:10Z",
+      "fetched_at": "2026-12-02T08:12:23Z",
       "id": "10d091ae75cc53d7b230",
       "image_url": "",
       "is_breaking": false,
@@ -1111,41 +1123,13 @@
     {
       "also_covered_by": [],
       "authors": [],
-      "canonical_url": "https://simonwillison.net/2026/Nov/29/lennys-podcast",
-      "cluster_sources": [
-        "Simon Willison"
-      ],
-      "description": "Lenny's Podcast: Coding is solved—now what do we do? - Simon Willison I made my second appearance on Lenny Rachitsky's podcast this morning (recorded on the 16th of November), a follow-up to our conversation back in April . We talked...",
-      "event_cluster_id": "e079ec726cf1",
-      "fetched_at": "2026-11-30T04:28:51Z",
-      "id": "e079ec726cf17149085d",
-      "image_url": "",
-      "is_breaking": false,
-      "is_long_read": false,
-      "is_must_read": false,
-      "published_at": "2026-11-29T23:58:09Z",
-      "research_track": "",
-      "score": 14,
-      "score_reasons": [
-        "critical source",
-        "published within 6 hours"
-      ],
-      "section": "ai_engineering",
-      "source_category": "engineering",
-      "source_id": "simon_willison",
-      "source_name": "Simon Willison",
-      "title": "Lenny's Podcast: Coding is solved—now what do we do? - Simon Willison",
-      "url": "https://simonwillison.net/2026/Nov/29/lennys-podcast"
-    },
-    {
-      "authors": [],
       "canonical_url": "https://simonwillison.net/2026/Dec/1/josh-dunsterville",
       "cluster_sources": [
         "Simon Willison"
       ],
       "description": "Grok Build (previously Cursor, not to be confused with the previous Grok Build, now the Grok Build terminal) by SpaceXSI (previously SpaceXAI, previously xAI, aka XAI Corp, owner of X (previously Twitter) by X Corp) by SpaceX — Josh...",
       "event_cluster_id": "40767f224206",
-      "fetched_at": "2026-12-01T23:01:10Z",
+      "fetched_at": "2026-12-02T08:12:23Z",
       "id": "40767f2242060206ad4d",
       "image_url": "",
       "is_breaking": false,
@@ -1166,6 +1150,7 @@
       "url": "https://simonwillison.net/2026/Dec/1/josh-dunsterville"
     },
     {
+      "also_covered_by": [],
       "authors": [
         "Dan Goodin"
       ],
@@ -1347,6 +1332,36 @@
       "url": "https://huggingface.co/blog/Arm/edge-ai-in-wonderland"
     },
     {
+      "also_covered_by": [],
+      "authors": [],
+      "canonical_url": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
+      "cluster_sources": [
+        "Hugging Face Blog"
+      ],
+      "description": "",
+      "event_cluster_id": "167cc122864d",
+      "fetched_at": "2026-12-02T08:12:23Z",
+      "id": "167cc122864d48b1c744",
+      "image_url": "",
+      "is_breaking": false,
+      "is_long_read": false,
+      "is_must_read": false,
+      "published_at": "2026-12-01T15:50:26Z",
+      "research_track": "",
+      "score": 11,
+      "score_reasons": [
+        "high source",
+        "published within 24 hours"
+      ],
+      "section": "ai_engineering",
+      "source_category": "engineering",
+      "source_id": "huggingface_blog",
+      "source_name": "Hugging Face Blog",
+      "title": "Harness Engineering Through Configuration: What VAKRA Taught CUGA",
+      "url": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra"
+    },
+    {
+      "also_covered_by": [],
       "authors": [],
       "canonical_url": "https://mistral.ai/news/voxtral-transcribe-3-tech-deep-dive",
       "cluster_sources": [
@@ -1375,6 +1390,7 @@
       "url": "https://mistral.ai/news/voxtral-transcribe-3-tech-deep-dive"
     },
     {
+      "also_covered_by": [],
       "authors": [],
       "canonical_url": "https://pytorch.org/blog/tlx-ops-bridging-kernel-research-and-real-world-performance",
       "cluster_sources": [
@@ -1401,36 +1417,6 @@
       "source_name": "PyTorch Blog",
       "title": "TLX.ops: Bridging Kernel Research and Real-World Performance",
       "url": "https://pytorch.org/blog/tlx-ops-bridging-kernel-research-and-real-world-performance"
-    },
-    {
-      "also_covered_by": [],
-      "authors": [],
-      "canonical_url": "https://www.microsoft.com/en-us/research/blog/forgotten-or-just-hidden-stress-testing-how-ai-models-unlearn",
-      "cluster_sources": [
-        "Microsoft Research Blog"
-      ],
-      "description": "",
-      "event_cluster_id": "d32bb701a094",
-      "fetched_at": "2026-11-30T23:38:24Z",
-      "id": "d32bb701a09401ca70fe",
-      "image_url": "",
-      "is_breaking": false,
-      "is_long_read": false,
-      "is_must_read": false,
-      "published_at": "2026-11-30T00:00:00Z",
-      "research_track": "",
-      "score": 11,
-      "score_reasons": [
-        "medium source",
-        "published within 24 hours",
-        "major-event keyword: model"
-      ],
-      "section": "ai_engineering",
-      "source_category": "research-lab",
-      "source_id": "microsoft_research",
-      "source_name": "Microsoft Research Blog",
-      "title": "Forgotten, or just hidden? Stress testing how AI models unlearn",
-      "url": "https://www.microsoft.com/en-us/research/blog/forgotten-or-just-hidden-stress-testing-how-ai-models-unlearn"
     },
     {
       "authors": [
@@ -1504,45 +1490,16 @@
       "source_name": "arXiv - Medical AI and Neuroimaging",
       "title": "Echo4DMesh: Temporally Consistent 4D Cardiac Mesh Reconstruction from Sparse Echocardiography",
       "url": "https://arxiv.org/abs/2611.41753v1"
-    },
-    {
-      "also_covered_by": [],
-      "authors": [],
-      "canonical_url": "https://research.google/blog/bringing-climate-risk-into-focus-with-genfocal",
-      "cluster_sources": [
-        "Google Research Blog"
-      ],
-      "description": "November 30, 2026",
-      "event_cluster_id": "e8ade8d5cf9c",
-      "fetched_at": "2026-11-30T23:38:24Z",
-      "id": "e8ade8d5cf9c3da968ea",
-      "image_url": "https://storage.googleapis.com/gweb-research2023-media/original_images/GenFocal0-Hero_cropped.jpg",
-      "is_breaking": false,
-      "is_long_read": false,
-      "is_must_read": false,
-      "published_at": "2026-11-30T00:00:00Z",
-      "research_track": "",
-      "score": 8,
-      "score_reasons": [
-        "medium source",
-        "published within 24 hours"
-      ],
-      "section": "ai_engineering",
-      "source_category": "research-lab",
-      "source_id": "google_research",
-      "source_name": "Google Research Blog",
-      "title": "November 30, 2026 Bringing climate risk into focus with GenFocal Climate & Sustainability · Generative AI",
-      "url": "https://research.google/blog/bringing-climate-risk-into-focus-with-genfocal"
     }
   ],
   "date_label": "Wednesday, December 2, 2026",
-  "generated_at": "2026-12-01T23:01:10Z",
+  "generated_at": "2026-12-02T08:12:23Z",
   "summary": {
-    "duplicates_removed": 0,
-    "failed_sources": 3,
-    "fetched_items": 185,
-    "retained_items": 48,
-    "successful_sources": 18
+    "duplicates_removed": 2,
+    "failed_sources": 4,
+    "fetched_items": 175,
+    "retained_items": 46,
+    "successful_sources": 17
   },
   "timezone": "Asia/Bangkok"
 }
