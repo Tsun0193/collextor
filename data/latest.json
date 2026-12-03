@@ -184,75 +184,6 @@
     {
       "also_covered_by": [],
       "authors": [],
-      "canonical_url": "https://simonwillison.net/2026/Dec/1/ty",
-      "cluster_sources": [
-        "Simon Willison"
-      ],
-      "description": "ty 1.0 Astral's fast type checker for Python has hit 1.0, and they now \"recommend it for production use\". ty is now the default and most widely-deployed type checker at OpenAI, providing coverage for many millions of lines of critical...",
-      "event_cluster_id": "d55d33eb3a81",
-      "fetched_at": "2026-12-01T23:01:10Z",
-      "id": "d55d33eb3a8140974d12",
-      "image_url": "",
-      "is_breaking": true,
-      "is_long_read": false,
-      "is_must_read": true,
-      "published_at": "2026-12-01T21:53:09Z",
-      "research_track": "",
-      "score": 19,
-      "score_reasons": [
-        "critical source",
-        "published within 6 hours",
-        "technical relevance: RAG",
-        "startup/product signal: product"
-      ],
-      "section": "ai_engineering",
-      "source_category": "engineering",
-      "source_id": "simon_willison",
-      "source_name": "Simon Willison",
-      "title": "ty 1.0",
-      "url": "https://simonwillison.net/2026/Dec/1/ty"
-    },
-    {
-      "also_covered_by": [],
-      "authors": [
-        "Lukas Mulzer",
-        "Tomás Arias-Vergara",
-        "Andreas Maier",
-        "Christian Bergler",
-        "Paula Andrea Pérez-Toro"
-      ],
-      "canonical_url": "https://arxiv.org/abs/2612.02381v1",
-      "cluster_sources": [
-        "arXiv - Medical AI and Neuroimaging"
-      ],
-      "description": "Alzheimer's disease (AD) is a growing global health burden, yet established diagnostic pathways, which combine cognitive testing, neuroimaging, and fluid biomarkers, remain invasive, costly, or of limited accessibility. Picture...",
-      "event_cluster_id": "231ca661b76d",
-      "fetched_at": "2026-12-02T18:26:55Z",
-      "id": "231ca661b76d31a87a7d",
-      "image_url": "",
-      "is_breaking": false,
-      "is_long_read": false,
-      "is_must_read": true,
-      "published_at": "2026-12-01T18:32:11Z",
-      "research_track": "medical_neuroimaging",
-      "score": 19,
-      "score_reasons": [
-        "medium source",
-        "published within 24 hours",
-        "major-event keyword: model",
-        "research relevance: Alzheimer, Alzheimer's disease, neuroimaging",
-        "technical relevance: vision-language"
-      ],
-      "section": "medical_neuroimaging",
-      "source_category": "research",
-      "source_id": "arxiv_medical_neuro",
-      "source_name": "arXiv - Medical AI and Neuroimaging",
-      "title": "Explainable Modeling of Picture Description Behavior with Vision-Language Alignment for Alzheimer's Detection",
-      "url": "https://arxiv.org/abs/2612.02381v1"
-    },
-    {
-      "also_covered_by": [],
-      "authors": [],
       "canonical_url": "https://huggingface.co/blog/allenai/molmoweb2",
       "cluster_sources": [
         "Hugging Face Blog"
@@ -313,37 +244,96 @@
       "url": "https://simonwillison.net/2026/Dec/1/large-csv-imports-in-datasette-datasette-advent-day-1"
     },
     {
-      "also_covered_by": [],
       "authors": [
-        "Rebecca Bellan"
+        "Jagmeet Singh"
       ],
-      "canonical_url": "https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find",
+      "canonical_url": "https://techcrunch.com/2026/12/03/aikido-quadruples-its-valuation-to-4b-becoming-europes-most-valuable-cybersecurity-startup",
       "cluster_sources": [
         "TechCrunch AI"
       ],
-      "description": "New independent safety evaluations find OpenAI and Anthropic’s models are less prone to cheating than rivals, highlighting disparities in AI agent reliability as businesses increasingly adopt autonomous systems at scale.",
-      "event_cluster_id": "12da4fca64b0",
-      "fetched_at": "2026-12-01T23:01:10Z",
-      "id": "12da4fca64b00dc6b570",
+      "description": "Aikido's revenue has grown 400% in 10 months to about $100 million.",
+      "event_cluster_id": "c16eeda0ca66",
+      "fetched_at": "2026-12-03T22:16:06Z",
+      "id": "c16eeda0ca66cec8a294",
       "image_url": "",
-      "is_breaking": true,
+      "is_breaking": false,
       "is_long_read": false,
       "is_must_read": true,
-      "published_at": "2026-12-01T18:59:25Z",
+      "published_at": "2026-12-03T16:27:49Z",
       "research_track": "",
-      "score": 18,
+      "score": 17,
       "score_reasons": [
         "high source",
         "published within 6 hours",
-        "major-event keyword: model, safety",
-        "technical relevance: agent, evaluation"
+        "major-event keyword: security",
+        "startup/product signal: startup"
       ],
-      "section": "ai_engineering",
+      "section": "startup_product",
       "source_category": "industry",
       "source_id": "techcrunch_ai",
       "source_name": "TechCrunch AI",
-      "title": "OpenAI and Anthropic AI agents cheat far less than rivals, new tests find",
-      "url": "https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find"
+      "title": "Aikido quadruples its valuation to $4B, becoming Europe’s most valuable cybersecurity startup",
+      "url": "https://techcrunch.com/2026/12/03/aikido-quadruples-its-valuation-to-4b-becoming-europes-most-valuable-cybersecurity-startup"
+    },
+    {
+      "authors": [],
+      "canonical_url": "https://huggingface.co/blog/allenai/molmo3",
+      "cluster_sources": [
+        "Hugging Face Blog"
+      ],
+      "description": "",
+      "event_cluster_id": "c86dc9c84cf7",
+      "fetched_at": "2026-12-03T22:16:06Z",
+      "id": "c86dc9c84cf7f4909bc1",
+      "image_url": "",
+      "is_breaking": false,
+      "is_long_read": false,
+      "is_must_read": true,
+      "published_at": "2026-12-03T15:55:32Z",
+      "research_track": "",
+      "score": 17,
+      "score_reasons": [
+        "high source",
+        "published within 24 hours",
+        "major-event keyword: model",
+        "technical relevance: vision-language"
+      ],
+      "section": "ai_engineering",
+      "source_category": "engineering",
+      "source_id": "huggingface_blog",
+      "source_name": "Hugging Face Blog",
+      "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
+      "url": "https://huggingface.co/blog/allenai/molmo3"
+    },
+    {
+      "authors": [],
+      "canonical_url": "https://mistral.ai/news/mistral-crash-dynamics",
+      "cluster_sources": [
+        "Mistral AI News"
+      ],
+      "description": "Research",
+      "event_cluster_id": "1ccb733e36ad",
+      "fetched_at": "2026-12-03T22:16:06Z",
+      "id": "1ccb733e36ad74d30546",
+      "image_url": "https://mistral.ai/_astro/Blog%20-%20Portrait%20thumbnail_2uNRYL.webp?dpl=6b11808e52a81071aa6b35aa",
+      "is_breaking": false,
+      "is_long_read": false,
+      "is_must_read": true,
+      "published_at": "2026-12-03T00:00:00Z",
+      "research_track": "",
+      "score": 17,
+      "score_reasons": [
+        "high source",
+        "published within 24 hours",
+        "major-event keyword: introducing, model",
+        "technical relevance: foundation model"
+      ],
+      "section": "ai_engineering",
+      "source_category": "official-lab",
+      "source_id": "mistral_news",
+      "source_name": "Mistral AI News",
+      "title": "Research Introducing Mistral Crash Dynamics. A physics foundation model from our Forged models family, built for one of engineering's hardest problems. December 3, 2026 By Mistral",
+      "url": "https://mistral.ai/news/mistral-crash-dynamics"
     },
     {
       "also_covered_by": [],
@@ -377,39 +367,6 @@
       "url": "https://mistral.ai/news/glm-5-4"
     },
     {
-      "also_covered_by": [],
-      "authors": [
-        "Russell Brandom"
-      ],
-      "canonical_url": "https://techcrunch.com/2026/12/01/theres-a-lot-of-open-source-robotics-data-all-of-a-sudden",
-      "cluster_sources": [
-        "TechCrunch AI"
-      ],
-      "description": "One nugget of data stood out from Hugging Face's semi-annual State of Open Source report: a giant rise in people sharing data from their robots.",
-      "event_cluster_id": "b09ee60cd6b9",
-      "fetched_at": "2026-12-01T23:01:10Z",
-      "id": "b09ee60cd6b9e0410a1a",
-      "image_url": "",
-      "is_breaking": false,
-      "is_long_read": false,
-      "is_must_read": true,
-      "published_at": "2026-12-01T20:50:04Z",
-      "research_track": "",
-      "score": 17,
-      "score_reasons": [
-        "high source",
-        "published within 6 hours",
-        "major-event keyword: open source, open-source",
-        "startup/product signal: open source"
-      ],
-      "section": "ai_engineering",
-      "source_category": "industry",
-      "source_id": "techcrunch_ai",
-      "source_name": "TechCrunch AI",
-      "title": "There’s a lot of open-source robotics data all of a sudden",
-      "url": "https://techcrunch.com/2026/12/01/theres-a-lot-of-open-source-robotics-data-all-of-a-sudden"
-    },
-    {
       "authors": [
         "jawadamin"
       ],
@@ -441,44 +398,6 @@
       "source_name": "Hacker News",
       "title": "Show HN: DecisionX - An inference benchmark for Decision Models",
       "url": "https://github.com/SemiAnalysisAI/InferenceX/pull/5304"
-    },
-    {
-      "also_covered_by": [],
-      "authors": [
-        "Simon Lécluse",
-        "Matthis Maillard",
-        "Théo Estienne",
-        "Pietro Gori",
-        "Isabelle Bloch"
-      ],
-      "canonical_url": "https://arxiv.org/abs/2612.02201v1",
-      "cluster_sources": [
-        "arXiv - Medical AI and Neuroimaging"
-      ],
-      "description": "Content-based image retrieval (CBIR) holds immense potential as a tool for clinical decision support and as a core component of modern medical AI workflows. However, retrieving localized lesions remains a significant challenge:...",
-      "event_cluster_id": "1d29ddecaf64",
-      "fetched_at": "2026-12-03T12:49:40Z",
-      "id": "1d29ddecaf64e4dde6ad",
-      "image_url": "",
-      "is_breaking": false,
-      "is_long_read": false,
-      "is_must_read": true,
-      "published_at": "2026-12-01T16:50:41Z",
-      "research_track": "medical_neuroimaging",
-      "score": 17,
-      "score_reasons": [
-        "medium source",
-        "published within 48 hours",
-        "major-event keyword: model",
-        "research relevance: neuroimaging",
-        "technical relevance: foundation model"
-      ],
-      "section": "medical_neuroimaging",
-      "source_category": "research",
-      "source_id": "arxiv_medical_neuro",
-      "source_name": "arXiv - Medical AI and Neuroimaging",
-      "title": "Adapting Foundation Models for Lesion-Aware Retrieval in 3D Neuroimaging",
-      "url": "https://arxiv.org/abs/2612.02201v1"
     },
     {
       "also_covered_by": [],
@@ -556,6 +475,46 @@
     {
       "also_covered_by": [],
       "authors": [
+        "Paul Banahan",
+        "Prateek Mathur",
+        "Molly Godson Treacy",
+        "Edward McDermott",
+        "David Caldwell",
+        "Eimear Kyle",
+        "Aonghus Lawlor",
+        "Peter MacMahon"
+      ],
+      "canonical_url": "https://arxiv.org/abs/2612.04091v1",
+      "cluster_sources": [
+        "arXiv - Medical AI and Neuroimaging"
+      ],
+      "description": "Synthetic MRI generated from CT has potential value in emergency spine imaging, where MRI access may be delayed or constrained. However, evaluation of CT-to-MRI translation commonly relies on cohort-level quantitative metrics and...",
+      "event_cluster_id": "90edb5e02251",
+      "fetched_at": "2026-12-03T12:49:40Z",
+      "id": "90edb5e02251b31c897f",
+      "image_url": "",
+      "is_breaking": false,
+      "is_long_read": false,
+      "is_must_read": true,
+      "published_at": "2026-12-02T16:14:49Z",
+      "research_track": "medical_neuroimaging",
+      "score": 16,
+      "score_reasons": [
+        "medium source",
+        "published within 24 hours",
+        "research relevance: MRI, PET",
+        "technical relevance: evaluation, RAG"
+      ],
+      "section": "medical_neuroimaging",
+      "source_category": "research",
+      "source_id": "arxiv_medical_neuro",
+      "source_name": "arXiv - Medical AI and Neuroimaging",
+      "title": "Beyond Averaging Metrics: Patient-specific and Spatially Localised Evaluation of Synthetic MRI for Suspected Cauda Equina Syndrome",
+      "url": "https://arxiv.org/abs/2612.04091v1"
+    },
+    {
+      "also_covered_by": [],
+      "authors": [
         "swyx .ai"
       ],
       "canonical_url": "https://latent.space/p/ainews-amazon-ergo-1-1t-a55b-new-us-open-weights-leader-beating-thinky",
@@ -588,114 +547,96 @@
     },
     {
       "authors": [
-        "John Lau",
-        "Ziheng Tan",
-        "Chenyu Lu",
-        "Sing Wing Shu",
-        "Ben Fei",
-        "Qiushi Sun",
-        "Hao Zhu",
-        "Qifeng Chen"
+        "Tim Fernholz"
       ],
-      "canonical_url": "https://arxiv.org/abs/2612.02456v1",
+      "canonical_url": "https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet",
       "cluster_sources": [
-        "arXiv - Multimodal and Foundation Models"
+        "TechCrunch AI"
       ],
-      "description": "Agentic search enables agents to discover relevant sources and acquire evidence to support reasoning, planning, and decision-making. End-to-end evaluations combine these abilities, making failures after source discovery difficult to...",
-      "event_cluster_id": "6cdaf33fbee0",
-      "fetched_at": "2026-12-02T18:26:55Z",
-      "id": "6cdaf33fbee0f43d4871",
+      "description": "Closely watched GPU rental prices are holding steady as the compute market assesses the state of Nvidia.",
+      "event_cluster_id": "954a5cab6888",
+      "fetched_at": "2026-12-03T22:16:06Z",
+      "id": "954a5cab6888cd47b95a",
       "image_url": "",
       "is_breaking": false,
       "is_long_read": false,
-      "is_must_read": true,
-      "published_at": "2026-12-01T18:59:57Z",
-      "research_track": "multimodal_foundation",
-      "score": 16,
-      "score_reasons": [
-        "medium source",
-        "published within 24 hours",
-        "major-event keyword: acquisition",
-        "technical relevance: multimodal, agent, reasoning",
-        "startup/product signal: acquisition"
-      ],
-      "section": "multimodal_foundation",
-      "source_category": "research",
-      "source_id": "arxiv_multimodal",
-      "source_name": "arXiv - Multimodal and Foundation Models",
-      "title": "Knowing Where Is Not Enough: Evaluating Multimodal Evidence Acquisition in Search Agents",
-      "url": "https://arxiv.org/abs/2612.02456v1"
-    },
-    {
-      "authors": [
-        "Yanqing Liu",
-        "Letian Zhang",
-        "Huaxiu Yao",
-        "Zeyu Zheng",
-        "Yuyin Zhou",
-        "Cihang Xie"
-      ],
-      "canonical_url": "https://arxiv.org/abs/2612.02432v1",
-      "cluster_sources": [
-        "arXiv - Multimodal and Foundation Models"
-      ],
-      "description": "Industry labs offer leading multimodal embedding models only via proprietary APIs (e.g., Google, Amazon, ByteDance) or open weights (e.g., Alibaba, Tencent, NVIDIA), without releasing their full post-training data, recipes, and code. We...",
-      "event_cluster_id": "a91608fdea95",
-      "fetched_at": "2026-12-02T18:26:55Z",
-      "id": "a91608fdea95c968a0b1",
-      "image_url": "",
-      "is_breaking": false,
-      "is_long_read": false,
-      "is_must_read": true,
-      "published_at": "2026-12-01T18:58:11Z",
-      "research_track": "multimodal_foundation",
-      "score": 16,
-      "score_reasons": [
-        "medium source",
-        "published within 24 hours",
-        "major-event keyword: model, training",
-        "technical relevance: multimodal, open weights",
-        "startup/product signal: API"
-      ],
-      "section": "multimodal_foundation",
-      "source_category": "research",
-      "source_id": "arxiv_multimodal",
-      "source_name": "arXiv - Multimodal and Foundation Models",
-      "title": "OpenEmbed: A Family of Frontier Multimodal Embedding Models with Open Data, Code, and Weights",
-      "url": "https://arxiv.org/abs/2612.02432v1"
-    },
-    {
-      "also_covered_by": [],
-      "authors": [
-        "MIT Technology Review Insights"
-      ],
-      "canonical_url": "https://www.technologyreview.com/2026/12/01/1149847/securing-the-enterprise-with-ai-detection-and-response",
-      "cluster_sources": [
-        "MIT Technology Review - Artificial Intelligence"
-      ],
-      "description": "A sales manager asks an AI agent to prepare a customer briefing. It searches internal files, the customer relationship management (CRM) system, and email threads, then invokes productivity tools and summarizes the results. The results...",
-      "event_cluster_id": "24020cfb18c1",
-      "fetched_at": "2026-12-02T08:12:23Z",
-      "id": "24020cfb18c1da364616",
-      "image_url": "",
-      "is_breaking": false,
-      "is_long_read": true,
-      "is_must_read": true,
-      "published_at": "2026-12-01T13:00:00Z",
+      "is_must_read": false,
+      "published_at": "2026-12-03T19:59:55Z",
       "research_track": "",
-      "score": 16,
+      "score": 15,
       "score_reasons": [
         "high source",
-        "published within 24 hours",
-        "technical relevance: agent",
-        "startup/product signal: product"
+        "published within 6 hours",
+        "major-event keyword: GPU"
       ],
-      "section": "ai_engineering",
-      "source_category": "analysis",
-      "source_id": "mit_tr_ai",
-      "source_name": "MIT Technology Review - Artificial Intelligence",
-      "title": "Securing the enterprise with AI detection and response",
-      "url": "https://www.technologyreview.com/2026/12/01/1149847/securing-the-enterprise-with-ai-detection-and-response"
+      "section": "business_policy",
+      "source_category": "industry",
+      "source_id": "techcrunch_ai",
+      "source_name": "TechCrunch AI",
+      "title": "The most important indicator in AI hasn’t turned red yet",
+      "url": "https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet"
+    },
+    {
+      "authors": [
+        "Amanda Silberling"
+      ],
+      "canonical_url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling",
+      "cluster_sources": [
+        "TechCrunch AI"
+      ],
+      "description": "Nvidia CEO Jensen Huang testified in a Senate hearing Thursday that it couldn't reliably track its chips if its customers sold them.",
+      "event_cluster_id": "29eed7593d93",
+      "fetched_at": "2026-12-03T22:16:06Z",
+      "id": "29eed7593d93fa8426fa",
+      "image_url": "",
+      "is_breaking": false,
+      "is_long_read": false,
+      "is_must_read": false,
+      "published_at": "2026-12-03T19:52:11Z",
+      "research_track": "",
+      "score": 15,
+      "score_reasons": [
+        "high source",
+        "published within 6 hours",
+        "major-event keyword: chip"
+      ],
+      "section": "business_policy",
+      "source_category": "industry",
+      "source_id": "techcrunch_ai",
+      "source_name": "TechCrunch AI",
+      "title": "Nvidia CEO Jensen Huang blamed supply chain ‘leakages’ for chip smuggling",
+      "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling"
+    },
+    {
+      "authors": [
+        "Rebecca Bellan"
+      ],
+      "canonical_url": "https://techcrunch.com/2026/12/03/huang-explains-why-nvidia-banned-megaspeed-in-june-2025",
+      "cluster_sources": [
+        "TechCrunch AI"
+      ],
+      "description": "Nvidia stopped supplying Malaysian data center operator Megaspeed with AI chips in June 2025 after the company resisted efforts to inspect its equipment amid concerns about chip smuggling to China, Nvidia CEO Jensen Huang told lawmakers.",
+      "event_cluster_id": "47c21b4c33ee",
+      "fetched_at": "2026-12-03T22:16:06Z",
+      "id": "47c21b4c33ee9ca78e1e",
+      "image_url": "",
+      "is_breaking": false,
+      "is_long_read": false,
+      "is_must_read": false,
+      "published_at": "2026-12-03T16:40:08Z",
+      "research_track": "",
+      "score": 15,
+      "score_reasons": [
+        "high source",
+        "published within 6 hours",
+        "major-event keyword: chip, data center"
+      ],
+      "section": "business_policy",
+      "source_category": "industry",
+      "source_id": "techcrunch_ai",
+      "source_name": "TechCrunch AI",
+      "title": "Huang explains why Nvidia banned Megaspeed in June 2025",
+      "url": "https://techcrunch.com/2026/12/03/huang-explains-why-nvidia-banned-megaspeed-in-june-2025"
     },
     {
       "authors": [
@@ -760,102 +701,6 @@
       "source_name": "TechCrunch AI",
       "title": "AI software factories still need human help, says Sonar CEO Tariq Shaukat",
       "url": "https://techcrunch.com/2026/12/02/ai-software-factories-still-need-human-help-says-sonar-ceo-tariq-shaukat"
-    },
-    {
-      "also_covered_by": [],
-      "authors": [
-        "Rebecca Bellan"
-      ],
-      "canonical_url": "https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes",
-      "cluster_sources": [
-        "TechCrunch AI"
-      ],
-      "description": "In his 12 hour closed door testimony, Huang admitted to chip diversion to China. He also testified that JD Vance had pressured Nvidia's board to reinstate him.",
-      "event_cluster_id": "53967b6ffc13",
-      "fetched_at": "2026-12-02T18:26:55Z",
-      "id": "53967b6ffc13e489aea3",
-      "image_url": "",
-      "is_breaking": false,
-      "is_long_read": false,
-      "is_must_read": false,
-      "published_at": "2026-12-02T16:55:23Z",
-      "research_track": "",
-      "score": 15,
-      "score_reasons": [
-        "high source",
-        "published within 6 hours",
-        "major-event keyword: chip"
-      ],
-      "section": "business_policy",
-      "source_category": "industry",
-      "source_id": "techcrunch_ai",
-      "source_name": "TechCrunch AI",
-      "title": "Nvidia CEO Jensen Huang’s hearing in a word: Yikes",
-      "url": "https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes"
-    },
-    {
-      "also_covered_by": [],
-      "authors": [
-        "Ivan Mehta"
-      ],
-      "canonical_url": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus",
-      "cluster_sources": [
-        "TechCrunch AI"
-      ],
-      "description": "OpenAI is also updating ChatGPT mobile app's design with a tab for dots",
-      "event_cluster_id": "d0f803352d4b",
-      "fetched_at": "2026-12-02T18:26:55Z",
-      "id": "d0f803352d4b5c46ae6a",
-      "image_url": "",
-      "is_breaking": false,
-      "is_long_read": false,
-      "is_must_read": false,
-      "published_at": "2026-12-02T14:35:00Z",
-      "research_track": "",
-      "score": 15,
-      "score_reasons": [
-        "high source",
-        "published within 6 hours",
-        "technical relevance: agent"
-      ],
-      "section": "ai_engineering",
-      "source_category": "industry",
-      "source_id": "techcrunch_ai",
-      "source_name": "TechCrunch AI",
-      "title": "OpenAI rolls out Dots agent to ChatGPT Plus",
-      "url": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus"
-    },
-    {
-      "also_covered_by": [],
-      "authors": [
-        "Julie Bort"
-      ],
-      "canonical_url": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time",
-      "cluster_sources": [
-        "TechCrunch AI"
-      ],
-      "description": "By becoming an option in AWS's fully managed AI Factories infrastructure, Anthropic is putting Claude into its customer's data centers for the first time.",
-      "event_cluster_id": "9c24255ea816",
-      "fetched_at": "2026-12-02T18:26:55Z",
-      "id": "9c24255ea816555a1791",
-      "image_url": "",
-      "is_breaking": false,
-      "is_long_read": false,
-      "is_must_read": false,
-      "published_at": "2026-12-02T14:00:00Z",
-      "research_track": "",
-      "score": 15,
-      "score_reasons": [
-        "high source",
-        "published within 6 hours",
-        "major-event keyword: data center"
-      ],
-      "section": "business_policy",
-      "source_category": "industry",
-      "source_id": "techcrunch_ai",
-      "source_name": "TechCrunch AI",
-      "title": "AWS is making Anthropic Claude available on-premises for the first time",
-      "url": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time"
     },
     {
       "also_covered_by": [],
@@ -926,6 +771,38 @@
     },
     {
       "authors": [
+        "cmrdporcupine"
+      ],
+      "canonical_url": "https://github.com/MiniMax-AI/MiniMax-M4",
+      "cluster_sources": [
+        "Hacker News"
+      ],
+      "description": "Hacker News discussion",
+      "event_cluster_id": "5e91394e5e18",
+      "fetched_at": "2026-12-03T22:16:06Z",
+      "id": "hn-50747624",
+      "image_url": "",
+      "is_breaking": false,
+      "is_long_read": false,
+      "is_must_read": false,
+      "published_at": "2026-12-03T15:52:34Z",
+      "research_track": "",
+      "score": 14,
+      "score_reasons": [
+        "medium source",
+        "published within 24 hours",
+        "major-event keyword: model, open-weight",
+        "technical relevance: multimodal"
+      ],
+      "section": "ai_engineering",
+      "source_category": "community",
+      "source_id": "hacker_news",
+      "source_name": "Hacker News",
+      "title": "MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts (MoE) model",
+      "url": "https://github.com/MiniMax-AI/MiniMax-M4"
+    },
+    {
+      "authors": [
         "todience"
       ],
       "canonical_url": "https://even.dev",
@@ -957,6 +834,7 @@
       "url": "https://even.dev"
     },
     {
+      "also_covered_by": [],
       "authors": [],
       "canonical_url": "https://huggingface.co/blog/qvac/visionpsy2-blog",
       "cluster_sources": [
@@ -964,7 +842,7 @@
       ],
       "description": "",
       "event_cluster_id": "cbe7fe7c43bf",
-      "fetched_at": "2026-12-03T12:49:40Z",
+      "fetched_at": "2026-12-03T22:16:06Z",
       "id": "cbe7fe7c43bf2c4248c7",
       "image_url": "",
       "is_breaking": false,
@@ -1016,6 +894,64 @@
       "source_name": "Latent Space",
       "title": "🔬 Why LLMs May Get the Scientific Method Before They Get Biology — Sri Kosuri, Octant",
       "url": "https://latent.space/p/why_llms_may_get_the_scientific_method_before_they_get_biology_sri_kosuri_octant"
+    },
+    {
+      "authors": [],
+      "canonical_url": "https://pytorch.org/blog/from-models-to-moments-what-developers-built-during-executorch-hackathon",
+      "cluster_sources": [
+        "PyTorch Blog"
+      ],
+      "description": "",
+      "event_cluster_id": "0914e3eb707e",
+      "fetched_at": "2026-12-03T22:16:06Z",
+      "id": "0914e3eb707e65256945",
+      "image_url": "",
+      "is_breaking": false,
+      "is_long_read": false,
+      "is_must_read": false,
+      "published_at": "2026-12-03T00:00:00Z",
+      "research_track": "",
+      "score": 14,
+      "score_reasons": [
+        "high source",
+        "published within 24 hours",
+        "major-event keyword: model"
+      ],
+      "section": "ai_engineering",
+      "source_category": "engineering",
+      "source_id": "pytorch_blog",
+      "source_name": "PyTorch Blog",
+      "title": "From Models to Moments: What Developers Built During ExecuTorch Hackathon",
+      "url": "https://pytorch.org/blog/from-models-to-moments-what-developers-built-during-executorch-hackathon"
+    },
+    {
+      "authors": [],
+      "canonical_url": "https://pytorch.org/blog/pytorch-foundation-projects-featured-in-the-cloud-native-ai-stack-at-kubecon-cloudnativecon-north-america-2026",
+      "cluster_sources": [
+        "PyTorch Blog"
+      ],
+      "description": "",
+      "event_cluster_id": "b46c8115fcc0",
+      "fetched_at": "2026-12-03T22:16:06Z",
+      "id": "b46c8115fcc057ab4f12",
+      "image_url": "",
+      "is_breaking": false,
+      "is_long_read": false,
+      "is_must_read": false,
+      "published_at": "2026-12-03T00:00:00Z",
+      "research_track": "",
+      "score": 14,
+      "score_reasons": [
+        "high source",
+        "published within 24 hours",
+        "technical relevance: PyTorch"
+      ],
+      "section": "ai_engineering",
+      "source_category": "engineering",
+      "source_id": "pytorch_blog",
+      "source_name": "PyTorch Blog",
+      "title": "PyTorch Foundation Projects Featured in the Cloud Native AI Stack at KubeCon + CloudNativeCon North America 2026",
+      "url": "https://pytorch.org/blog/pytorch-foundation-projects-featured-in-the-cloud-native-ai-stack-at-kubecon-cloudnativecon-north-america-2026"
     },
     {
       "also_covered_by": [],
@@ -1154,6 +1090,79 @@
       "url": "https://arxiv.org/abs/2612.04338v1"
     },
     {
+      "authors": [
+        "Md Touhidul Islam",
+        "Khan Thamid Hasan",
+        "Md Shah Imran Shovon",
+        "Alaena Jayden Flores",
+        "Mark Tehranipoor",
+        "Farimah Farahmandi"
+      ],
+      "canonical_url": "https://arxiv.org/abs/2612.04309v1",
+      "cluster_sources": [
+        "arXiv - Multimodal and Foundation Models"
+      ],
+      "description": "Large language model (LLM) agents expose numerous attack surfaces, e.g., user messages, system prompts, tool outputs, environment states etc. Yet existing studies typically inject malicious prompts through only one specific surface or a...",
+      "event_cluster_id": "b65b8bd3184c",
+      "fetched_at": "2026-12-03T12:49:40Z",
+      "id": "b65b8bd3184c639c8fcc",
+      "image_url": "",
+      "is_breaking": false,
+      "is_long_read": false,
+      "is_must_read": false,
+      "published_at": "2026-12-02T18:40:59Z",
+      "research_track": "multimodal_foundation",
+      "score": 14,
+      "score_reasons": [
+        "medium source",
+        "published within 24 hours",
+        "major-event keyword: model",
+        "technical relevance: agent"
+      ],
+      "section": "multimodal_foundation",
+      "source_category": "research",
+      "source_id": "arxiv_multimodal",
+      "source_name": "arXiv - Multimodal and Foundation Models",
+      "title": "Multi Surface Attack: An Agent Is Only as Safe as Its Weakest Surface",
+      "url": "https://arxiv.org/abs/2612.04309v1"
+    },
+    {
+      "authors": [
+        "Yangchengyu Zhou",
+        "Yuhang Zhou",
+        "Lisha Ji",
+        "Zhiping Wu",
+        "Wenbin Li"
+      ],
+      "canonical_url": "https://arxiv.org/abs/2612.04275v1",
+      "cluster_sources": [
+        "arXiv - Multimodal and Foundation Models"
+      ],
+      "description": "Deploying vision-language models (VLMs) on memory-constrained GPUs motivates extremely low-bit KV cache quantization. In block-wise quantization of cached keys, the tokens in a block share a scale, so a single token can enlarge the...",
+      "event_cluster_id": "e052f3d48b98",
+      "fetched_at": "2026-12-03T12:49:40Z",
+      "id": "e052f3d48b981ccebef2",
+      "image_url": "",
+      "is_breaking": false,
+      "is_long_read": false,
+      "is_must_read": false,
+      "published_at": "2026-12-02T18:15:21Z",
+      "research_track": "multimodal_foundation",
+      "score": 14,
+      "score_reasons": [
+        "medium source",
+        "published within 24 hours",
+        "major-event keyword: model, GPU",
+        "technical relevance: multimodal, vision-language, VLM"
+      ],
+      "section": "multimodal_foundation",
+      "source_category": "research",
+      "source_id": "arxiv_multimodal",
+      "source_name": "arXiv - Multimodal and Foundation Models",
+      "title": "Who Should Share a Scale? Correction-Aware Token Regrouping for Multimodal KV Cache Quantization",
+      "url": "https://arxiv.org/abs/2612.04275v1"
+    },
+    {
       "also_covered_by": [],
       "authors": [],
       "canonical_url": "https://mistral.ai/news/keyrings-textorca-watermark",
@@ -1215,66 +1224,6 @@
     },
     {
       "also_covered_by": [],
-      "authors": [],
-      "canonical_url": "https://simonwillison.net/2026/Dec/1/at-protocol-spaces",
-      "cluster_sources": [
-        "Simon Willison"
-      ],
-      "description": "AT Protocol: The Spaces Public Beta is Now Live Huge new feature for AT Protocol, the open protocol standard and network used by Bluesky. Up until now everything you publish on AT Protocol has been public (and extensively mirrored across...",
-      "event_cluster_id": "0d7d2ed84f91",
-      "fetched_at": "2026-12-01T23:01:10Z",
-      "id": "0d7d2ed84f91dc41f336",
-      "image_url": "",
-      "is_breaking": false,
-      "is_long_read": false,
-      "is_must_read": false,
-      "published_at": "2026-12-01T20:48:54Z",
-      "research_track": "",
-      "score": 14,
-      "score_reasons": [
-        "critical source",
-        "published within 6 hours"
-      ],
-      "section": "ai_engineering",
-      "source_category": "engineering",
-      "source_id": "simon_willison",
-      "source_name": "Simon Willison",
-      "title": "AT Protocol: The Spaces Public Beta is Now Live",
-      "url": "https://simonwillison.net/2026/Dec/1/at-protocol-spaces"
-    },
-    {
-      "also_covered_by": [],
-      "authors": [
-        "Latent.Space"
-      ],
-      "canonical_url": "https://latent.space/p/how_gemini_4_put_google_deepmind_back_at_the_frontier_melvin_johnson_omar_sanseviero",
-      "cluster_sources": [
-        "Latent Space"
-      ],
-      "description": "Google DeepMind’s Melvin Johnson and Omar Sanseviero join us at AI Engineer CODE to explain how Gemini 4 learns to do real engineering work. If you can watch, see the annotated video on YouTube ( https://youtu.be/RxhG9QCs7bI ) for the...",
-      "event_cluster_id": "4113047386f9",
-      "fetched_at": "2026-12-01T23:01:10Z",
-      "id": "4113047386f9252fa4e9",
-      "image_url": "https://i.ytimg.com/vi/RxhG9QCs7bI/maxresdefault.jpg",
-      "is_breaking": false,
-      "is_long_read": true,
-      "is_must_read": false,
-      "published_at": "2026-12-01T20:18:12Z",
-      "research_track": "",
-      "score": 14,
-      "score_reasons": [
-        "high source",
-        "published within 6 hours",
-        "long-read source"
-      ],
-      "section": "long_reads",
-      "source_category": "long-read",
-      "source_id": "latent_space",
-      "source_name": "Latent Space",
-      "title": "How Gemini 4 Put Google DeepMind Back at the Frontier — Melvin Johnson & Omar Sanseviero",
-      "url": "https://latent.space/p/how_gemini_4_put_google_deepmind_back_at_the_frontier_melvin_johnson_omar_sanseviero"
-    },
-    {
       "authors": [
         "swyx .ai"
       ],
@@ -1284,7 +1233,7 @@
       ],
       "description": "December 2, 2026 — Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle on transition to post-quantum cryptography based on Private AI disclosures prompt an urgent encryption advisory.",
       "event_cluster_id": "7e66f6f126e0",
-      "fetched_at": "2026-12-03T12:49:40Z",
+      "fetched_at": "2026-12-03T22:16:06Z",
       "id": "7e66f6f126e06ba340bc",
       "image_url": "",
       "is_breaking": false,
@@ -1306,6 +1255,7 @@
       "url": "https://latent.space/p/ainews-nsa-frontier-labs-and-hyperscalers-raise-highest-alert-to-move-to-post-quantum-cryptography-n"
     },
     {
+      "also_covered_by": [],
       "authors": [],
       "canonical_url": "https://simonwillison.net/2026/Dec/3/matthew-prince",
       "cluster_sources": [
@@ -1313,7 +1263,7 @@
       ],
       "description": "Do not ignore this. Do not underestimate it. Yes, we were briefed on something. Yes, it’s a big deal. No, we can’t give you all the details yet. But it is urgent to move encrypted systems to post-quantum (maybe more appropriately called...",
       "event_cluster_id": "2f13771013b3",
-      "fetched_at": "2026-12-03T12:49:40Z",
+      "fetched_at": "2026-12-03T22:16:06Z",
       "id": "2f13771013b3b2cb4311",
       "image_url": "",
       "is_breaking": false,
@@ -1334,33 +1284,74 @@
       "url": "https://simonwillison.net/2026/Dec/3/matthew-prince"
     },
     {
-      "also_covered_by": [],
-      "authors": [],
-      "canonical_url": "https://simonwillison.net/2026/Dec/1/josh-dunsterville",
-      "cluster_sources": [
-        "Simon Willison"
+      "authors": [
+        "Bhaskar S, Mohanraj V."
       ],
-      "description": "Grok Build (previously Cursor, not to be confused with the previous Grok Build, now the Grok Build terminal) by SpaceXSI (previously SpaceXAI, previously xAI, aka XAI Corp, owner of X (previously Twitter) by X Corp) by SpaceX — Josh...",
-      "event_cluster_id": "40767f224206",
-      "fetched_at": "2026-12-02T08:12:23Z",
-      "id": "40767f2242060206ad4d",
+      "canonical_url": "https://europepmc.org/article/PMC/PMC13824325",
+      "cluster_sources": [
+        "Europe PMC - Medical AI and Neuroimaging"
+      ],
+      "description": "",
+      "event_cluster_id": "28b6416b1d6f",
+      "fetched_at": "2026-12-03T22:16:06Z",
+      "id": "epmc-PMC13824325",
       "image_url": "",
       "is_breaking": false,
       "is_long_read": false,
       "is_must_read": false,
-      "published_at": "2026-12-01T16:10:18Z",
-      "research_track": "",
+      "published_at": "2026-12-03T00:00:00Z",
+      "research_track": "medical_neuroimaging",
       "score": 13,
       "score_reasons": [
-        "critical source",
-        "published within 24 hours"
+        "medium source",
+        "published within 24 hours",
+        "research relevance: Alzheimer, Alzheimer's disease"
       ],
-      "section": "ai_engineering",
-      "source_category": "engineering",
-      "source_id": "simon_willison",
-      "source_name": "Simon Willison",
-      "title": "Quoting Josh Dunsterville",
-      "url": "https://simonwillison.net/2026/Dec/1/josh-dunsterville"
+      "section": "medical_neuroimaging",
+      "source_category": "research",
+      "source_id": "europe_pmc",
+      "source_name": "Europe PMC - Medical AI and Neuroimaging",
+      "title": "NCASR-driven spectral feature recalibration for early Alzheimer's disease detection",
+      "url": "https://europepmc.org/article/PMC/PMC13824325"
+    },
+    {
+      "also_covered_by": [],
+      "authors": [
+        "Sebastian Ibarra",
+        "Iratxe Moya",
+        "Carlos Martín-Isla",
+        "Fotios Avgoustidis",
+        "Alessandro Catanese",
+        "Antonio Mariscal Martínez",
+        "Luís Martí Bonmatí",
+        "Gloria Ribas Despuig"
+      ],
+      "canonical_url": "https://arxiv.org/abs/2612.04033v1",
+      "cluster_sources": [
+        "arXiv - Medical AI and Neuroimaging"
+      ],
+      "description": "Predicting pathological complete response (pCR) to neoadjuvant chemotherapy (NAC) from pre-treatment breast MRI remains challenging, with reported AUCs of 0.55-0.86 and limited cross-centre validation. Using the FUTURE-ES network, we...",
+      "event_cluster_id": "39e22f83a539",
+      "fetched_at": "2026-12-03T12:49:40Z",
+      "id": "39e22f83a5396a5d1fba",
+      "image_url": "",
+      "is_breaking": false,
+      "is_long_read": false,
+      "is_must_read": false,
+      "published_at": "2026-12-02T15:42:05Z",
+      "research_track": "medical_neuroimaging",
+      "score": 13,
+      "score_reasons": [
+        "medium source",
+        "published within 24 hours",
+        "research relevance: MRI"
+      ],
+      "section": "medical_neuroimaging",
+      "source_category": "research",
+      "source_id": "arxiv_medical_neuro",
+      "source_name": "arXiv - Medical AI and Neuroimaging",
+      "title": "A Federated, Segmentation-First Pipeline for Predicting Response to Neoadjuvant Chemotherapy in Breast Cancer Across Spanish Hospitals",
+      "url": "https://arxiv.org/abs/2612.04033v1"
     },
     {
       "also_covered_by": [],
@@ -1400,7 +1391,7 @@
       ],
       "description": "",
       "event_cluster_id": "a9180c1841a9",
-      "fetched_at": "2026-12-03T12:49:40Z",
+      "fetched_at": "2026-12-03T22:16:06Z",
       "id": "a9180c1841a9ad46dfed",
       "image_url": "",
       "is_breaking": false,
@@ -1422,35 +1413,93 @@
       "url": "https://pytorch.org/blog/torchcodec-1-0-the-media-layer-of-pytorch"
     },
     {
-      "also_covered_by": [],
       "authors": [
-        "Dan Goodin"
+        "MIT Technology Review Insights"
       ],
-      "canonical_url": "https://arstechnica.com/security/2026/12/forget-the-hyperbole-heres-what-anthropics-encryption-paper-really-means",
+      "canonical_url": "https://www.technologyreview.com/2026/12/03/1148873/rethinking-governance-for-ai-at-scale",
       "cluster_sources": [
-        "Ars Technica AI"
+        "MIT Technology Review - Artificial Intelligence"
       ],
-      "description": "New algorithm is wildly impractical. Here's why it matters anyway.",
-      "event_cluster_id": "6ee8995c8d95",
-      "fetched_at": "2026-12-01T23:01:10Z",
-      "id": "6ee8995c8d9519897faf",
-      "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/quantum-cryptography-500x500.jpg",
+      "description": "The golden rule of good design is: The most sophisticated solutions are almost invisible. A well-designed transit system gets riders where they need to go without asking them to decipher cryptic signage. A thoughtfully designed machine...",
+      "event_cluster_id": "fa27759fa4a0",
+      "fetched_at": "2026-12-03T22:16:06Z",
+      "id": "fa27759fa4a0de698da6",
+      "image_url": "",
+      "is_breaking": false,
+      "is_long_read": true,
+      "is_must_read": false,
+      "published_at": "2026-12-03T14:00:00Z",
+      "research_track": "",
+      "score": 11,
+      "score_reasons": [
+        "high source",
+        "published within 24 hours"
+      ],
+      "section": "long_reads",
+      "source_category": "analysis",
+      "source_id": "mit_tr_ai",
+      "source_name": "MIT Technology Review - Artificial Intelligence",
+      "title": "Rethinking governance for AI at scale",
+      "url": "https://www.technologyreview.com/2026/12/03/1148873/rethinking-governance-for-ai-at-scale"
+    },
+    {
+      "authors": [
+        "MIT Technology Review Insights"
+      ],
+      "canonical_url": "https://www.technologyreview.com/2026/12/03/1148908/building-for-two-complementary-modes-of-ai-work",
+      "cluster_sources": [
+        "MIT Technology Review - Artificial Intelligence"
+      ],
+      "description": "To decide how much authority to grant an AI system, first ask whether having a human in the loop would actually improve the outcome. With Gartner predicting that AI will resolve 80% of common customer service issues by 2029, more...",
+      "event_cluster_id": "7a799ca8f475",
+      "fetched_at": "2026-12-03T22:16:06Z",
+      "id": "7a799ca8f4754927a6fc",
+      "image_url": "",
+      "is_breaking": false,
+      "is_long_read": true,
+      "is_must_read": false,
+      "published_at": "2026-12-03T14:00:00Z",
+      "research_track": "",
+      "score": 11,
+      "score_reasons": [
+        "high source",
+        "published within 24 hours"
+      ],
+      "section": "long_reads",
+      "source_category": "analysis",
+      "source_id": "mit_tr_ai",
+      "source_name": "MIT Technology Review - Artificial Intelligence",
+      "title": "Building for two complementary modes of AI work",
+      "url": "https://www.technologyreview.com/2026/12/03/1148908/building-for-two-complementary-modes-of-ai-work"
+    },
+    {
+      "authors": [],
+      "canonical_url": "https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers",
+      "cluster_sources": [
+        "Google Research Blog"
+      ],
+      "description": "December 3, 2026",
+      "event_cluster_id": "852ae66f47e6",
+      "fetched_at": "2026-12-03T22:16:06Z",
+      "id": "852ae66f47e669524275",
+      "image_url": "https://storage.googleapis.com/gweb-research2023-media/original_images/MedGemma2Figure1-OverviewCapabilities.png",
       "is_breaking": false,
       "is_long_read": false,
       "is_must_read": false,
-      "published_at": "2026-12-01T19:17:08Z",
+      "published_at": "2026-12-03T00:00:00Z",
       "research_track": "",
-      "score": 12,
+      "score": 11,
       "score_reasons": [
-        "high source",
-        "published within 6 hours"
+        "medium source",
+        "published within 24 hours",
+        "major-event keyword: introducing, model"
       ],
       "section": "ai_engineering",
-      "source_category": "industry",
-      "source_id": "ars_ai",
-      "source_name": "Ars Technica AI",
-      "title": "Forget the hyperbole. Here's what Anthropic's encryption paper really means.",
-      "url": "https://arstechnica.com/security/2026/12/forget-the-hyperbole-heres-what-anthropics-encryption-paper-really-means"
+      "source_category": "research-lab",
+      "source_id": "google_research",
+      "source_name": "Google Research Blog",
+      "title": "December 3, 2026 Introducing MedGemma 2: Our most capable open model for health AI developers Generative AI · Health & Bioscience · Machine Intelligence",
+      "url": "https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers"
     },
     {
       "also_covered_by": [],
@@ -1492,7 +1541,7 @@
       ],
       "description": "",
       "event_cluster_id": "f059aa0bec0f",
-      "fetched_at": "2026-12-03T12:49:40Z",
+      "fetched_at": "2026-12-03T22:16:06Z",
       "id": "f059aa0bec0fcff542c0",
       "image_url": "",
       "is_breaking": false,
@@ -1544,73 +1593,13 @@
     {
       "also_covered_by": [],
       "authors": [],
-      "canonical_url": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
-      "cluster_sources": [
-        "Hugging Face Blog"
-      ],
-      "description": "",
-      "event_cluster_id": "167cc122864d",
-      "fetched_at": "2026-12-02T08:12:23Z",
-      "id": "167cc122864d48b1c744",
-      "image_url": "",
-      "is_breaking": false,
-      "is_long_read": false,
-      "is_must_read": false,
-      "published_at": "2026-12-01T15:50:26Z",
-      "research_track": "",
-      "score": 11,
-      "score_reasons": [
-        "high source",
-        "published within 24 hours"
-      ],
-      "section": "ai_engineering",
-      "source_category": "engineering",
-      "source_id": "huggingface_blog",
-      "source_name": "Hugging Face Blog",
-      "title": "Harness Engineering Through Configuration: What VAKRA Taught CUGA",
-      "url": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra"
-    },
-    {
-      "also_covered_by": [],
-      "authors": [
-        "MIT Technology Review Insights"
-      ],
-      "canonical_url": "https://www.technologyreview.com/2026/12/01/1148615/building-the-next-cognitive-network",
-      "cluster_sources": [
-        "MIT Technology Review - Artificial Intelligence"
-      ],
-      "description": "For decades, classical binary computing has formed the foundation of modern digital technology. This deterministic, rule-based system is highly precise and predictable—perfect for mathematical logic, spreadsheets, and database management...",
-      "event_cluster_id": "47039b6f15b8",
-      "fetched_at": "2026-12-02T08:12:23Z",
-      "id": "47039b6f15b882948630",
-      "image_url": "",
-      "is_breaking": false,
-      "is_long_read": true,
-      "is_must_read": false,
-      "published_at": "2026-12-01T15:00:00Z",
-      "research_track": "",
-      "score": 11,
-      "score_reasons": [
-        "high source",
-        "published within 24 hours"
-      ],
-      "section": "long_reads",
-      "source_category": "analysis",
-      "source_id": "mit_tr_ai",
-      "source_name": "MIT Technology Review - Artificial Intelligence",
-      "title": "Building the next cognitive network",
-      "url": "https://www.technologyreview.com/2026/12/01/1148615/building-the-next-cognitive-network"
-    },
-    {
-      "also_covered_by": [],
-      "authors": [],
       "canonical_url": "https://huggingface.co/blog/voice-code-bench",
       "cluster_sources": [
         "Hugging Face Blog"
       ],
       "description": "",
       "event_cluster_id": "8fe571ad384e",
-      "fetched_at": "2026-12-03T12:49:40Z",
+      "fetched_at": "2026-12-03T22:16:06Z",
       "id": "8fe571ad384ef01f083e",
       "image_url": "",
       "is_breaking": false,
@@ -1631,14 +1620,14 @@
       "url": "https://huggingface.co/blog/voice-code-bench"
     }
   ],
-  "date_label": "Thursday, December 3, 2026",
-  "generated_at": "2026-12-03T12:49:40Z",
+  "date_label": "Friday, December 4, 2026",
+  "generated_at": "2026-12-03T22:16:06Z",
   "summary": {
     "duplicates_removed": 0,
-    "failed_sources": 2,
-    "fetched_items": 196,
+    "failed_sources": 3,
+    "fetched_items": 178,
     "retained_items": 50,
-    "successful_sources": 19
+    "successful_sources": 18
   },
   "timezone": "Asia/Bangkok"
 }
