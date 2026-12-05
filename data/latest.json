@@ -108,6 +108,107 @@
     {
       "also_covered_by": [],
       "authors": [
+        "Enamul H. Bhuiyan",
+        "Md Mazder Rahman"
+      ],
+      "canonical_url": "https://arxiv.org/abs/2612.04068v1",
+      "cluster_sources": [
+        "arXiv - Medical AI and Neuroimaging"
+      ],
+      "description": "Patient-specific biomechanical modeling is becoming more important in neurosurgical oncology. Gliomas disrupt brain mechanics, causing deformation, mass effect, and infiltration that complicate surgery, therapy planning, and outcome...",
+      "event_cluster_id": "3c1df621446c",
+      "fetched_at": "2026-12-03T12:49:40Z",
+      "id": "3c1df621446cb2df93d6",
+      "image_url": "",
+      "is_breaking": false,
+      "is_long_read": false,
+      "is_must_read": true,
+      "published_at": "2026-12-02T16:03:18Z",
+      "research_track": "medical_neuroimaging",
+      "score": 19,
+      "score_reasons": [
+        "medium source",
+        "published within 24 hours",
+        "major-event keyword: model",
+        "research relevance: MRI",
+        "technical relevance: multimodal"
+      ],
+      "section": "medical_neuroimaging",
+      "source_category": "research",
+      "source_id": "arxiv_medical_neuro",
+      "source_name": "arXiv - Medical AI and Neuroimaging",
+      "title": "Finite Element Modeling of Gliomas from Multimodal MRI for Biomechanical Analysis",
+      "url": "https://arxiv.org/abs/2612.04068v1"
+    },
+    {
+      "also_covered_by": [],
+      "authors": [
+        "Hamza Jasim",
+        "Zangir Iklassov",
+        "Yutong Xie",
+        "Ian Reid"
+      ],
+      "canonical_url": "https://arxiv.org/abs/2612.03678v1",
+      "cluster_sources": [
+        "arXiv - Medical AI and Neuroimaging"
+      ],
+      "description": "Medical imaging offers dozens of generic, biomedical and specialist foundation models, and no single one is best on every modality, task or image. Existing routers pick one model per domain, or mix every expert through one fixed gate. We...",
+      "event_cluster_id": "f39abd2d2fa8",
+      "fetched_at": "2026-12-03T04:11:59Z",
+      "id": "f39abd2d2fa84d7e971b",
+      "image_url": "",
+      "is_breaking": false,
+      "is_long_read": false,
+      "is_must_read": true,
+      "published_at": "2026-12-02T11:50:04Z",
+      "research_track": "medical_neuroimaging",
+      "score": 19,
+      "score_reasons": [
+        "medium source",
+        "published within 24 hours",
+        "major-event keyword: model",
+        "research relevance: medical imaging",
+        "technical relevance: foundation model"
+      ],
+      "section": "medical_neuroimaging",
+      "source_category": "research",
+      "source_id": "arxiv_medical_neuro",
+      "source_name": "arXiv - Medical AI and Neuroimaging",
+      "title": "HealthRouter: Routing Each Image to the Right Collection of Expert Models",
+      "url": "https://arxiv.org/abs/2612.03678v1"
+    },
+    {
+      "authors": [],
+      "canonical_url": "https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic",
+      "cluster_sources": [
+        "Simon Willison"
+      ],
+      "description": "In recent months, while testing unreleased models, researchers at OpenAI and Anthropic separately found weaknesses in some of the cryptography that protects the internet. The weaknesses are in the underlying mathematics and have always...",
+      "event_cluster_id": "ef9424ed817a",
+      "fetched_at": "2026-12-05T18:54:53Z",
+      "id": "ef9424ed817adb68637d",
+      "image_url": "",
+      "is_breaking": false,
+      "is_long_read": false,
+      "is_must_read": true,
+      "published_at": "2026-12-05T18:13:53Z",
+      "research_track": "",
+      "score": 17,
+      "score_reasons": [
+        "critical source",
+        "published within 6 hours",
+        "major-event keyword: release, released, model"
+      ],
+      "section": "ai_engineering",
+      "source_category": "engineering",
+      "source_id": "simon_willison",
+      "source_name": "Simon Willison",
+      "title": "Quoting Joint statement from OpenAI and Anthropic",
+      "url": "https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic"
+    },
+    {
+      "also_covered_by": [],
+      "authors": [
         "swyx .ai"
       ],
       "canonical_url": "https://latent.space/p/ainews-anthropic-joins-openai-and-mai-to-shows-its-pretraining-curve",
@@ -268,37 +369,6 @@
       "url": "https://techcrunch.com/2026/12/03/aikido-quadruples-its-valuation-to-4b-becoming-europes-most-valuable-cybersecurity-startup"
     },
     {
-      "also_covered_by": [],
-      "authors": [],
-      "canonical_url": "https://huggingface.co/blog/allenai/molmo3",
-      "cluster_sources": [
-        "Hugging Face Blog"
-      ],
-      "description": "",
-      "event_cluster_id": "c86dc9c84cf7",
-      "fetched_at": "2026-12-04T11:39:18Z",
-      "id": "c86dc9c84cf7f4909bc1",
-      "image_url": "",
-      "is_breaking": false,
-      "is_long_read": false,
-      "is_must_read": true,
-      "published_at": "2026-12-03T15:55:32Z",
-      "research_track": "",
-      "score": 17,
-      "score_reasons": [
-        "high source",
-        "published within 24 hours",
-        "major-event keyword: model",
-        "technical relevance: vision-language"
-      ],
-      "section": "ai_engineering",
-      "source_category": "engineering",
-      "source_id": "huggingface_blog",
-      "source_name": "Hugging Face Blog",
-      "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
-      "url": "https://huggingface.co/blog/allenai/molmo3"
-    },
-    {
       "authors": [
         "jawadamin"
       ],
@@ -332,78 +402,33 @@
       "url": "https://github.com/SemiAnalysisAI/InferenceX/pull/5304"
     },
     {
-      "also_covered_by": [],
-      "authors": [
-        "Yonghua Huang",
-        "Ercong Nie",
-        "Hong Jiang",
-        "Wolfram Hinzen",
-        "Rui He"
-      ],
-      "canonical_url": "https://arxiv.org/abs/2612.06063v1",
+      "authors": [],
+      "canonical_url": "https://www.anthropic.com/news/joint-statement-cryptography",
       "cluster_sources": [
-        "arXiv - Medical AI and Neuroimaging"
+        "Anthropic News"
       ],
-      "description": "Speech and language provide scalable, non-invasive signals of cognitive change across the Alzheimer's disease (AD) continuum, but how such information is best represented computationally in multilingual settings remains unclear. We...",
-      "event_cluster_id": "d4bb6bbba6a0",
-      "fetched_at": "2026-12-04T11:39:18Z",
-      "id": "d4bb6bbba6a075191938",
+      "description": "We're publishing a joint statement with OpenAI on recent advances in cryptography, including weaknesses our researchers separately found while testing unreleased models, and why we support the US government's call to move quickly to...",
+      "event_cluster_id": "4dc1b7a8c050",
+      "fetched_at": "2026-12-05T18:54:53Z",
+      "id": "4dc1b7a8c0508de0bbda",
       "image_url": "",
       "is_breaking": false,
       "is_long_read": false,
       "is_must_read": true,
-      "published_at": "2026-12-03T16:54:09Z",
-      "research_track": "medical_neuroimaging",
+      "published_at": "2026-12-05T00:00:00Z",
+      "research_track": "",
       "score": 16,
       "score_reasons": [
-        "medium source",
+        "critical source",
         "published within 24 hours",
-        "major-event keyword: model",
-        "research relevance: Alzheimer, Alzheimer's disease"
+        "major-event keyword: release, released, model"
       ],
-      "section": "medical_neuroimaging",
-      "source_category": "research",
-      "source_id": "arxiv_medical_neuro",
-      "source_name": "arXiv - Medical AI and Neuroimaging",
-      "title": "Multilingual classification across the Alzheimer's disease continuum comparing linguistic features with fine-tuned language models",
-      "url": "https://arxiv.org/abs/2612.06063v1"
-    },
-    {
-      "also_covered_by": [],
-      "authors": [
-        "Anna Curto-Vilalta",
-        "Amna Gillani",
-        "Rüdiger von Eisenhart-Rothe",
-        "Daniel Rueckert",
-        "Florian Hinterwimmer"
-      ],
-      "canonical_url": "https://arxiv.org/abs/2612.05990v1",
-      "cluster_sources": [
-        "arXiv - Medical AI and Neuroimaging"
-      ],
-      "description": "X-rays compress three-dimensional anatomy into two-dimensional projections, limiting available structural information. We investigate whether unpaired 3D MRI can supervise a 2D X-ray encoder despite appearance and dimensionality...",
-      "event_cluster_id": "da7a01ff9fa3",
-      "fetched_at": "2026-12-04T11:39:18Z",
-      "id": "da7a01ff9fa3ba3cdeff",
-      "image_url": "",
-      "is_breaking": false,
-      "is_long_read": false,
-      "is_must_read": true,
-      "published_at": "2026-12-03T16:08:22Z",
-      "research_track": "medical_neuroimaging",
-      "score": 16,
-      "score_reasons": [
-        "medium source",
-        "published within 24 hours",
-        "research relevance: MRI",
-        "technical relevance: representation learning"
-      ],
-      "section": "medical_neuroimaging",
-      "source_category": "research",
-      "source_id": "arxiv_medical_neuro",
-      "source_name": "arXiv - Medical AI and Neuroimaging",
-      "title": "RADIANT: Unpaired 3D MRI Supervision for X-Ray Representation Learning",
-      "url": "https://arxiv.org/abs/2612.05990v1"
+      "section": "ai_engineering",
+      "source_category": "official-lab",
+      "source_id": "anthropic_news",
+      "source_name": "Anthropic News",
+      "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+      "url": "https://www.anthropic.com/news/joint-statement-cryptography"
     },
     {
       "also_covered_by": [],
@@ -564,6 +589,7 @@
       "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling"
     },
     {
+      "also_covered_by": [],
       "authors": [
         "bongani-m"
       ],
@@ -573,7 +599,7 @@
       ],
       "description": "Hacker News discussion",
       "event_cluster_id": "55d701c104cd",
-      "fetched_at": "2026-12-05T13:39:47Z",
+      "fetched_at": "2026-12-05T18:54:53Z",
       "id": "hn-50773266",
       "image_url": "",
       "is_breaking": false,
@@ -623,6 +649,38 @@
       "source_name": "Simon Willison",
       "title": "Datasette in WebAssembly using Datasette Lite (Datasette Advent Day 4)",
       "url": "https://simonwillison.net/2026/Dec/4/datasette-lite"
+    },
+    {
+      "also_covered_by": [],
+      "authors": [
+        "Kirsten Korosec"
+      ],
+      "canonical_url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips",
+      "cluster_sources": [
+        "TechCrunch AI"
+      ],
+      "description": "You want chips? TSMC is going to pour another $100 billion into its new Arizona chip factory.",
+      "event_cluster_id": "8f8f6c91d5e9",
+      "fetched_at": "2026-12-05T18:54:53Z",
+      "id": "8f8f6c91d5e9bb951bc5",
+      "image_url": "",
+      "is_breaking": false,
+      "is_long_read": false,
+      "is_must_read": false,
+      "published_at": "2026-12-04T22:07:35Z",
+      "research_track": "",
+      "score": 14,
+      "score_reasons": [
+        "high source",
+        "published within 24 hours",
+        "major-event keyword: chip"
+      ],
+      "section": "business_policy",
+      "source_category": "industry",
+      "source_id": "techcrunch_ai",
+      "source_name": "TechCrunch AI",
+      "title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
+      "url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips"
     },
     {
       "authors": [
@@ -980,76 +1038,6 @@
     },
     {
       "also_covered_by": [],
-      "authors": [
-        "Sara Rosenthal",
-        "Siva Sankalp Patel",
-        "Kshitij Fadnis",
-        "Sadhana Kumaravel",
-        "Danish Contractor"
-      ],
-      "canonical_url": "https://arxiv.org/abs/2612.06258v1",
-      "cluster_sources": [
-        "arXiv - Multimodal and Foundation Models"
-      ],
-      "description": "Instruction-following (IF) is a popular task for evaluating Large Language Models (LLMs). IF benchmarks use different constraint vocabularies (e.g. answer in under 100 words) and scorers, making their scores difficult to compare. We...",
-      "event_cluster_id": "90df5bc24092",
-      "fetched_at": "2026-12-04T11:39:18Z",
-      "id": "90df5bc240922437ce27",
-      "image_url": "",
-      "is_breaking": false,
-      "is_long_read": false,
-      "is_must_read": false,
-      "published_at": "2026-12-03T18:46:05Z",
-      "research_track": "multimodal_foundation",
-      "score": 14,
-      "score_reasons": [
-        "medium source",
-        "published within 24 hours",
-        "major-event keyword: model, benchmark",
-        "technical relevance: evaluation"
-      ],
-      "section": "multimodal_foundation",
-      "source_category": "research",
-      "source_id": "arxiv_multimodal",
-      "source_name": "arXiv - Multimodal and Foundation Models",
-      "title": "PLAIDEval: A Prompt-Level Axis-controlled Instruction Dataset for Instruction Following with Uniform Evaluation Verifiers",
-      "url": "https://arxiv.org/abs/2612.06258v1"
-    },
-    {
-      "also_covered_by": [],
-      "authors": [
-        "Jiahui Fan",
-        "Matthias Nießner"
-      ],
-      "canonical_url": "https://arxiv.org/abs/2612.06237v1",
-      "cluster_sources": [
-        "arXiv - Multimodal and Foundation Models"
-      ],
-      "description": "Vision-language models (VLMs) are widely applied and evaluated on rendered images inside embodied-AI or agentic loops, where they serve as a reward or critic model. Recently, physically based path tracing (PT) is increasingly adopted in...",
-      "event_cluster_id": "3e59922abd7f",
-      "fetched_at": "2026-12-04T11:39:18Z",
-      "id": "3e59922abd7f065c8d26",
-      "image_url": "",
-      "is_breaking": false,
-      "is_long_read": false,
-      "is_must_read": false,
-      "published_at": "2026-12-03T18:36:23Z",
-      "research_track": "multimodal_foundation",
-      "score": 14,
-      "score_reasons": [
-        "medium source",
-        "published within 24 hours",
-        "major-event keyword: model",
-        "technical relevance: vision-language, VLM, agent"
-      ],
-      "section": "multimodal_foundation",
-      "source_category": "research",
-      "source_id": "arxiv_multimodal",
-      "source_name": "arXiv - Multimodal and Foundation Models",
-      "title": "QAPT: Question-Aware Path Tracing for Vision-Language Models",
-      "url": "https://arxiv.org/abs/2612.06237v1"
-    },
-    {
       "authors": [],
       "canonical_url": "https://simonwillison.net/2026/Dec/5/lawrence-lessig",
       "cluster_sources": [
@@ -1057,7 +1045,7 @@
       ],
       "description": "The point is that we live in a society where all sorts of important people constantly use others to do their writing and speaking and preparation for speaking. All of us have adapted to that reality by ignoring the fact that the writing...",
       "event_cluster_id": "d213939f5ce1",
-      "fetched_at": "2026-12-05T13:39:47Z",
+      "fetched_at": "2026-12-05T18:54:53Z",
       "id": "d213939f5ce16c78ae70",
       "image_url": "",
       "is_breaking": false,
@@ -1088,7 +1076,7 @@
       ],
       "description": "What happens when code gets cheap, their approach to picking projects, keeping teams small, and pricing the work.",
       "event_cluster_id": "18685a0cdcbc",
-      "fetched_at": "2026-12-05T13:39:47Z",
+      "fetched_at": "2026-12-05T18:54:53Z",
       "id": "18685a0cdcbc3d5a9859",
       "image_url": "https://i.ytimg.com/vi/KpqDOP3YoTo/maxresdefault.jpg",
       "is_breaking": false,
@@ -1242,74 +1230,90 @@
     {
       "also_covered_by": [],
       "authors": [
-        "MIT Technology Review Insights"
+        "Seokju Cho",
+        "Chan Hee Song",
+        "Abhishek Badki",
+        "Hang Su",
+        "Bowen Wen",
+        "Ryo Hachiuma",
+        "Byung-Kwan Lee",
+        "Siyi Chen"
       ],
-      "canonical_url": "https://www.technologyreview.com/2026/12/03/1148873/rethinking-governance-for-ai-at-scale",
+      "canonical_url": "https://arxiv.org/abs/2612.06322v1",
       "cluster_sources": [
-        "MIT Technology Review - Artificial Intelligence"
+        "arXiv - Multimodal and Foundation Models"
       ],
-      "description": "The golden rule of good design is: The most sophisticated solutions are almost invisible. A well-designed transit system gets riders where they need to go without asking them to decipher cryptic signage. A thoughtfully designed machine...",
-      "event_cluster_id": "fa27759fa4a0",
+      "description": "AI agents enable a new paradigm of problem solving in which they dynamically compose tools, inspect intermediate results, and adapt their strategies rather than following a fixed procedure. We explore this capability in geometric...",
+      "event_cluster_id": "094a6372772d",
       "fetched_at": "2026-12-04T11:39:18Z",
-      "id": "fa27759fa4a0de698da6",
+      "id": "094a6372772ddabc2604",
       "image_url": "",
       "is_breaking": false,
-      "is_long_read": true,
+      "is_long_read": false,
       "is_must_read": false,
-      "published_at": "2026-12-03T14:00:00Z",
-      "research_track": "",
+      "published_at": "2026-12-03T18:59:57Z",
+      "research_track": "multimodal_foundation",
       "score": 11,
       "score_reasons": [
-        "high source",
-        "published within 24 hours"
+        "medium source",
+        "published within 24 hours",
+        "technical relevance: agent"
       ],
-      "section": "long_reads",
-      "source_category": "analysis",
-      "source_id": "mit_tr_ai",
-      "source_name": "MIT Technology Review - Artificial Intelligence",
-      "title": "Rethinking governance for AI at scale",
-      "url": "https://www.technologyreview.com/2026/12/03/1148873/rethinking-governance-for-ai-at-scale"
+      "section": "multimodal_foundation",
+      "source_category": "research",
+      "source_id": "arxiv_multimodal",
+      "source_name": "arXiv - Multimodal and Foundation Models",
+      "title": "Agentic Geometric Perception",
+      "url": "https://arxiv.org/abs/2612.06322v1"
     },
     {
       "also_covered_by": [],
       "authors": [
-        "MIT Technology Review Insights"
+        "Ziqi Ye",
+        "Zepeng Xin",
+        "Zhen Zou",
+        "Danfeng Li",
+        "Ziyang Gong",
+        "Hongruixuan Chen",
+        "Di Wang",
+        "Xiaoxing Hu"
       ],
-      "canonical_url": "https://www.technologyreview.com/2026/12/03/1148908/building-for-two-complementary-modes-of-ai-work",
+      "canonical_url": "https://arxiv.org/abs/2612.06315v1",
       "cluster_sources": [
-        "MIT Technology Review - Artificial Intelligence"
+        "arXiv - Multimodal and Foundation Models"
       ],
-      "description": "To decide how much authority to grant an AI system, first ask whether having a human in the loop would actually improve the outcome. With Gartner predicting that AI will resolve 80% of common customer service issues by 2029, more...",
-      "event_cluster_id": "7a799ca8f475",
+      "description": "Training models to interpret Earth observation (EO) imagery requires diverse images paired with reliable annotations, motivating controllable synthesis as a scalable source of supervision. Useful synthetic EO scenes require radiometric...",
+      "event_cluster_id": "4bb3ccda07ea",
       "fetched_at": "2026-12-04T11:39:18Z",
-      "id": "7a799ca8f4754927a6fc",
+      "id": "4bb3ccda07ea87c9281d",
       "image_url": "",
       "is_breaking": false,
-      "is_long_read": true,
+      "is_long_read": false,
       "is_must_read": false,
-      "published_at": "2026-12-03T14:00:00Z",
-      "research_track": "",
+      "published_at": "2026-12-03T18:59:46Z",
+      "research_track": "multimodal_foundation",
       "score": 11,
       "score_reasons": [
-        "high source",
-        "published within 24 hours"
+        "medium source",
+        "published within 24 hours",
+        "major-event keyword: model, training"
       ],
-      "section": "long_reads",
-      "source_category": "analysis",
-      "source_id": "mit_tr_ai",
-      "source_name": "MIT Technology Review - Artificial Intelligence",
-      "title": "Building for two complementary modes of AI work",
-      "url": "https://www.technologyreview.com/2026/12/03/1148908/building-for-two-complementary-modes-of-ai-work"
+      "section": "multimodal_foundation",
+      "source_category": "research",
+      "source_id": "arxiv_multimodal",
+      "source_name": "arXiv - Multimodal and Foundation Models",
+      "title": "ControlEarth: Controllable Ultra-High-Resolution Image Generation for Earth Observation",
+      "url": "https://arxiv.org/abs/2612.06315v1"
     }
   ],
-  "date_label": "Saturday, December 5, 2026",
-  "generated_at": "2026-12-05T13:39:47Z",
+  "date_label": "Sunday, December 6, 2026",
+  "generated_at": "2026-12-05T18:54:53Z",
   "summary": {
     "duplicates_removed": 0,
-    "failed_sources": 2,
-    "fetched_items": 187,
+    "failed_sources": 1,
+    "fetched_items": 203,
     "retained_items": 40,
-    "successful_sources": 19
+    "successful_sources": 20
   },
   "timezone": "Asia/Bangkok"
 }
