@@ -178,6 +178,71 @@
       "url": "https://arxiv.org/abs/2612.03678v1"
     },
     {
+      "authors": [
+        "Giorgos Petsangourakis",
+        "Giorgos Sfikas",
+        "Ioannis Kakogeorgiou"
+      ],
+      "canonical_url": "https://arxiv.org/abs/2611.41864v1",
+      "cluster_sources": [
+        "arXiv - Multimodal and Foundation Models"
+      ],
+      "description": "Latent diffusion models increasingly exploit semantic representations from vision foundation models to improve image generation. Yet models that jointly generate these representations alongside VAE latents discard them at decoding time,...",
+      "event_cluster_id": "97a3e3eef1fc",
+      "fetched_at": "2026-12-01T12:07:13Z",
+      "id": "97a3e3eef1fc1a32e44e",
+      "image_url": "",
+      "is_breaking": false,
+      "is_long_read": false,
+      "is_must_read": true,
+      "published_at": "2026-11-30T18:46:25Z",
+      "research_track": "multimodal_foundation",
+      "score": 19,
+      "score_reasons": [
+        "medium source",
+        "published within 24 hours",
+        "major-event keyword: model",
+        "research relevance: PET",
+        "technical relevance: foundation model"
+      ],
+      "section": "multimodal_foundation",
+      "source_category": "research",
+      "source_id": "arxiv_multimodal",
+      "source_name": "arXiv - Multimodal and Foundation Models",
+      "title": "It's Not Too Late to Boost Your Latents: Semantic-Aware Decoding for Latent Generative Models",
+      "url": "https://arxiv.org/abs/2611.41864v1"
+    },
+    {
+      "authors": [],
+      "canonical_url": "https://simonwillison.net/2026/Dec/5/datasette-agent",
+      "cluster_sources": [
+        "Simon Willison"
+      ],
+      "description": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4) A video introduction to Datasette Agent , the AI assistant for Datasette that can help analyze and explore data held in a SQLite database. This demo...",
+      "event_cluster_id": "bca1cbf98923",
+      "fetched_at": "2026-12-06T04:14:45Z",
+      "id": "bca1cbf98923deb087f7",
+      "image_url": "https://static.simonwillison.net/static/2026/datasette-advent.webp",
+      "is_breaking": false,
+      "is_long_read": false,
+      "is_must_read": true,
+      "published_at": "2026-12-05T23:57:34Z",
+      "research_track": "",
+      "score": 17,
+      "score_reasons": [
+        "critical source",
+        "published within 6 hours",
+        "technical relevance: agent"
+      ],
+      "section": "ai_engineering",
+      "source_category": "engineering",
+      "source_id": "simon_willison",
+      "source_name": "Simon Willison",
+      "title": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4)",
+      "url": "https://simonwillison.net/2026/Dec/5/datasette-agent"
+    },
+    {
+      "also_covered_by": [],
       "authors": [],
       "canonical_url": "https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic",
       "cluster_sources": [
@@ -402,6 +467,7 @@
       "url": "https://github.com/SemiAnalysisAI/InferenceX/pull/5304"
     },
     {
+      "also_covered_by": [],
       "authors": [],
       "canonical_url": "https://www.anthropic.com/news/joint-statement-cryptography",
       "cluster_sources": [
@@ -429,6 +495,86 @@
       "source_name": "Anthropic News",
       "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
       "url": "https://www.anthropic.com/news/joint-statement-cryptography"
+    },
+    {
+      "authors": [
+        "Cheng Cui",
+        "Zhichao Liu",
+        "Yubo Zhang",
+        "Mengjie Wang",
+        "Jiyu Zhuang",
+        "Yizhan Huang",
+        "Changda Zhou",
+        "Yannian Fu"
+      ],
+      "canonical_url": "https://arxiv.org/abs/2612.04209v1",
+      "cluster_sources": [
+        "arXiv - Multimodal and Foundation Models"
+      ],
+      "description": "PaddleOCR-VL-1.8 keeps the two-stage design and the 0.9B recognition model of the PaddleOCR-VL series and targets the errors that remain: layout mistakes on photographed and deformed pages, and long-tail content the recognizer rarely...",
+      "event_cluster_id": "5dd8c423979c",
+      "fetched_at": "2026-12-03T04:11:59Z",
+      "id": "5dd8c423979c702eeb7c",
+      "image_url": "",
+      "is_breaking": false,
+      "is_long_read": false,
+      "is_must_read": true,
+      "published_at": "2026-12-02T17:32:17Z",
+      "research_track": "multimodal_foundation",
+      "score": 16,
+      "score_reasons": [
+        "medium source",
+        "published within 24 hours",
+        "major-event keyword: model, inference",
+        "technical relevance: inference, RAG",
+        "startup/product signal: Series A"
+      ],
+      "section": "multimodal_foundation",
+      "source_category": "research",
+      "source_id": "arxiv_multimodal",
+      "source_name": "arXiv - Multimodal and Foundation Models",
+      "title": "PaddleOCR-VL-1.8: Higher Accuracy, Faster Inference and Broader Language Coverage for Document Parsing",
+      "url": "https://arxiv.org/abs/2612.04209v1"
+    },
+    {
+      "authors": [
+        "John Lau",
+        "Ziheng Tan",
+        "Chenyu Lu",
+        "Sing Wing Shu",
+        "Ben Fei",
+        "Qiushi Sun",
+        "Hao Zhu",
+        "Qifeng Chen"
+      ],
+      "canonical_url": "https://arxiv.org/abs/2612.02456v1",
+      "cluster_sources": [
+        "arXiv - Multimodal and Foundation Models"
+      ],
+      "description": "Agentic search enables agents to discover relevant sources and acquire evidence to support reasoning, planning, and decision-making. End-to-end evaluations combine these abilities, making failures after source discovery difficult to...",
+      "event_cluster_id": "6cdaf33fbee0",
+      "fetched_at": "2026-12-02T18:26:55Z",
+      "id": "6cdaf33fbee0f43d4871",
+      "image_url": "",
+      "is_breaking": false,
+      "is_long_read": false,
+      "is_must_read": true,
+      "published_at": "2026-12-01T18:59:57Z",
+      "research_track": "multimodal_foundation",
+      "score": 16,
+      "score_reasons": [
+        "medium source",
+        "published within 24 hours",
+        "major-event keyword: acquisition",
+        "technical relevance: multimodal, agent, reasoning",
+        "startup/product signal: acquisition"
+      ],
+      "section": "multimodal_foundation",
+      "source_category": "research",
+      "source_id": "arxiv_multimodal",
+      "source_name": "arXiv - Multimodal and Foundation Models",
+      "title": "Knowing Where Is Not Enough: Evaluating Multimodal Evidence Acquisition in Search Agents",
+      "url": "https://arxiv.org/abs/2612.02456v1"
     },
     {
       "also_covered_by": [],
@@ -557,36 +703,35 @@
       "url": "https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet"
     },
     {
-      "also_covered_by": [],
       "authors": [
-        "Amanda Silberling"
+        "Anthony Ha"
       ],
-      "canonical_url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling",
+      "canonical_url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat",
       "cluster_sources": [
         "TechCrunch AI"
       ],
-      "description": "Nvidia CEO Jensen Huang testified in a Senate hearing Thursday that it couldn't reliably track its chips if its customers sold them.",
-      "event_cluster_id": "29eed7593d93",
-      "fetched_at": "2026-12-03T22:16:06Z",
-      "id": "29eed7593d93fa8426fa",
+      "description": "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies.",
+      "event_cluster_id": "c8965f9fc3a8",
+      "fetched_at": "2026-12-06T04:14:45Z",
+      "id": "c8965f9fc3a845c3f397",
       "image_url": "",
       "is_breaking": false,
       "is_long_read": false,
       "is_must_read": false,
-      "published_at": "2026-12-03T19:52:11Z",
+      "published_at": "2026-12-05T20:22:40Z",
       "research_track": "",
-      "score": 15,
+      "score": 14,
       "score_reasons": [
         "high source",
-        "published within 6 hours",
-        "major-event keyword: chip"
+        "published within 24 hours",
+        "major-event keyword: release, released, security"
       ],
-      "section": "business_policy",
+      "section": "ai_engineering",
       "source_category": "industry",
       "source_id": "techcrunch_ai",
       "source_name": "TechCrunch AI",
-      "title": "Nvidia CEO Jensen Huang blamed supply chain ‘leakages’ for chip smuggling",
-      "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling"
+      "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+      "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat"
     },
     {
       "also_covered_by": [],
@@ -777,6 +922,38 @@
       "url": "https://ritmps.github.io/chumps"
     },
     {
+      "also_covered_by": [],
+      "authors": [
+        "Aditya Mehta"
+      ],
+      "canonical_url": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute",
+      "cluster_sources": [
+        "TechCrunch AI"
+      ],
+      "description": "A surprisingly mundane obstacle may be keeping AI agents from spreading unchecked: finding and paying for the computing power they need to survive.",
+      "event_cluster_id": "01048bd8d003",
+      "fetched_at": "2026-12-05T04:41:19Z",
+      "id": "01048bd8d003bebf80b5",
+      "image_url": "",
+      "is_breaking": false,
+      "is_long_read": false,
+      "is_must_read": false,
+      "published_at": "2026-12-04T13:00:00Z",
+      "research_track": "",
+      "score": 14,
+      "score_reasons": [
+        "high source",
+        "published within 24 hours",
+        "technical relevance: agent"
+      ],
+      "section": "ai_engineering",
+      "source_category": "industry",
+      "source_id": "techcrunch_ai",
+      "source_name": "TechCrunch AI",
+      "title": "The biggest obstacle to runaway AI is paying for compute",
+      "url": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute"
+    },
+    {
       "authors": [
         "bexxmodd"
       ],
@@ -843,209 +1020,13 @@
     {
       "also_covered_by": [],
       "authors": [],
-      "canonical_url": "https://research.google/blog/commitment-tuning-training-reasoning-models-without-annotated-rationales",
-      "cluster_sources": [
-        "Google Research Blog"
-      ],
-      "description": "December 4, 2026",
-      "event_cluster_id": "056234a9e408",
-      "fetched_at": "2026-12-04T19:24:24Z",
-      "id": "056234a9e40888ece134",
-      "image_url": "https://storage.googleapis.com/gweb-research2023-media/original_images/CommitmentTuning1_Continuum.png",
-      "is_breaking": false,
-      "is_long_read": false,
-      "is_must_read": false,
-      "published_at": "2026-12-04T00:00:00Z",
-      "research_track": "",
-      "score": 14,
-      "score_reasons": [
-        "medium source",
-        "published within 24 hours",
-        "major-event keyword: model, training",
-        "technical relevance: reasoning"
-      ],
-      "section": "ai_engineering",
-      "source_category": "research-lab",
-      "source_id": "google_research",
-      "source_name": "Google Research Blog",
-      "title": "December 4, 2026 Commitment tuning: Training reasoning models without annotated rationales General Science · Machine Intelligence · Natural Language Processing",
-      "url": "https://research.google/blog/commitment-tuning-training-reasoning-models-without-annotated-rationales"
-    },
-    {
-      "also_covered_by": [],
-      "authors": [],
-      "canonical_url": "https://pytorch.org/blog/building-the-open-intelligence-layer-quarterly-progress-across-pytorch-foundation-projects",
-      "cluster_sources": [
-        "PyTorch Blog"
-      ],
-      "description": "",
-      "event_cluster_id": "d237fc4f4f74",
-      "fetched_at": "2026-12-04T19:24:24Z",
-      "id": "d237fc4f4f741d07afc0",
-      "image_url": "",
-      "is_breaking": false,
-      "is_long_read": false,
-      "is_must_read": false,
-      "published_at": "2026-12-04T00:00:00Z",
-      "research_track": "",
-      "score": 14,
-      "score_reasons": [
-        "high source",
-        "published within 24 hours",
-        "technical relevance: PyTorch"
-      ],
-      "section": "ai_engineering",
-      "source_category": "engineering",
-      "source_id": "pytorch_blog",
-      "source_name": "PyTorch Blog",
-      "title": "Building the Open Intelligence Layer: Quarterly Progress Across PyTorch Foundation Projects",
-      "url": "https://pytorch.org/blog/building-the-open-intelligence-layer-quarterly-progress-across-pytorch-foundation-projects"
-    },
-    {
-      "also_covered_by": [],
-      "authors": [],
-      "canonical_url": "https://simonwillison.net/2026/Dec/3/creating-tables-and-data-entry",
-      "cluster_sources": [
-        "Simon Willison"
-      ],
-      "description": "Creating tables and data entry in Datasette (Datasette Advent Day 3) Today's video covers creating tables in Datasette, inserting and updating data, altering tables, and setting up foreign key and many-to-many relationships. It also...",
-      "event_cluster_id": "46277a20dae0",
-      "fetched_at": "2026-12-04T05:29:52Z",
-      "id": "46277a20dae0ff0aad7c",
-      "image_url": "",
-      "is_breaking": false,
-      "is_long_read": false,
-      "is_must_read": false,
-      "published_at": "2026-12-03T23:59:21Z",
-      "research_track": "",
-      "score": 14,
-      "score_reasons": [
-        "critical source",
-        "published within 6 hours"
-      ],
-      "section": "ai_engineering",
-      "source_category": "engineering",
-      "source_id": "simon_willison",
-      "source_name": "Simon Willison",
-      "title": "Creating tables and data entry in Datasette (Datasette Advent Day 3)",
-      "url": "https://simonwillison.net/2026/Dec/3/creating-tables-and-data-entry"
-    },
-    {
-      "also_covered_by": [],
-      "authors": [
-        "Ziyao Shangguan",
-        "Ann Song",
-        "Tesca Fitzgerald"
-      ],
-      "canonical_url": "https://arxiv.org/abs/2612.06308v1",
-      "cluster_sources": [
-        "arXiv - Multimodal and Foundation Models"
-      ],
-      "description": "Existing approaches for failure prediction in vision-language-action models (VLAs) rely on information derived from policy inputs, outputs, and latent representations. However, the predictive value of relationships among internal...",
-      "event_cluster_id": "b03f831c5dd1",
-      "fetched_at": "2026-12-04T11:39:18Z",
-      "id": "b03f831c5dd10aec5f1f",
-      "image_url": "",
-      "is_breaking": false,
-      "is_long_read": false,
-      "is_must_read": false,
-      "published_at": "2026-12-03T18:59:09Z",
-      "research_track": "multimodal_foundation",
-      "score": 14,
-      "score_reasons": [
-        "medium source",
-        "published within 24 hours",
-        "major-event keyword: model",
-        "technical relevance: vision-language"
-      ],
-      "section": "multimodal_foundation",
-      "source_category": "research",
-      "source_id": "arxiv_multimodal",
-      "source_name": "arXiv - Multimodal and Foundation Models",
-      "title": "Introspective Features for Failure Prediction in Vision-Language-Action Models",
-      "url": "https://arxiv.org/abs/2612.06308v1"
-    },
-    {
-      "also_covered_by": [],
-      "authors": [
-        "Florent Chiaroni",
-        "Ola Ahmad"
-      ],
-      "canonical_url": "https://arxiv.org/abs/2612.06304v1",
-      "cluster_sources": [
-        "arXiv - Multimodal and Foundation Models"
-      ],
-      "description": "Modern visual foundation models have demonstrated remarkable semantic representation capabilities. Yet, their dense features often lack the instance-level discrimination needed to separate individual objects, particularly those belonging...",
-      "event_cluster_id": "b8bb2411f936",
-      "fetched_at": "2026-12-04T11:39:18Z",
-      "id": "b8bb2411f936db3653d8",
-      "image_url": "",
-      "is_breaking": false,
-      "is_long_read": false,
-      "is_must_read": false,
-      "published_at": "2026-12-03T18:59:00Z",
-      "research_track": "multimodal_foundation",
-      "score": 14,
-      "score_reasons": [
-        "medium source",
-        "published within 24 hours",
-        "major-event keyword: model",
-        "technical relevance: foundation model"
-      ],
-      "section": "multimodal_foundation",
-      "source_category": "research",
-      "source_id": "arxiv_multimodal",
-      "source_name": "arXiv - Multimodal and Foundation Models",
-      "title": "MINDI: The Missing Instance Dimension in Visual Foundation Models",
-      "url": "https://arxiv.org/abs/2612.06304v1"
-    },
-    {
-      "also_covered_by": [],
-      "authors": [
-        "Aditya Dutt",
-        "Rong Xue",
-        "Benjamin J Kolligs",
-        "Junjie Ye",
-        "Yuliang Guo"
-      ],
-      "canonical_url": "https://arxiv.org/abs/2612.06289v1",
-      "cluster_sources": [
-        "arXiv - Multimodal and Foundation Models"
-      ],
-      "description": "Robotic foundation models require post-training for contact-rich manipulation, ideally in one multi-task policy instead of per-task specialists. Yet simply pooling task data often collapses precision skills and leaves positive transfer...",
-      "event_cluster_id": "d7b4e03fd076",
-      "fetched_at": "2026-12-04T11:39:18Z",
-      "id": "d7b4e03fd0764253b2f9",
-      "image_url": "",
-      "is_breaking": false,
-      "is_long_read": false,
-      "is_must_read": false,
-      "published_at": "2026-12-03T18:55:48Z",
-      "research_track": "multimodal_foundation",
-      "score": 14,
-      "score_reasons": [
-        "medium source",
-        "published within 24 hours",
-        "major-event keyword: model, training",
-        "technical relevance: foundation model"
-      ],
-      "section": "multimodal_foundation",
-      "source_category": "research",
-      "source_id": "arxiv_multimodal",
-      "source_name": "arXiv - Multimodal and Foundation Models",
-      "title": "SuGA: Surgical Gradient Alignment for Multi-Task Robot Learning",
-      "url": "https://arxiv.org/abs/2612.06289v1"
-    },
-    {
-      "also_covered_by": [],
-      "authors": [],
       "canonical_url": "https://simonwillison.net/2026/Dec/5/lawrence-lessig",
       "cluster_sources": [
         "Simon Willison"
       ],
       "description": "The point is that we live in a society where all sorts of important people constantly use others to do their writing and speaking and preparation for speaking. All of us have adapted to that reality by ignoring the fact that the writing...",
       "event_cluster_id": "d213939f5ce1",
-      "fetched_at": "2026-12-05T18:54:53Z",
+      "fetched_at": "2026-12-06T04:14:45Z",
       "id": "d213939f5ce16c78ae70",
       "image_url": "",
       "is_breaking": false,
@@ -1100,41 +1081,33 @@
     {
       "also_covered_by": [],
       "authors": [
-        "Mingfei Chen",
-        "Amrita Mazumdar",
-        "Elie Aljalbout",
-        "Alperen Degirmenci",
-        "Shengze Wang",
-        "Claudia D'Arpino",
-        "Christian Jacobsen",
-        "Yashraj Narang"
+        "Anthony Ha"
       ],
-      "canonical_url": "https://arxiv.org/abs/2612.06297v1",
+      "canonical_url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts",
       "cluster_sources": [
-        "arXiv - Multimodal and Foundation Models"
+        "TechCrunch AI"
       ],
-      "description": "For general-purpose and humanoid robots to be useful in human-centric worlds (e.g., homes, clinics, and offices), they must be able to navigate safely in dynamic, multi-person environments and interact with people during an ongoing task....",
-      "event_cluster_id": "a25b88ac2737",
-      "fetched_at": "2026-12-04T11:39:18Z",
-      "id": "a25b88ac27378a5a516d",
+      "description": "YouTube stopped short of removing or fully demonetizing AI-generated music.",
+      "event_cluster_id": "a1f1ba25014f",
+      "fetched_at": "2026-12-05T18:54:53Z",
+      "id": "a1f1ba25014fd4f538a8",
       "image_url": "",
       "is_breaking": false,
       "is_long_read": false,
       "is_must_read": false,
-      "published_at": "2026-12-03T18:57:03Z",
-      "research_track": "multimodal_foundation",
-      "score": 13,
+      "published_at": "2026-12-05T18:51:03Z",
+      "research_track": "",
+      "score": 12,
       "score_reasons": [
-        "medium source",
-        "published within 24 hours",
-        "research relevance: MRI"
+        "high source",
+        "published within 6 hours"
       ],
-      "section": "multimodal_foundation",
-      "source_category": "research",
-      "source_id": "arxiv_multimodal",
-      "source_name": "arXiv - Multimodal and Foundation Models",
-      "title": "RoboLINE: Learning Interaction-Aware Navigation from Egocentric Human Videos",
-      "url": "https://arxiv.org/abs/2612.06297v1"
+      "section": "ai_engineering",
+      "source_category": "industry",
+      "source_id": "techcrunch_ai",
+      "source_name": "TechCrunch AI",
+      "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
+      "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts"
     },
     {
       "also_covered_by": [],
@@ -1169,35 +1142,6 @@
     },
     {
       "also_covered_by": [],
-      "authors": [],
-      "canonical_url": "https://huggingface.co/blog/qwen4",
-      "cluster_sources": [
-        "Hugging Face Blog"
-      ],
-      "description": "",
-      "event_cluster_id": "5eca8860eaeb",
-      "fetched_at": "2026-12-04T05:29:52Z",
-      "id": "5eca8860eaebf67e9975",
-      "image_url": "",
-      "is_breaking": false,
-      "is_long_read": false,
-      "is_must_read": false,
-      "published_at": "2026-12-04T00:00:00Z",
-      "research_track": "",
-      "score": 12,
-      "score_reasons": [
-        "high source",
-        "published within 6 hours"
-      ],
-      "section": "ai_engineering",
-      "source_category": "engineering",
-      "source_id": "huggingface_blog",
-      "source_name": "Hugging Face Blog",
-      "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
-      "url": "https://huggingface.co/blog/qwen4"
-    },
-    {
-      "also_covered_by": [],
       "authors": [
         "Thomas Macaulay"
       ],
@@ -1226,93 +1170,15 @@
       "source_name": "MIT Technology Review - Artificial Intelligence",
       "title": "The Download: Air-breathing satellites and AI’s drug industry takeover",
       "url": "https://www.technologyreview.com/2026/12/04/1150892/the-download-air-breathing-satellites-ai-drug-industry"
-    },
-    {
-      "also_covered_by": [],
-      "authors": [
-        "Seokju Cho",
-        "Chan Hee Song",
-        "Abhishek Badki",
-        "Hang Su",
-        "Bowen Wen",
-        "Ryo Hachiuma",
-        "Byung-Kwan Lee",
-        "Siyi Chen"
-      ],
-      "canonical_url": "https://arxiv.org/abs/2612.06322v1",
-      "cluster_sources": [
-        "arXiv - Multimodal and Foundation Models"
-      ],
-      "description": "AI agents enable a new paradigm of problem solving in which they dynamically compose tools, inspect intermediate results, and adapt their strategies rather than following a fixed procedure. We explore this capability in geometric...",
-      "event_cluster_id": "094a6372772d",
-      "fetched_at": "2026-12-04T11:39:18Z",
-      "id": "094a6372772ddabc2604",
-      "image_url": "",
-      "is_breaking": false,
-      "is_long_read": false,
-      "is_must_read": false,
-      "published_at": "2026-12-03T18:59:57Z",
-      "research_track": "multimodal_foundation",
-      "score": 11,
-      "score_reasons": [
-        "medium source",
-        "published within 24 hours",
-        "technical relevance: agent"
-      ],
-      "section": "multimodal_foundation",
-      "source_category": "research",
-      "source_id": "arxiv_multimodal",
-      "source_name": "arXiv - Multimodal and Foundation Models",
-      "title": "Agentic Geometric Perception",
-      "url": "https://arxiv.org/abs/2612.06322v1"
-    },
-    {
-      "also_covered_by": [],
-      "authors": [
-        "Ziqi Ye",
-        "Zepeng Xin",
-        "Zhen Zou",
-        "Danfeng Li",
-        "Ziyang Gong",
-        "Hongruixuan Chen",
-        "Di Wang",
-        "Xiaoxing Hu"
-      ],
-      "canonical_url": "https://arxiv.org/abs/2612.06315v1",
-      "cluster_sources": [
-        "arXiv - Multimodal and Foundation Models"
-      ],
-      "description": "Training models to interpret Earth observation (EO) imagery requires diverse images paired with reliable annotations, motivating controllable synthesis as a scalable source of supervision. Useful synthetic EO scenes require radiometric...",
-      "event_cluster_id": "4bb3ccda07ea",
-      "fetched_at": "2026-12-04T11:39:18Z",
-      "id": "4bb3ccda07ea87c9281d",
-      "image_url": "",
-      "is_breaking": false,
-      "is_long_read": false,
-      "is_must_read": false,
-      "published_at": "2026-12-03T18:59:46Z",
-      "research_track": "multimodal_foundation",
-      "score": 11,
-      "score_reasons": [
-        "medium source",
-        "published within 24 hours",
-        "major-event keyword: model, training"
-      ],
-      "section": "multimodal_foundation",
-      "source_category": "research",
-      "source_id": "arxiv_multimodal",
-      "source_name": "arXiv - Multimodal and Foundation Models",
-      "title": "ControlEarth: Controllable Ultra-High-Resolution Image Generation for Earth Observation",
-      "url": "https://arxiv.org/abs/2612.06315v1"
     }
   ],
   "date_label": "Sunday, December 6, 2026",
-  "generated_at": "2026-12-05T18:54:53Z",
+  "generated_at": "2026-12-06T04:14:45Z",
   "summary": {
     "duplicates_removed": 0,
     "failed_sources": 1,
-    "fetched_items": 203,
-    "retained_items": 40,
+    "fetched_items": 209,
+    "retained_items": 36,
     "successful_sources": 20
   },
   "timezone": "Asia/Bangkok"
