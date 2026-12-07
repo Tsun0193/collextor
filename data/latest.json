@@ -38,6 +38,7 @@
       "url": "https://arxiv.org/abs/2612.06066v1"
     },
     {
+      "also_covered_by": [],
       "authors": [
         "Latent.Space"
       ],
@@ -47,7 +48,7 @@
       ],
       "description": "What we’re reading from a year of recursive agents, self-distillation, and faster inference. At NeurIPS last year ( https://www.youtube.com/watch?v=T0mZJjl_dsA ), we talked with the alphaXiv team about finding good papers and making it...",
       "event_cluster_id": "b8e046f8f19e",
-      "fetched_at": "2026-12-06T18:50:45Z",
+      "fetched_at": "2026-12-07T04:32:03Z",
       "id": "b8e046f8f19eeeee3e1a",
       "image_url": "https://i.ytimg.com/vi/w-qJVSKI0zk/maxresdefault.jpg",
       "is_breaking": false,
@@ -240,69 +241,6 @@
     {
       "also_covered_by": [],
       "authors": [
-        "swyx .ai"
-      ],
-      "canonical_url": "https://latent.space/p/ainews-anthropic-joins-openai-and-mai-to-shows-its-pretraining-curve",
-      "cluster_sources": [
-        "Latent Space"
-      ],
-      "description": "December 4, 2026 — Is this loss?",
-      "event_cluster_id": "9a5232a51bdd",
-      "fetched_at": "2026-12-05T04:41:19Z",
-      "id": "9a5232a51bdd9e1eafd8",
-      "image_url": "",
-      "is_breaking": false,
-      "is_long_read": true,
-      "is_must_read": true,
-      "published_at": "2026-12-05T02:53:58Z",
-      "research_track": "",
-      "score": 17,
-      "score_reasons": [
-        "high source",
-        "published within 6 hours",
-        "major-event keyword: training",
-        "long-read source"
-      ],
-      "section": "long_reads",
-      "source_category": "long-read",
-      "source_id": "latent_space",
-      "source_name": "Latent Space",
-      "title": "[AINews] Anthropic joins OpenAI and MAI to shows its Pretraining Curve.",
-      "url": "https://latent.space/p/ainews-anthropic-joins-openai-and-mai-to-shows-its-pretraining-curve"
-    },
-    {
-      "also_covered_by": [],
-      "authors": [],
-      "canonical_url": "https://simonwillison.net/2026/Dec/4/talk-python",
-      "cluster_sources": [
-        "Simon Willison"
-      ],
-      "description": "Talk Python: Hello Python 3.15, now we can use 3.11 I'm the guest on the latest episode of the Talk Python podcast with Michael Kennedy. We talked about a bunch of different topics - Datasette Lite and Datasette Agent , my post about why...",
-      "event_cluster_id": "88329a5d803f",
-      "fetched_at": "2026-12-05T04:41:19Z",
-      "id": "88329a5d803f1a974292",
-      "image_url": "",
-      "is_breaking": false,
-      "is_long_read": false,
-      "is_must_read": true,
-      "published_at": "2026-12-04T23:54:46Z",
-      "research_track": "",
-      "score": 17,
-      "score_reasons": [
-        "critical source",
-        "published within 6 hours",
-        "technical relevance: agent"
-      ],
-      "section": "ai_engineering",
-      "source_category": "engineering",
-      "source_id": "simon_willison",
-      "source_name": "Simon Willison",
-      "title": "Talk Python: Hello Python 3.15, now we can use 3.11",
-      "url": "https://simonwillison.net/2026/Dec/4/talk-python"
-    },
-    {
-      "also_covered_by": [],
-      "authors": [
         "Russell Brandom"
       ],
       "canonical_url": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger",
@@ -366,34 +304,43 @@
       "url": "https://latent.space/p/top_100_papers_of_2026_neurips_2026_preview_with_alphaxiv"
     },
     {
-      "also_covered_by": [],
-      "authors": [],
-      "canonical_url": "https://www.anthropic.com/news/joint-statement-cryptography",
-      "cluster_sources": [
-        "Anthropic News"
+      "authors": [
+        "Han Liu",
+        "Bogdan Georgescu",
+        "Pranjal Sahu",
+        "Michael Baumgartner",
+        "Ramona Muecke",
+        "Ankith Guruprasad",
+        "Eli Gibson",
+        "Ingo Schmuecking"
       ],
-      "description": "We're publishing a joint statement with OpenAI on recent advances in cryptography, including weaknesses our researchers separately found while testing unreleased models, and why we support the US government's call to move quickly to...",
-      "event_cluster_id": "4dc1b7a8c050",
-      "fetched_at": "2026-12-05T18:54:53Z",
-      "id": "4dc1b7a8c0508de0bbda",
+      "canonical_url": "https://arxiv.org/abs/2612.07933v1",
+      "cluster_sources": [
+        "arXiv - Multimodal and Foundation Models"
+      ],
+      "description": "Routine radiology reports offer abundant supervision for medical foundation models (FMs). However, free-text reports vary in wording and structure, while alignment between images and full reports leaves finer clinical detail implicit. We...",
+      "event_cluster_id": "1088dd9134ff",
+      "fetched_at": "2026-12-07T04:32:03Z",
+      "id": "1088dd9134ff1215749b",
       "image_url": "",
       "is_breaking": false,
       "is_long_read": false,
       "is_must_read": true,
-      "published_at": "2026-12-05T00:00:00Z",
-      "research_track": "",
+      "published_at": "2026-12-04T18:34:30Z",
+      "research_track": "multimodal_foundation",
       "score": 16,
       "score_reasons": [
-        "critical source",
-        "published within 24 hours",
-        "major-event keyword: release, released, model"
+        "medium source",
+        "major-event keyword: model",
+        "research relevance: medical foundation model",
+        "technical relevance: foundation model"
       ],
-      "section": "ai_engineering",
-      "source_category": "official-lab",
-      "source_id": "anthropic_news",
-      "source_name": "Anthropic News",
-      "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
-      "url": "https://www.anthropic.com/news/joint-statement-cryptography"
+      "section": "multimodal_foundation",
+      "source_category": "research",
+      "source_id": "arxiv_multimodal",
+      "source_name": "arXiv - Multimodal and Foundation Models",
+      "title": "An Ontology-Guided Chest CT Foundation Model with Large-Scale Radiology Report Supervision",
+      "url": "https://arxiv.org/abs/2612.07933v1"
     },
     {
       "authors": [
@@ -434,78 +381,6 @@
       "source_name": "arXiv - Multimodal and Foundation Models",
       "title": "PaddleOCR-VL-1.8: Higher Accuracy, Faster Inference and Broader Language Coverage for Document Parsing",
       "url": "https://arxiv.org/abs/2612.04209v1"
-    },
-    {
-      "authors": [
-        "John Lau",
-        "Ziheng Tan",
-        "Chenyu Lu",
-        "Sing Wing Shu",
-        "Ben Fei",
-        "Qiushi Sun",
-        "Hao Zhu",
-        "Qifeng Chen"
-      ],
-      "canonical_url": "https://arxiv.org/abs/2612.02456v1",
-      "cluster_sources": [
-        "arXiv - Multimodal and Foundation Models"
-      ],
-      "description": "Agentic search enables agents to discover relevant sources and acquire evidence to support reasoning, planning, and decision-making. End-to-end evaluations combine these abilities, making failures after source discovery difficult to...",
-      "event_cluster_id": "6cdaf33fbee0",
-      "fetched_at": "2026-12-02T18:26:55Z",
-      "id": "6cdaf33fbee0f43d4871",
-      "image_url": "",
-      "is_breaking": false,
-      "is_long_read": false,
-      "is_must_read": true,
-      "published_at": "2026-12-01T18:59:57Z",
-      "research_track": "multimodal_foundation",
-      "score": 16,
-      "score_reasons": [
-        "medium source",
-        "published within 24 hours",
-        "major-event keyword: acquisition",
-        "technical relevance: multimodal, agent, reasoning",
-        "startup/product signal: acquisition"
-      ],
-      "section": "multimodal_foundation",
-      "source_category": "research",
-      "source_id": "arxiv_multimodal",
-      "source_name": "arXiv - Multimodal and Foundation Models",
-      "title": "Knowing Where Is Not Enough: Evaluating Multimodal Evidence Acquisition in Search Agents",
-      "url": "https://arxiv.org/abs/2612.02456v1"
-    },
-    {
-      "also_covered_by": [],
-      "authors": [
-        "Julie Bort"
-      ],
-      "canonical_url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b",
-      "cluster_sources": [
-        "TechCrunch AI"
-      ],
-      "description": "Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving.",
-      "event_cluster_id": "d60c96e50bc4",
-      "fetched_at": "2026-12-05T04:41:19Z",
-      "id": "d60c96e50bc4918675ea",
-      "image_url": "",
-      "is_breaking": false,
-      "is_long_read": false,
-      "is_must_read": false,
-      "published_at": "2026-12-05T00:14:47Z",
-      "research_track": "",
-      "score": 15,
-      "score_reasons": [
-        "high source",
-        "published within 6 hours",
-        "major-event keyword: model"
-      ],
-      "section": "ai_engineering",
-      "source_category": "industry",
-      "source_id": "techcrunch_ai",
-      "source_name": "TechCrunch AI",
-      "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
-      "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b"
     },
     {
       "also_covered_by": [],
@@ -572,6 +447,71 @@
       "url": "https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet"
     },
     {
+      "authors": [
+        "websouf"
+      ],
+      "canonical_url": "https://github.com/chafian/splitnest",
+      "cluster_sources": [
+        "Hacker News"
+      ],
+      "description": "Hacker News discussion",
+      "event_cluster_id": "b5785d1f3ecc",
+      "fetched_at": "2026-12-07T04:32:03Z",
+      "id": "hn-50790978",
+      "image_url": "",
+      "is_breaking": false,
+      "is_long_read": false,
+      "is_must_read": false,
+      "published_at": "2026-12-07T04:13:47Z",
+      "research_track": "",
+      "score": 14,
+      "score_reasons": [
+        "medium source",
+        "published within 6 hours",
+        "technical relevance: agent",
+        "startup/product signal: Show HN"
+      ],
+      "section": "startup_product",
+      "source_category": "community",
+      "source_id": "hacker_news",
+      "source_name": "Hacker News",
+      "title": "Show HN: SplitNest – The Windows terminal workspace built for AI coding agents",
+      "url": "https://github.com/chafian/splitnest"
+    },
+    {
+      "authors": [
+        "apte99"
+      ],
+      "canonical_url": "https://elyro.ai",
+      "cluster_sources": [
+        "Hacker News"
+      ],
+      "description": "Hacker News discussion",
+      "event_cluster_id": "9b05da3eb6e0",
+      "fetched_at": "2026-12-07T04:32:03Z",
+      "id": "hn-50790026",
+      "image_url": "",
+      "is_breaking": false,
+      "is_long_read": false,
+      "is_must_read": false,
+      "published_at": "2026-12-07T01:49:05Z",
+      "research_track": "",
+      "score": 14,
+      "score_reasons": [
+        "medium source",
+        "published within 6 hours",
+        "technical relevance: agent",
+        "startup/product signal: Show HN"
+      ],
+      "section": "startup_product",
+      "source_category": "community",
+      "source_id": "hacker_news",
+      "source_name": "Hacker News",
+      "title": "Show HN: a simulated company with 5 months of history to test AI agents",
+      "url": "https://elyro.ai"
+    },
+    {
+      "also_covered_by": [],
       "authors": [
         "Anthony Ha"
       ],
@@ -700,129 +640,94 @@
       "url": "https://openvireo.com"
     },
     {
-      "also_covered_by": [],
-      "authors": [],
-      "canonical_url": "https://simonwillison.net/2026/Dec/4/datasette-lite",
-      "cluster_sources": [
-        "Simon Willison"
+      "authors": [
+        "swyx .ai"
       ],
-      "description": "Datasette in WebAssembly using Datasette Lite (Datasette Advent Day 4) Datasette Lite at at lite.datasette.io runs the server-side Datasette Python web application entirely in the browser, thanks to WebAssembly and Pyodide . Here's a...",
-      "event_cluster_id": "36e2399f9cd8",
-      "fetched_at": "2026-12-05T04:41:19Z",
-      "id": "36e2399f9cd89ad67211",
+      "canonical_url": "https://latent.space/p/aisys",
+      "cluster_sources": [
+        "Latent Space"
+      ],
+      "description": "A systems thinking approach to AI Engineering",
+      "event_cluster_id": "261e674bd007",
+      "fetched_at": "2026-12-07T04:32:03Z",
+      "id": "261e674bd00772137d02",
+      "image_url": "https://beehiiv-images-production.s3.amazonaws.com/uploads/asset/file/d371f672-a7d9-45f1-995c-b893322d8e52/image.png?t=1796589219",
+      "is_breaking": false,
+      "is_long_read": true,
+      "is_must_read": false,
+      "published_at": "2026-12-06T21:52:58Z",
+      "research_track": "",
+      "score": 13,
+      "score_reasons": [
+        "high source",
+        "published within 24 hours",
+        "long-read source"
+      ],
+      "section": "long_reads",
+      "source_category": "long-read",
+      "source_id": "latent_space",
+      "source_name": "Latent Space",
+      "title": "The Case for AI Systems Engineering",
+      "url": "https://latent.space/p/aisys"
+    },
+    {
+      "authors": [
+        "Jagmeet Singh"
+      ],
+      "canonical_url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation",
+      "cluster_sources": [
+        "TechCrunch AI"
+      ],
+      "description": "Anything is recommending that its app-building customers migrate to rival Replit.",
+      "event_cluster_id": "ada9c56cad5a",
+      "fetched_at": "2026-12-07T04:32:03Z",
+      "id": "ada9c56cad5a09a248aa",
       "image_url": "",
       "is_breaking": false,
       "is_long_read": false,
       "is_must_read": false,
-      "published_at": "2026-12-04T23:34:10Z",
+      "published_at": "2026-12-06T21:42:49Z",
       "research_track": "",
-      "score": 14,
+      "score": 13,
+      "score_reasons": [
+        "high source",
+        "published within 24 hours",
+        "startup/product signal: startup"
+      ],
+      "section": "startup_product",
+      "source_category": "industry",
+      "source_id": "techcrunch_ai",
+      "source_name": "TechCrunch AI",
+      "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
+      "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation"
+    },
+    {
+      "authors": [],
+      "canonical_url": "https://simonwillison.net/2026/Dec/6/datasette-apps",
+      "cluster_sources": [
+        "Simon Willison"
+      ],
+      "description": "Datasette Apps - build custom HTML+JS apps against your data in Datasette (Datasette Advent Day 6) Datasette Apps are HTML+JavaScript applications that live inside Datasette, running in a sandbox that allows them controlled access to run...",
+      "event_cluster_id": "24c259f4c9d0",
+      "fetched_at": "2026-12-07T04:32:03Z",
+      "id": "24c259f4c9d09747ff74",
+      "image_url": "",
+      "is_breaking": false,
+      "is_long_read": false,
+      "is_must_read": false,
+      "published_at": "2026-12-06T21:40:29Z",
+      "research_track": "",
+      "score": 13,
       "score_reasons": [
         "critical source",
-        "published within 6 hours"
+        "published within 24 hours"
       ],
       "section": "ai_engineering",
       "source_category": "engineering",
       "source_id": "simon_willison",
       "source_name": "Simon Willison",
-      "title": "Datasette in WebAssembly using Datasette Lite (Datasette Advent Day 4)",
-      "url": "https://simonwillison.net/2026/Dec/4/datasette-lite"
-    },
-    {
-      "also_covered_by": [],
-      "authors": [
-        "Kirsten Korosec"
-      ],
-      "canonical_url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips",
-      "cluster_sources": [
-        "TechCrunch AI"
-      ],
-      "description": "You want chips? TSMC is going to pour another $100 billion into its new Arizona chip factory.",
-      "event_cluster_id": "8f8f6c91d5e9",
-      "fetched_at": "2026-12-05T18:54:53Z",
-      "id": "8f8f6c91d5e9bb951bc5",
-      "image_url": "",
-      "is_breaking": false,
-      "is_long_read": false,
-      "is_must_read": false,
-      "published_at": "2026-12-04T22:07:35Z",
-      "research_track": "",
-      "score": 14,
-      "score_reasons": [
-        "high source",
-        "published within 24 hours",
-        "major-event keyword: chip"
-      ],
-      "section": "business_policy",
-      "source_category": "industry",
-      "source_id": "techcrunch_ai",
-      "source_name": "TechCrunch AI",
-      "title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
-      "url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips"
-    },
-    {
-      "authors": [
-        "otohp"
-      ],
-      "canonical_url": "https://news.ycombinator.com/item?id=50765489",
-      "cluster_sources": [
-        "Hacker News"
-      ],
-      "description": "Hacker News discussion",
-      "event_cluster_id": "26e265037216",
-      "fetched_at": "2026-12-04T19:24:24Z",
-      "id": "hn-50765489",
-      "image_url": "",
-      "is_breaking": false,
-      "is_long_read": false,
-      "is_must_read": false,
-      "published_at": "2026-12-04T19:17:19Z",
-      "research_track": "",
-      "score": 14,
-      "score_reasons": [
-        "medium source",
-        "published within 6 hours",
-        "major-event keyword: open source",
-        "startup/product signal: open source"
-      ],
-      "section": "ai_engineering",
-      "source_category": "community",
-      "source_id": "hacker_news",
-      "source_name": "Hacker News",
-      "title": "Ask HN: Has the open source community adopted AI/LLM/VibeCoding",
-      "url": "https://news.ycombinator.com/item?id=50765489"
-    },
-    {
-      "authors": [
-        "edwardliuyc"
-      ],
-      "canonical_url": "https://github.com/EdwardLiuyc/kapelle",
-      "cluster_sources": [
-        "Hacker News"
-      ],
-      "description": "Hacker News discussion",
-      "event_cluster_id": "5c57ed5392a9",
-      "fetched_at": "2026-12-06T04:14:45Z",
-      "id": "hn-50778093",
-      "image_url": "",
-      "is_breaking": false,
-      "is_long_read": false,
-      "is_must_read": false,
-      "published_at": "2026-12-05T21:36:27Z",
-      "research_track": "",
-      "score": 13,
-      "score_reasons": [
-        "medium source",
-        "published within 24 hours",
-        "technical relevance: agent",
-        "startup/product signal: Show HN"
-      ],
-      "section": "startup_product",
-      "source_category": "community",
-      "source_id": "hacker_news",
-      "source_name": "Hacker News",
-      "title": "Show HN: Kapelle – Terminal chat room for your agents",
-      "url": "https://github.com/EdwardLiuyc/kapelle"
+      "title": "Datasette Apps - build custom HTML+JS apps against your data in Datasette (Datasette Advent Day 6)",
+      "url": "https://simonwillison.net/2026/Dec/6/datasette-apps"
     },
     {
       "also_covered_by": [],
@@ -856,38 +761,6 @@
     {
       "also_covered_by": [],
       "authors": [
-        "Basil Chatha"
-      ],
-      "canonical_url": "https://latent.space/p/inside-ode-with-anthropic-s-1-5b-ai-services-bet-eddie-siegel-hugh-wimberly",
-      "cluster_sources": [
-        "Latent Space"
-      ],
-      "description": "What happens when code gets cheap, their approach to picking projects, keeping teams small, and pricing the work.",
-      "event_cluster_id": "18685a0cdcbc",
-      "fetched_at": "2026-12-05T18:54:53Z",
-      "id": "18685a0cdcbc3d5a9859",
-      "image_url": "https://i.ytimg.com/vi/KpqDOP3YoTo/maxresdefault.jpg",
-      "is_breaking": false,
-      "is_long_read": true,
-      "is_must_read": false,
-      "published_at": "2026-12-04T19:48:56Z",
-      "research_track": "",
-      "score": 13,
-      "score_reasons": [
-        "high source",
-        "published within 24 hours",
-        "long-read source"
-      ],
-      "section": "long_reads",
-      "source_category": "long-read",
-      "source_id": "latent_space",
-      "source_name": "Latent Space",
-      "title": "Inside Ode with Anthropic's $1.5B AI Services Bet | Eddie Siegel & Hugh Wimberly",
-      "url": "https://latent.space/p/inside-ode-with-anthropic-s-1-5b-ai-services-bet-eddie-siegel-hugh-wimberly"
-    },
-    {
-      "also_covered_by": [],
-      "authors": [
         "Anthony Ha"
       ],
       "canonical_url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts",
@@ -915,16 +788,77 @@
       "source_name": "TechCrunch AI",
       "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
       "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts"
+    },
+    {
+      "also_covered_by": [],
+      "authors": [
+        "Anthony Ha"
+      ],
+      "canonical_url": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall",
+      "cluster_sources": [
+        "TechCrunch AI"
+      ],
+      "description": "Nvidia CEO Jensen Huang said, “I do not recall” 138 times and “I don’t know” 122 times during his closed door congressional testimony.",
+      "event_cluster_id": "6006ed602d69",
+      "fetched_at": "2026-12-05T18:54:53Z",
+      "id": "6006ed602d69be6e7137",
+      "image_url": "",
+      "is_breaking": false,
+      "is_long_read": false,
+      "is_must_read": false,
+      "published_at": "2026-12-05T16:45:11Z",
+      "research_track": "",
+      "score": 12,
+      "score_reasons": [
+        "high source",
+        "published within 6 hours"
+      ],
+      "section": "business_policy",
+      "source_category": "industry",
+      "source_id": "techcrunch_ai",
+      "source_name": "TechCrunch AI",
+      "title": "Jensen Huang does not recall",
+      "url": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall"
+    },
+    {
+      "authors": [
+        "Anthony Ha"
+      ],
+      "canonical_url": "https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing",
+      "cluster_sources": [
+        "TechCrunch AI"
+      ],
+      "description": "This was probably inevitable.",
+      "event_cluster_id": "a8642312561a",
+      "fetched_at": "2026-12-07T04:32:03Z",
+      "id": "a8642312561aa06311d2",
+      "image_url": "",
+      "is_breaking": false,
+      "is_long_read": false,
+      "is_must_read": false,
+      "published_at": "2026-12-06T21:03:40Z",
+      "research_track": "",
+      "score": 11,
+      "score_reasons": [
+        "high source",
+        "published within 24 hours"
+      ],
+      "section": "ai_engineering",
+      "source_category": "industry",
+      "source_id": "techcrunch_ai",
+      "source_name": "TechCrunch AI",
+      "title": "SNL lampoons the ‘bipartisan whoopass’ of Jensen Huang’s Senate hearing",
+      "url": "https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing"
     }
   ],
   "date_label": "Monday, December 7, 2026",
-  "generated_at": "2026-12-06T18:50:45Z",
+  "generated_at": "2026-12-07T04:32:03Z",
   "summary": {
-    "duplicates_removed": 0,
-    "failed_sources": 2,
-    "fetched_items": 191,
-    "retained_items": 28,
-    "successful_sources": 19
+    "duplicates_removed": 1,
+    "failed_sources": 1,
+    "fetched_items": 207,
+    "retained_items": 26,
+    "successful_sources": 20
   },
   "timezone": "Asia/Bangkok"
 }
