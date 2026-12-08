@@ -144,41 +144,36 @@
       "url": "https://arxiv.org/abs/2612.03678v1"
     },
     {
-      "authors": [
-        "Giorgos Petsangourakis",
-        "Giorgos Sfikas",
-        "Ioannis Kakogeorgiou"
-      ],
-      "canonical_url": "https://arxiv.org/abs/2611.41864v1",
+      "authors": [],
+      "canonical_url": "https://simonwillison.net/2026/Dec/7/transcribe-2",
       "cluster_sources": [
-        "arXiv - Multimodal and Foundation Models"
+        "Simon Willison"
       ],
-      "description": "Latent diffusion models increasingly exploit semantic representations from vision foundation models to improve image generation. Yet models that jointly generate these representations alongside VAE latents discard them at decoding time,...",
-      "event_cluster_id": "97a3e3eef1fc",
-      "fetched_at": "2026-12-01T12:07:13Z",
-      "id": "97a3e3eef1fc1a32e44e",
-      "image_url": "",
+      "description": "Cohere released their new Transcribe 2 family of speech-to-text models this morning - two models, one full-sized and one \"nano\" variant, both under the Apache 2.0 license. I had Claude Opus 5.5 help build a web app for exercising the...",
+      "event_cluster_id": "6a8fb3d375a1",
+      "fetched_at": "2026-12-07T23:59:38Z",
+      "id": "6a8fb3d375a1a5028528",
+      "image_url": "https://static.simonwillison.net/static/2026/cohere-transcribe-basic.webp",
       "is_breaking": false,
       "is_long_read": false,
       "is_must_read": true,
-      "published_at": "2026-11-30T18:46:25Z",
-      "research_track": "multimodal_foundation",
-      "score": 19,
+      "published_at": "2026-12-07T21:46:56Z",
+      "research_track": "",
+      "score": 17,
       "score_reasons": [
-        "medium source",
-        "published within 24 hours",
-        "major-event keyword: model",
-        "research relevance: PET",
-        "technical relevance: foundation model"
+        "critical source",
+        "published within 6 hours",
+        "major-event keyword: release, released, model"
       ],
-      "section": "multimodal_foundation",
-      "source_category": "research",
-      "source_id": "arxiv_multimodal",
-      "source_name": "arXiv - Multimodal and Foundation Models",
-      "title": "It's Not Too Late to Boost Your Latents: Semantic-Aware Decoding for Latent Generative Models",
-      "url": "https://arxiv.org/abs/2611.41864v1"
+      "section": "ai_engineering",
+      "source_category": "engineering",
+      "source_id": "simon_willison",
+      "source_name": "Simon Willison",
+      "title": "A web app for running live transcription through Cohere Transcribe 2",
+      "url": "https://simonwillison.net/2026/Dec/7/transcribe-2"
     },
     {
+      "also_covered_by": [],
       "authors": [
         "Ivan Mehta"
       ],
@@ -211,6 +206,7 @@
       "url": "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version"
     },
     {
+      "also_covered_by": [],
       "authors": [
         "Lucas Ropek"
       ],
@@ -244,66 +240,6 @@
     },
     {
       "also_covered_by": [],
-      "authors": [],
-      "canonical_url": "https://simonwillison.net/2026/Dec/5/datasette-agent",
-      "cluster_sources": [
-        "Simon Willison"
-      ],
-      "description": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4) A video introduction to Datasette Agent , the AI assistant for Datasette that can help analyze and explore data held in a SQLite database. This demo...",
-      "event_cluster_id": "bca1cbf98923",
-      "fetched_at": "2026-12-06T04:14:45Z",
-      "id": "bca1cbf98923deb087f7",
-      "image_url": "https://static.simonwillison.net/static/2026/datasette-advent.webp",
-      "is_breaking": false,
-      "is_long_read": false,
-      "is_must_read": true,
-      "published_at": "2026-12-05T23:57:34Z",
-      "research_track": "",
-      "score": 17,
-      "score_reasons": [
-        "critical source",
-        "published within 6 hours",
-        "technical relevance: agent"
-      ],
-      "section": "ai_engineering",
-      "source_category": "engineering",
-      "source_id": "simon_willison",
-      "source_name": "Simon Willison",
-      "title": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4)",
-      "url": "https://simonwillison.net/2026/Dec/5/datasette-agent"
-    },
-    {
-      "also_covered_by": [],
-      "authors": [],
-      "canonical_url": "https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic",
-      "cluster_sources": [
-        "Simon Willison"
-      ],
-      "description": "In recent months, while testing unreleased models, researchers at OpenAI and Anthropic separately found weaknesses in some of the cryptography that protects the internet. The weaknesses are in the underlying mathematics and have always...",
-      "event_cluster_id": "ef9424ed817a",
-      "fetched_at": "2026-12-05T18:54:53Z",
-      "id": "ef9424ed817adb68637d",
-      "image_url": "",
-      "is_breaking": false,
-      "is_long_read": false,
-      "is_must_read": true,
-      "published_at": "2026-12-05T18:13:53Z",
-      "research_track": "",
-      "score": 17,
-      "score_reasons": [
-        "critical source",
-        "published within 6 hours",
-        "major-event keyword: release, released, model"
-      ],
-      "section": "ai_engineering",
-      "source_category": "engineering",
-      "source_id": "simon_willison",
-      "source_name": "Simon Willison",
-      "title": "Quoting Joint statement from OpenAI and Anthropic",
-      "url": "https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic"
-    },
-    {
-      "also_covered_by": [],
       "authors": [
         "Russell Brandom"
       ],
@@ -334,6 +270,38 @@
       "source_name": "TechCrunch AI",
       "title": "Jensen Huang’s testimony has made Nvidia’s mess a lot bigger",
       "url": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger"
+    },
+    {
+      "authors": [
+        "Latent.Space"
+      ],
+      "canonical_url": "https://latent.space/p/how_to_build_a_factory_for_one_patient_fred_parietti_multiply_labs",
+      "cluster_sources": [
+        "Latent Space"
+      ],
+      "description": "What does a factory look like when the entire production run is for one person? We went to Multiply Labs ( https://www.multiplylabs.com/ ) to see the robots with cofounder and CEO Fred Parietti ( https://www.multiplylabs.com/team ). Fred...",
+      "event_cluster_id": "6e700c0283b8",
+      "fetched_at": "2026-12-07T23:59:38Z",
+      "id": "6e700c0283b8d6180483",
+      "image_url": "https://i.ytimg.com/vi/Ra9R_egIXLQ/maxresdefault.jpg",
+      "is_breaking": false,
+      "is_long_read": true,
+      "is_must_read": true,
+      "published_at": "2026-12-07T22:44:03Z",
+      "research_track": "",
+      "score": 16,
+      "score_reasons": [
+        "high source",
+        "published within 6 hours",
+        "startup/product signal: product",
+        "long-read source"
+      ],
+      "section": "long_reads",
+      "source_category": "long-read",
+      "source_id": "latent_space",
+      "source_name": "Latent Space",
+      "title": "🔬 How to Build a Factory for One Patient — Fred Parietti, Multiply Labs",
+      "url": "https://latent.space/p/how_to_build_a_factory_for_one_patient_fred_parietti_multiply_labs"
     },
     {
       "authors": [
@@ -385,7 +353,7 @@
       ],
       "description": "Routine radiology reports offer abundant supervision for medical foundation models (FMs). However, free-text reports vary in wording and structure, while alignment between images and full reports leaves finer clinical detail implicit. We...",
       "event_cluster_id": "1088dd9134ff",
-      "fetched_at": "2026-12-07T16:03:10Z",
+      "fetched_at": "2026-12-07T23:59:38Z",
       "id": "1088dd9134ff1215749b",
       "image_url": "",
       "is_breaking": false,
@@ -446,6 +414,77 @@
       "source_name": "arXiv - Multimodal and Foundation Models",
       "title": "PaddleOCR-VL-1.8: Higher Accuracy, Faster Inference and Broader Language Coverage for Document Parsing",
       "url": "https://arxiv.org/abs/2612.04209v1"
+    },
+    {
+      "authors": [
+        "John Lau",
+        "Ziheng Tan",
+        "Chenyu Lu",
+        "Sing Wing Shu",
+        "Ben Fei",
+        "Qiushi Sun",
+        "Hao Zhu",
+        "Qifeng Chen"
+      ],
+      "canonical_url": "https://arxiv.org/abs/2612.02456v1",
+      "cluster_sources": [
+        "arXiv - Multimodal and Foundation Models"
+      ],
+      "description": "Agentic search enables agents to discover relevant sources and acquire evidence to support reasoning, planning, and decision-making. End-to-end evaluations combine these abilities, making failures after source discovery difficult to...",
+      "event_cluster_id": "6cdaf33fbee0",
+      "fetched_at": "2026-12-02T18:26:55Z",
+      "id": "6cdaf33fbee0f43d4871",
+      "image_url": "",
+      "is_breaking": false,
+      "is_long_read": false,
+      "is_must_read": true,
+      "published_at": "2026-12-01T18:59:57Z",
+      "research_track": "multimodal_foundation",
+      "score": 16,
+      "score_reasons": [
+        "medium source",
+        "published within 24 hours",
+        "major-event keyword: acquisition",
+        "technical relevance: multimodal, agent, reasoning",
+        "startup/product signal: acquisition"
+      ],
+      "section": "multimodal_foundation",
+      "source_category": "research",
+      "source_id": "arxiv_multimodal",
+      "source_name": "arXiv - Multimodal and Foundation Models",
+      "title": "Knowing Where Is Not Enough: Evaluating Multimodal Evidence Acquisition in Search Agents",
+      "url": "https://arxiv.org/abs/2612.02456v1"
+    },
+    {
+      "authors": [
+        "Lucas Ropek"
+      ],
+      "canonical_url": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries",
+      "cluster_sources": [
+        "TechCrunch AI"
+      ],
+      "description": "Want AI to order a burrito for you? A new partnership between Instinct and DoorDash threatens to bring a new level of automation to food delivery.",
+      "event_cluster_id": "6459b2c09a4f",
+      "fetched_at": "2026-12-07T23:59:38Z",
+      "id": "6459b2c09a4f7a6f92de",
+      "image_url": "",
+      "is_breaking": false,
+      "is_long_read": false,
+      "is_must_read": false,
+      "published_at": "2026-12-07T23:21:34Z",
+      "research_track": "",
+      "score": 15,
+      "score_reasons": [
+        "high source",
+        "published within 6 hours",
+        "technical relevance: agent"
+      ],
+      "section": "ai_engineering",
+      "source_category": "industry",
+      "source_id": "techcrunch_ai",
+      "source_name": "TechCrunch AI",
+      "title": "Instinct and DoorDash team up for agent-led deliveries",
+      "url": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries"
     },
     {
       "also_covered_by": [],
@@ -510,38 +549,6 @@
       "source_name": "TechCrunch AI",
       "title": "The most important indicator in AI hasn’t turned red yet",
       "url": "https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet"
-    },
-    {
-      "also_covered_by": [],
-      "authors": [
-        "Amanda Silberling"
-      ],
-      "canonical_url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling",
-      "cluster_sources": [
-        "TechCrunch AI"
-      ],
-      "description": "Nvidia CEO Jensen Huang testified in a Senate hearing Thursday that it couldn't reliably track its chips if its customers sold them.",
-      "event_cluster_id": "29eed7593d93",
-      "fetched_at": "2026-12-03T22:16:06Z",
-      "id": "29eed7593d93fa8426fa",
-      "image_url": "",
-      "is_breaking": false,
-      "is_long_read": false,
-      "is_must_read": false,
-      "published_at": "2026-12-03T19:52:11Z",
-      "research_track": "",
-      "score": 15,
-      "score_reasons": [
-        "high source",
-        "published within 6 hours",
-        "major-event keyword: chip"
-      ],
-      "section": "business_policy",
-      "source_category": "industry",
-      "source_id": "techcrunch_ai",
-      "source_name": "TechCrunch AI",
-      "title": "Nvidia CEO Jensen Huang blamed supply chain ‘leakages’ for chip smuggling",
-      "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling"
     },
     {
       "authors": [
@@ -705,37 +712,6 @@
     },
     {
       "also_covered_by": [],
-      "authors": [
-        "Anthony Ha"
-      ],
-      "canonical_url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat",
-      "cluster_sources": [
-        "TechCrunch AI"
-      ],
-      "description": "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies.",
-      "event_cluster_id": "c8965f9fc3a8",
-      "fetched_at": "2026-12-06T18:50:45Z",
-      "id": "c8965f9fc3a845c3f397",
-      "image_url": "",
-      "is_breaking": false,
-      "is_long_read": false,
-      "is_must_read": false,
-      "published_at": "2026-12-05T20:22:40Z",
-      "research_track": "",
-      "score": 14,
-      "score_reasons": [
-        "high source",
-        "published within 24 hours",
-        "major-event keyword: release, released, security"
-      ],
-      "section": "ai_engineering",
-      "source_category": "industry",
-      "source_id": "techcrunch_ai",
-      "source_name": "TechCrunch AI",
-      "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
-      "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat"
-    },
-    {
       "authors": [],
       "canonical_url": "https://simonwillison.net/2026/Dec/7/llm-ui-smells",
       "cluster_sources": [
@@ -743,7 +719,7 @@
       ],
       "description": "LLM UI Smells & How to Avoid Them Everyone is familiar with the tells of LLM-generated text - \"worth naming\", \"No X, no Y\", \"that's why X mattered\", etc . The more you lean into tools like Claude to help with UI design the more you start...",
       "event_cluster_id": "28c43d2154a2",
-      "fetched_at": "2026-12-07T16:03:10Z",
+      "fetched_at": "2026-12-07T23:59:38Z",
       "id": "28c43d2154a2bcc2de1c",
       "image_url": "",
       "is_breaking": false,
@@ -826,35 +802,66 @@
     },
     {
       "authors": [
-        "Anthony Ha, Rebecca Bellan"
+        "Tim Fernholz"
       ],
-      "canonical_url": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations",
+      "canonical_url": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up",
       "cluster_sources": [
         "TechCrunch AI"
       ],
-      "description": "OpenAI seeks to dismiss the Tumbler Ridge school shooting lawsuits, denying legal responsibility days after a federal judge rejected its bid to keep excerpts of ChatGPT conversations under seal.",
-      "event_cluster_id": "82cf5b14455a",
-      "fetched_at": "2026-12-07T16:03:10Z",
-      "id": "82cf5b14455a2aed91ff",
+      "description": "DeepSeek said it used technology subject to a secret deal between Nvidia and the Chinese government to train a frontier LLM in 2024.",
+      "event_cluster_id": "833f21d04afa",
+      "fetched_at": "2026-12-07T23:59:38Z",
+      "id": "833f21d04afa9e5baafa",
       "image_url": "",
       "is_breaking": false,
       "is_long_read": false,
       "is_must_read": false,
-      "published_at": "2026-12-07T15:47:33Z",
+      "published_at": "2026-12-07T21:23:35Z",
       "research_track": "",
       "score": 12,
       "score_reasons": [
         "high source",
         "published within 6 hours"
       ],
-      "section": "ai_engineering",
+      "section": "business_policy",
       "source_category": "industry",
       "source_id": "techcrunch_ai",
       "source_name": "TechCrunch AI",
-      "title": "OpenAI moves to dismiss school shooting lawsuits after judge rejects bid to seal ChatGPT conversations",
-      "url": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations"
+      "title": "Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up",
+      "url": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up"
     },
     {
+      "authors": [
+        "James O'Donnell"
+      ],
+      "canonical_url": "https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away",
+      "cluster_sources": [
+        "MIT Technology Review - Artificial Intelligence"
+      ],
+      "description": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Cryptography—which hides sensitive data like bank information and state secrets behind exceedingly...",
+      "event_cluster_id": "ffdd8e8a2656",
+      "fetched_at": "2026-12-07T23:59:38Z",
+      "id": "ffdd8e8a2656d06b2da5",
+      "image_url": "",
+      "is_breaking": false,
+      "is_long_read": true,
+      "is_must_read": false,
+      "published_at": "2026-12-07T18:28:21Z",
+      "research_track": "",
+      "score": 12,
+      "score_reasons": [
+        "high source",
+        "published within 6 hours"
+      ],
+      "section": "long_reads",
+      "source_category": "analysis",
+      "source_id": "mit_tr_ai",
+      "source_name": "MIT Technology Review - Artificial Intelligence",
+      "title": "AI’s cryptography scare exposed a communication problem that isn’t going away",
+      "url": "https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away"
+    },
+    {
+      "also_covered_by": [],
       "authors": [
         "Thomas Macaulay"
       ],
@@ -885,6 +892,7 @@
       "url": "https://www.technologyreview.com/2026/12/07/1151275/the-download-openai-chief-scientist-ai-slowdown"
     },
     {
+      "also_covered_by": [],
       "authors": [
         "Will Douglas Heaven"
       ],
@@ -915,6 +923,7 @@
       "url": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point"
     },
     {
+      "also_covered_by": [],
       "authors": [],
       "canonical_url": "https://huggingface.co/blog/harness-adapters-for-all",
       "cluster_sources": [
@@ -922,7 +931,7 @@
       ],
       "description": "",
       "event_cluster_id": "d46886757902",
-      "fetched_at": "2026-12-07T16:03:10Z",
+      "fetched_at": "2026-12-07T23:59:38Z",
       "id": "d46886757902f8d67810",
       "image_url": "",
       "is_breaking": false,
@@ -941,16 +950,47 @@
       "source_name": "Hugging Face Blog",
       "title": "Harness Adapters for All, Now!",
       "url": "https://huggingface.co/blog/harness-adapters-for-all"
+    },
+    {
+      "authors": [
+        "Jack Clark"
+      ],
+      "canonical_url": "https://importai.substack.com/p/import-ai-484-semi-autonomous-ai",
+      "cluster_sources": [
+        "Import AI"
+      ],
+      "description": "Who decides about the moon?",
+      "event_cluster_id": "b214ccdcbf72",
+      "fetched_at": "2026-12-07T23:59:38Z",
+      "id": "b214ccdcbf72c91a8fd3",
+      "image_url": "https://substackcdn.com/image/fetch/$s_!3yYS!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fd6d17996-2bef-40a4-abe3-be72a0e8a227_258x258.png",
+      "is_breaking": false,
+      "is_long_read": true,
+      "is_must_read": false,
+      "published_at": "2026-12-07T14:02:45Z",
+      "research_track": "",
+      "score": 10,
+      "score_reasons": [
+        "medium source",
+        "published within 24 hours",
+        "long-read source"
+      ],
+      "section": "long_reads",
+      "source_category": "long-read",
+      "source_id": "import_ai",
+      "source_name": "Import AI",
+      "title": "Import AI 484: Semi-autonomous AI research; Google's cell LLM; and a love letter for an AI",
+      "url": "https://importai.substack.com/p/import-ai-484-semi-autonomous-ai"
     }
   ],
-  "date_label": "Monday, December 7, 2026",
-  "generated_at": "2026-12-07T16:03:10Z",
+  "date_label": "Tuesday, December 8, 2026",
+  "generated_at": "2026-12-07T23:59:38Z",
   "summary": {
-    "duplicates_removed": 2,
-    "failed_sources": 2,
-    "fetched_items": 191,
-    "retained_items": 29,
-    "successful_sources": 19
+    "duplicates_removed": 1,
+    "failed_sources": 0,
+    "fetched_items": 206,
+    "retained_items": 30,
+    "successful_sources": 21
   },
   "timezone": "Asia/Bangkok"
 }
