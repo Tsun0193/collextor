@@ -2,6 +2,73 @@
   "articles": [
     {
       "authors": [
+        "Richard MacManus"
+      ],
+      "canonical_url": "https://latent.space/p/time-travel",
+      "cluster_sources": [
+        "Latent Space"
+      ],
+      "description": "A new wave of AI search tools enables labs to go back in internet time and train agents to forecast.",
+      "event_cluster_id": "123c1a98fb81",
+      "fetched_at": "2026-12-08T15:50:06Z",
+      "id": "123c1a98fb81ded47746",
+      "image_url": "https://beehiiv-images-production.s3.amazonaws.com/uploads/asset/file/d0e5076b-740d-4d62-9cf1-a799bbf5c00a/time-travel-feature3.png?t=1796655540",
+      "is_breaking": true,
+      "is_long_read": true,
+      "is_must_read": true,
+      "published_at": "2026-12-08T15:00:00Z",
+      "research_track": "",
+      "score": 20,
+      "score_reasons": [
+        "high source",
+        "published within 6 hours",
+        "major-event keyword: model",
+        "technical relevance: agent",
+        "long-read source"
+      ],
+      "section": "ai_engineering",
+      "source_category": "long-read",
+      "source_id": "latent_space",
+      "source_name": "Latent Space",
+      "title": "How Web Time Travel Helps Post-Train Models in Forecasting",
+      "url": "https://latent.space/p/time-travel"
+    },
+    {
+      "authors": [
+        "Ram Iyer"
+      ],
+      "canonical_url": "https://techcrunch.com/2026/12/08/inco-ai-wants-to-speed-up-ai-inference-using-you-guessed-it-ai-agents",
+      "cluster_sources": [
+        "TechCrunch AI"
+      ],
+      "description": "Inco, a six-month-old startup that just raised $45 million, uses AI agents to make other AI run faster and cheaper, but because the chips it needs are expensive and its research is free for anyone to use, it's betting that its hard-earned..",
+      "event_cluster_id": "fc5913f7f1cd",
+      "fetched_at": "2026-12-08T15:50:06Z",
+      "id": "fc5913f7f1cd927b00fd",
+      "image_url": "",
+      "is_breaking": true,
+      "is_long_read": false,
+      "is_must_read": true,
+      "published_at": "2026-12-08T11:00:00Z",
+      "research_track": "",
+      "score": 20,
+      "score_reasons": [
+        "high source",
+        "published within 6 hours",
+        "major-event keyword: chip, inference",
+        "technical relevance: agent, inference",
+        "startup/product signal: startup, raised"
+      ],
+      "section": "startup_product",
+      "source_category": "industry",
+      "source_id": "techcrunch_ai",
+      "source_name": "TechCrunch AI",
+      "title": "Inco AI wants to speed up AI inference using, you guessed it, AI agents",
+      "url": "https://techcrunch.com/2026/12/08/inco-ai-wants-to-speed-up-ai-inference-using-you-guessed-it-ai-agents"
+    },
+    {
+      "also_covered_by": [],
+      "authors": [
         "Zijie Shen",
         "Aiwen Liu",
         "Ahmad Muhammad",
@@ -37,6 +104,7 @@
       "url": "https://arxiv.org/abs/2612.10922v1"
     },
     {
+      "also_covered_by": [],
       "authors": [
         "Zhifeng Wang",
         "Long Peng",
@@ -51,7 +119,7 @@
       ],
       "description": "Magnetic resonance imaging (MRI) is crucial for clinical diagnosis. However, scan time and hardware constraints often result in low-resolution or anisotropic acquisitions, limiting the detection of fine anatomical structures and subtle...",
       "event_cluster_id": "810d0695f674",
-      "fetched_at": "2026-12-08T08:31:25Z",
+      "fetched_at": "2026-12-08T15:50:06Z",
       "id": "810d0695f674a642810c",
       "image_url": "",
       "is_breaking": false,
@@ -73,6 +141,39 @@
       "source_name": "arXiv - Medical AI and Neuroimaging",
       "title": "PhysConSR: Learning Fast Differentiable Physically-Informed Continuous Medical Super-Resolution via 2D Gaussians",
       "url": "https://arxiv.org/abs/2612.11417v1"
+    },
+    {
+      "authors": [
+        "nupize"
+      ],
+      "canonical_url": "https://github.com/evalshift/evalshift-cli",
+      "cluster_sources": [
+        "Hacker News"
+      ],
+      "description": "Hacker News discussion",
+      "event_cluster_id": "5e97e611d7ce",
+      "fetched_at": "2026-12-08T15:50:06Z",
+      "id": "hn-50809764",
+      "image_url": "",
+      "is_breaking": false,
+      "is_long_read": false,
+      "is_must_read": true,
+      "published_at": "2026-12-08T15:40:29Z",
+      "research_track": "",
+      "score": 17,
+      "score_reasons": [
+        "medium source",
+        "published within 6 hours",
+        "major-event keyword: model",
+        "technical relevance: agent",
+        "startup/product signal: Show HN"
+      ],
+      "section": "startup_product",
+      "source_category": "community",
+      "source_id": "hacker_news",
+      "source_name": "Hacker News",
+      "title": "Show HN: EvalShift, a CLI to regression-test your agent before swapping models",
+      "url": "https://github.com/evalshift/evalshift-cli"
     },
     {
       "also_covered_by": [],
@@ -171,6 +272,7 @@
       "url": "https://techcrunch.com/2026/12/07/qiz-security-raises-19-million-series-a-promising-better-encryption-in-a-time-of-cyber-anxiety"
     },
     {
+      "also_covered_by": [],
       "authors": [
         "Zijie Shen",
         "Aiwen Liu",
@@ -182,7 +284,7 @@
       ],
       "description": "Few-shot medical image segmentation (FSMIS) aims to segment target structures using limited annotated support examples. In training-free 1-way 1-shot sequence segmentation, however, a single support image must guide an entire query...",
       "event_cluster_id": "54a29d6cdc02",
-      "fetched_at": "2026-12-08T08:31:25Z",
+      "fetched_at": "2026-12-08T15:50:06Z",
       "id": "54a29d6cdc02f3eda08d",
       "image_url": "",
       "is_breaking": false,
@@ -206,6 +308,7 @@
       "url": "https://arxiv.org/abs/2612.10572v1"
     },
     {
+      "also_covered_by": [],
       "authors": [
         "Manisha Saha",
         "Soupik Chowdhury",
@@ -217,7 +320,7 @@
       ],
       "description": "Large Vision Foundation Models (VFMs) such as the Segment Anything Model (SAM) offer remarkable zero-shot representations, yet deploying them directly for clinical magnetic resonance imaging (MRI) poses fundamental challenges: zero-shot...",
       "event_cluster_id": "7f335795e10e",
-      "fetched_at": "2026-12-08T08:31:25Z",
+      "fetched_at": "2026-12-08T15:50:06Z",
       "id": "7f335795e10e0cd52650",
       "image_url": "",
       "is_breaking": false,
@@ -239,43 +342,6 @@
       "source_name": "arXiv - Medical AI and Neuroimaging",
       "title": "Grounding Foundation Priors: Trustworthy Low-Label Brain Tumour Segmentation via Target-Support Regularization",
       "url": "https://arxiv.org/abs/2612.09842v1"
-    },
-    {
-      "authors": [
-        "David Yang",
-        "Lucas Tierney",
-        "Nathan Madden",
-        "Peng Yun",
-        "James Wilson"
-      ],
-      "canonical_url": "https://arxiv.org/abs/2612.09556v1",
-      "cluster_sources": [
-        "arXiv - Medical AI and Neuroimaging"
-      ],
-      "description": "Auxiliary prediction tasks can support feature synthesis, but their usefulness may depend on representation capacity and the reliability of paired supervision. Motivated by generation-aligned understanding in multimodal medical...",
-      "event_cluster_id": "b237a09ed288",
-      "fetched_at": "2026-12-08T08:31:25Z",
-      "id": "b237a09ed288c732f98c",
-      "image_url": "",
-      "is_breaking": false,
-      "is_long_read": false,
-      "is_must_read": true,
-      "published_at": "2026-12-06T09:37:31Z",
-      "research_track": "medical_neuroimaging",
-      "score": 17,
-      "score_reasons": [
-        "medium source",
-        "published within 48 hours",
-        "major-event keyword: benchmark",
-        "research relevance: multimodal medical",
-        "technical relevance: multimodal"
-      ],
-      "section": "medical_neuroimaging",
-      "source_category": "research",
-      "source_id": "arxiv_medical_neuro",
-      "source_name": "arXiv - Medical AI and Neuroimaging",
-      "title": "When Does Task Alignment Survive Distribution Shift? A Controlled Low-Rank Feature Synthesis Benchmark",
-      "url": "https://arxiv.org/abs/2612.09556v1"
     },
     {
       "also_covered_by": [],
@@ -311,6 +377,7 @@
       "url": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger"
     },
     {
+      "also_covered_by": [],
       "authors": [],
       "canonical_url": "https://simonwillison.net/2026/Dec/7/llm",
       "cluster_sources": [
@@ -318,7 +385,7 @@
       ],
       "description": "The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7) I've expanded the scope of my advent calendar series to include other projects in the wider Datasette ecosystem, so today's video...",
       "event_cluster_id": "7945d83fb147",
-      "fetched_at": "2026-12-08T08:31:25Z",
+      "fetched_at": "2026-12-08T15:50:06Z",
       "id": "7945d83fb147ec41f812",
       "image_url": "",
       "is_breaking": false,
@@ -372,6 +439,100 @@
       "url": "https://latent.space/p/how_to_build_a_factory_for_one_patient_fred_parietti_multiply_labs"
     },
     {
+      "authors": [
+        "Russell Brandom"
+      ],
+      "canonical_url": "https://techcrunch.com/2026/12/08/nvidia-keeps-finding-out-about-chip-diversion-from-journalists",
+      "cluster_sources": [
+        "TechCrunch AI"
+      ],
+      "description": "Many senior executives seemed to have learned about the problems at Megaspeed from a New York Times piece on October 2025",
+      "event_cluster_id": "7291451a83b3",
+      "fetched_at": "2026-12-08T15:50:06Z",
+      "id": "7291451a83b38309061d",
+      "image_url": "",
+      "is_breaking": false,
+      "is_long_read": false,
+      "is_must_read": false,
+      "published_at": "2026-12-08T15:47:40Z",
+      "research_track": "",
+      "score": 15,
+      "score_reasons": [
+        "high source",
+        "published within 6 hours",
+        "major-event keyword: chip"
+      ],
+      "section": "business_policy",
+      "source_category": "industry",
+      "source_id": "techcrunch_ai",
+      "source_name": "TechCrunch AI",
+      "title": "Nvidia keeps finding out about chip diversion from journalists",
+      "url": "https://techcrunch.com/2026/12/08/nvidia-keeps-finding-out-about-chip-diversion-from-journalists"
+    },
+    {
+      "authors": [
+        "Betelbuddy"
+      ],
+      "canonical_url": "https://arxiv.org/abs/2612.11575",
+      "cluster_sources": [
+        "Hacker News"
+      ],
+      "description": "Hacker News discussion",
+      "event_cluster_id": "f128d2cd699b",
+      "fetched_at": "2026-12-08T15:50:06Z",
+      "id": "hn-50809849",
+      "image_url": "",
+      "is_breaking": false,
+      "is_long_read": false,
+      "is_must_read": false,
+      "published_at": "2026-12-08T15:46:28Z",
+      "research_track": "",
+      "score": 15,
+      "score_reasons": [
+        "medium source",
+        "published within 6 hours",
+        "major-event keyword: GPU, inference",
+        "technical relevance: inference"
+      ],
+      "section": "business_policy",
+      "source_category": "community",
+      "source_id": "hacker_news",
+      "source_name": "Hacker News",
+      "title": "Full-Stack Deterministic LLM Inference Across GPU Generations and Vendors",
+      "url": "https://arxiv.org/abs/2612.11575"
+    },
+    {
+      "authors": [
+        "Amanda Silberling"
+      ],
+      "canonical_url": "https://techcrunch.com/2026/12/08/the-new-york-times-sues-spacexai-for-allegedly-training-grok-on-its-copyrighted-work",
+      "cluster_sources": [
+        "TechCrunch AI"
+      ],
+      "description": "The New York Times has already filed similar lawsuits against OpenAI, Microsoft, and Perplexity.",
+      "event_cluster_id": "a80bc6c7fcfc",
+      "fetched_at": "2026-12-08T15:50:06Z",
+      "id": "a80bc6c7fcfcdcd32860",
+      "image_url": "",
+      "is_breaking": false,
+      "is_long_read": false,
+      "is_must_read": false,
+      "published_at": "2026-12-08T15:01:22Z",
+      "research_track": "",
+      "score": 15,
+      "score_reasons": [
+        "high source",
+        "published within 6 hours",
+        "major-event keyword: training"
+      ],
+      "section": "business_policy",
+      "source_category": "industry",
+      "source_id": "techcrunch_ai",
+      "source_name": "TechCrunch AI",
+      "title": "The New York Times sues SpaceXAI for allegedly training Grok on its copyrighted work",
+      "url": "https://techcrunch.com/2026/12/08/the-new-york-times-sues-spacexai-for-allegedly-training-grok-on-its-copyrighted-work"
+    },
+    {
       "also_covered_by": [],
       "authors": [
         "Lucas Ropek"
@@ -404,68 +565,36 @@
       "url": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries"
     },
     {
-      "also_covered_by": [],
       "authors": [
-        "Rebecca Bellan"
+        "paperplaneflyr"
       ],
-      "canonical_url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate",
+      "canonical_url": "https://github.com/sumant1122/nanopulse",
       "cluster_sources": [
-        "TechCrunch AI"
+        "Hacker News"
       ],
-      "description": "Senators from both parties challenged Nvidia CEO Jensen Huang’s credibility, pressing him on chip smuggling to China, his relationship with Trump, and his affair with a former Megaspeed executive.",
-      "event_cluster_id": "cc2b04bff32f",
-      "fetched_at": "2026-12-04T05:29:52Z",
-      "id": "cc2b04bff32fdacedc46",
+      "description": "Hacker News discussion",
+      "event_cluster_id": "5254329283dc",
+      "fetched_at": "2026-12-08T15:50:06Z",
+      "id": "hn-50809271",
       "image_url": "",
       "is_breaking": false,
       "is_long_read": false,
       "is_must_read": false,
-      "published_at": "2026-12-04T00:35:52Z",
+      "published_at": "2026-12-08T15:05:40Z",
       "research_track": "",
-      "score": 15,
+      "score": 14,
       "score_reasons": [
-        "high source",
+        "medium source",
         "published within 6 hours",
-        "major-event keyword: chip"
+        "technical relevance: agent",
+        "startup/product signal: Show HN"
       ],
-      "section": "business_policy",
-      "source_category": "industry",
-      "source_id": "techcrunch_ai",
-      "source_name": "TechCrunch AI",
-      "title": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
-      "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate"
-    },
-    {
-      "also_covered_by": [],
-      "authors": [
-        "Tim Fernholz"
-      ],
-      "canonical_url": "https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet",
-      "cluster_sources": [
-        "TechCrunch AI"
-      ],
-      "description": "Closely watched GPU rental prices are holding steady as the compute market assesses the state of Nvidia.",
-      "event_cluster_id": "954a5cab6888",
-      "fetched_at": "2026-12-03T22:16:06Z",
-      "id": "954a5cab6888cd47b95a",
-      "image_url": "",
-      "is_breaking": false,
-      "is_long_read": false,
-      "is_must_read": false,
-      "published_at": "2026-12-03T19:59:55Z",
-      "research_track": "",
-      "score": 15,
-      "score_reasons": [
-        "high source",
-        "published within 6 hours",
-        "major-event keyword: GPU"
-      ],
-      "section": "business_policy",
-      "source_category": "industry",
-      "source_id": "techcrunch_ai",
-      "source_name": "TechCrunch AI",
-      "title": "The most important indicator in AI hasn’t turned red yet",
-      "url": "https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet"
+      "section": "startup_product",
+      "source_category": "community",
+      "source_id": "hacker_news",
+      "source_name": "Hacker News",
+      "title": "Show HN: Nanopulse – A 3MB RAM node and container telemetry agent in Rust",
+      "url": "https://github.com/sumant1122/nanopulse"
     },
     {
       "authors": [
@@ -500,102 +629,7 @@
       "url": "https://news.ycombinator.com/item?id=50805713"
     },
     {
-      "authors": [
-        "vodaza36"
-      ],
-      "canonical_url": "https://shotnamer.com",
-      "cluster_sources": [
-        "Hacker News"
-      ],
-      "description": "Hacker News discussion",
-      "event_cluster_id": "944c3c02b560",
-      "fetched_at": "2026-12-08T08:31:25Z",
-      "id": "hn-50805658",
-      "image_url": "",
-      "is_breaking": false,
-      "is_long_read": false,
-      "is_must_read": false,
-      "published_at": "2026-12-08T08:22:34Z",
-      "research_track": "",
-      "score": 14,
-      "score_reasons": [
-        "medium source",
-        "published within 6 hours",
-        "major-event keyword: model",
-        "startup/product signal: Show HN"
-      ],
-      "section": "startup_product",
-      "source_category": "community",
-      "source_id": "hacker_news",
-      "source_name": "Hacker News",
-      "title": "Show HN: Shotnamer names Mac screenshots with Apple's on-device model",
-      "url": "https://shotnamer.com"
-    },
-    {
-      "authors": [
-        "snowdensay"
-      ],
-      "canonical_url": "https://github.com/grfdsasdvef/awesome-ai-agent-infrastructure",
-      "cluster_sources": [
-        "Hacker News"
-      ],
-      "description": "Hacker News discussion",
-      "event_cluster_id": "be9b4c818196",
-      "fetched_at": "2026-12-08T08:31:25Z",
-      "id": "hn-50805611",
-      "image_url": "",
-      "is_breaking": false,
-      "is_long_read": false,
-      "is_must_read": false,
-      "published_at": "2026-12-08T08:16:38Z",
-      "research_track": "",
-      "score": 14,
-      "score_reasons": [
-        "medium source",
-        "published within 6 hours",
-        "technical relevance: agent",
-        "startup/product signal: Show HN"
-      ],
-      "section": "startup_product",
-      "source_category": "community",
-      "source_id": "hacker_news",
-      "source_name": "Hacker News",
-      "title": "Show HN: AI Agent Infrastructure and Memory Compaction Specifications",
-      "url": "https://github.com/grfdsasdvef/awesome-ai-agent-infrastructure"
-    },
-    {
-      "authors": [
-        "DeepLogin"
-      ],
-      "canonical_url": "https://aistudio.google.com/docs/pricing",
-      "cluster_sources": [
-        "Hacker News"
-      ],
-      "description": "Hacker News discussion",
-      "event_cluster_id": "bf01503b7033",
-      "fetched_at": "2026-12-08T08:31:25Z",
-      "id": "hn-50805511",
-      "image_url": "",
-      "is_breaking": false,
-      "is_long_read": false,
-      "is_must_read": false,
-      "published_at": "2026-12-08T08:01:26Z",
-      "research_track": "",
-      "score": 14,
-      "score_reasons": [
-        "medium source",
-        "published within 6 hours",
-        "major-event keyword: model",
-        "startup/product signal: API"
-      ],
-      "section": "ai_engineering",
-      "source_category": "community",
-      "source_id": "hacker_news",
-      "source_name": "Hacker News",
-      "title": "Google doubles API prices for Gemini coding models",
-      "url": "https://aistudio.google.com/docs/pricing"
-    },
-    {
+      "also_covered_by": [],
       "authors": [
         "swyx .ai"
       ],
@@ -627,6 +661,7 @@
       "url": "https://latent.space/p/ainews-top-100-papers-of-2026-and-neurips-2026-field-report"
     },
     {
+      "also_covered_by": [],
       "authors": [
         "Chaofan Luo",
         "Zihao Yang",
@@ -643,7 +678,7 @@
       ],
       "description": "Recent advances in LLM-based 3D modeling have made it possible to pair agent-built coarse proxies with video diffusion renderers, enabling a hybrid generation paradigm for interactive video world models. Scaling this paradigm requires...",
       "event_cluster_id": "677e6b7c392a",
-      "fetched_at": "2026-12-08T08:31:25Z",
+      "fetched_at": "2026-12-08T15:50:06Z",
       "id": "677e6b7c392a3fd6face",
       "image_url": "",
       "is_breaking": false,
@@ -666,6 +701,7 @@
       "url": "https://arxiv.org/abs/2612.11702v1"
     },
     {
+      "also_covered_by": [],
       "authors": [
         "Shubham Patle",
         "Muhammad Zaigham Zaheer",
@@ -680,7 +716,7 @@
       ],
       "description": "Earth observation (EO) localization is challenging due to large scene sizes, complex backgrounds, large variations in object scale and varying numbers of target objects. Existing remote-sensing vision-language models (RSVLMs) typically...",
       "event_cluster_id": "d9ac00abddba",
-      "fetched_at": "2026-12-08T08:31:25Z",
+      "fetched_at": "2026-12-08T15:50:06Z",
       "id": "d9ac00abddbacf483364",
       "image_url": "",
       "is_breaking": false,
@@ -703,6 +739,7 @@
       "url": "https://arxiv.org/abs/2612.11701v1"
     },
     {
+      "also_covered_by": [],
       "authors": [
         "Omer Haq"
       ],
@@ -712,7 +749,7 @@
       ],
       "description": "Beyond scaling individual model capacity, we investigate scaling intelligence through learned organization, coordination, and collective adaptation. Multi-agent language model systems typically communicate by decoding internal...",
       "event_cluster_id": "70bdf8c58ca5",
-      "fetched_at": "2026-12-08T08:31:25Z",
+      "fetched_at": "2026-12-08T15:50:06Z",
       "id": "70bdf8c58ca55757e07c",
       "image_url": "",
       "is_breaking": false,
@@ -735,6 +772,7 @@
       "url": "https://arxiv.org/abs/2612.11675v1"
     },
     {
+      "also_covered_by": [],
       "authors": [
         "Yueyang Li",
         "Lingyu Lyu",
@@ -751,7 +789,7 @@
       ],
       "description": "Reasoning segmentation requires models to infer targets from implicit user intent and generate pixel-level masks, but the scarcity of high-quality annotations limits model improvement and domain transfer. To address this challenge, we...",
       "event_cluster_id": "edd85729aefa",
-      "fetched_at": "2026-12-08T08:31:25Z",
+      "fetched_at": "2026-12-08T15:50:06Z",
       "id": "edd85729aefa39793a97",
       "image_url": "",
       "is_breaking": false,
@@ -774,6 +812,7 @@
       "url": "https://arxiv.org/abs/2612.11670v1"
     },
     {
+      "also_covered_by": [],
       "authors": [
         "Hongzhao Chen",
         "Hexiao Ding",
@@ -790,7 +829,7 @@
       ],
       "description": "Multimodal MRI guides adult diffuse glioma care, but examinations may omit sequences. Infiltrative growth and heterogeneous compartments make tumour extent difficult to define. Reliable segmentation of whole tumour, tumour core and...",
       "event_cluster_id": "65c1a7cffd92",
-      "fetched_at": "2026-12-08T08:31:25Z",
+      "fetched_at": "2026-12-08T15:50:06Z",
       "id": "65c1a7cffd92452cef3e",
       "image_url": "",
       "is_breaking": false,
@@ -815,37 +854,6 @@
     {
       "also_covered_by": [],
       "authors": [
-        "Anthony Ha"
-      ],
-      "canonical_url": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible",
-      "cluster_sources": [
-        "TechCrunch AI"
-      ],
-      "description": "Even Pangram CEO Max Spero thinks that it’s a mistake to treat the startup’s AI detection tool as “infallible.”",
-      "event_cluster_id": "4a2e47593504",
-      "fetched_at": "2026-12-06T18:50:45Z",
-      "id": "4a2e47593504bf011e4e",
-      "image_url": "",
-      "is_breaking": false,
-      "is_long_read": false,
-      "is_must_read": false,
-      "published_at": "2026-12-06T16:32:36Z",
-      "research_track": "",
-      "score": 14,
-      "score_reasons": [
-        "high source",
-        "published within 6 hours",
-        "startup/product signal: startup"
-      ],
-      "section": "startup_product",
-      "source_category": "industry",
-      "source_id": "techcrunch_ai",
-      "source_name": "TechCrunch AI",
-      "title": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
-      "url": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible"
-    },
-    {
-      "authors": [
         "Latent.Space"
       ],
       "canonical_url": "https://latent.space/p/multiply",
@@ -854,7 +862,7 @@
       ],
       "description": "“Ferraris should be rare. Cell therapy should not be rare.” — Fred Parietti One batch can yield five million identical tablets. With a personalized cell therapy, the whole batch is for one patient. How do you get the economics of mass...",
       "event_cluster_id": "943b9bb16b67",
-      "fetched_at": "2026-12-08T08:31:25Z",
+      "fetched_at": "2026-12-08T15:50:06Z",
       "id": "943b9bb16b67f25b746e",
       "image_url": "https://i.ytimg.com/vi/Ra9R_egIXLQ/maxresdefault.jpg",
       "is_breaking": false,
@@ -874,6 +882,41 @@
       "source_name": "Latent Space",
       "title": "🔬 Robotics for Personal Cell Therapy with batch size = 1 — Fred Parietti, Multiply Labs",
       "url": "https://latent.space/p/multiply"
+    },
+    {
+      "also_covered_by": [],
+      "authors": [
+        "Amir Aghdam",
+        "Nikolaos Mouchtouris",
+        "Kevin Hines",
+        "Mahdi Alizadeh"
+      ],
+      "canonical_url": "https://arxiv.org/abs/2612.11648v1",
+      "cluster_sources": [
+        "arXiv - Medical AI and Neuroimaging"
+      ],
+      "description": "The structural connectome (SC) is a graph of white-matter connections between atlas-defined brain regions. It is altered across neurological and psychiatric disorders, making it a promising biomarker. Diffusion MRI (dMRI) with...",
+      "event_cluster_id": "5f38688a5410",
+      "fetched_at": "2026-12-08T15:50:06Z",
+      "id": "5f38688a5410b5bf39d8",
+      "image_url": "",
+      "is_breaking": false,
+      "is_long_read": false,
+      "is_must_read": false,
+      "published_at": "2026-12-07T18:37:17Z",
+      "research_track": "medical_neuroimaging",
+      "score": 13,
+      "score_reasons": [
+        "medium source",
+        "published within 24 hours",
+        "research relevance: MRI"
+      ],
+      "section": "medical_neuroimaging",
+      "source_category": "research",
+      "source_id": "arxiv_medical_neuro",
+      "source_name": "arXiv - Medical AI and Neuroimaging",
+      "title": "BrainGraphFormer: Anatomy-Aware Image-to-Graph Prediction of Brain Connectivity from T1-weighted MRI",
+      "url": "https://arxiv.org/abs/2612.11648v1"
     },
     {
       "also_covered_by": [],
@@ -906,38 +949,6 @@
     },
     {
       "also_covered_by": [],
-      "authors": [
-        "Jagmeet Singh"
-      ],
-      "canonical_url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation",
-      "cluster_sources": [
-        "TechCrunch AI"
-      ],
-      "description": "Anything is recommending that its app-building customers migrate to rival Replit.",
-      "event_cluster_id": "ada9c56cad5a",
-      "fetched_at": "2026-12-07T16:03:10Z",
-      "id": "ada9c56cad5a09a248aa",
-      "image_url": "",
-      "is_breaking": false,
-      "is_long_read": false,
-      "is_must_read": false,
-      "published_at": "2026-12-06T21:42:49Z",
-      "research_track": "",
-      "score": 13,
-      "score_reasons": [
-        "high source",
-        "published within 24 hours",
-        "startup/product signal: startup"
-      ],
-      "section": "startup_product",
-      "source_category": "industry",
-      "source_id": "techcrunch_ai",
-      "source_name": "TechCrunch AI",
-      "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
-      "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation"
-    },
-    {
-      "also_covered_by": [],
       "authors": [],
       "canonical_url": "https://simonwillison.net/2026/Dec/6/datasette-apps",
       "cluster_sources": [
@@ -966,35 +977,34 @@
       "url": "https://simonwillison.net/2026/Dec/6/datasette-apps"
     },
     {
-      "also_covered_by": [],
       "authors": [
-        "Tim Fernholz"
+        "Thomas Macaulay"
       ],
-      "canonical_url": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up",
+      "canonical_url": "https://www.technologyreview.com/2026/12/08/1151583/the-download-the-download-retro-tech-ai-cryptography-communication",
       "cluster_sources": [
-        "TechCrunch AI"
+        "MIT Technology Review - Artificial Intelligence"
       ],
-      "description": "DeepSeek said it used technology subject to a secret deal between Nvidia and the Chinese government to train a frontier LLM in 2024.",
-      "event_cluster_id": "833f21d04afa",
-      "fetched_at": "2026-12-07T23:59:38Z",
-      "id": "833f21d04afa9e5baafa",
+      "description": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. Why nostalgia and retro tech went mainstream this year Engaging with throwback tech used to be a...",
+      "event_cluster_id": "56c3b167e40f",
+      "fetched_at": "2026-12-08T15:50:06Z",
+      "id": "56c3b167e40f6f7f6070",
       "image_url": "",
       "is_breaking": false,
-      "is_long_read": false,
+      "is_long_read": true,
       "is_must_read": false,
-      "published_at": "2026-12-07T21:23:35Z",
+      "published_at": "2026-12-08T13:10:00Z",
       "research_track": "",
       "score": 12,
       "score_reasons": [
         "high source",
         "published within 6 hours"
       ],
-      "section": "business_policy",
-      "source_category": "industry",
-      "source_id": "techcrunch_ai",
-      "source_name": "TechCrunch AI",
-      "title": "Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up",
-      "url": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up"
+      "section": "long_reads",
+      "source_category": "analysis",
+      "source_id": "mit_tr_ai",
+      "source_name": "MIT Technology Review - Artificial Intelligence",
+      "title": "The Download: The retro tech revival and AI’s communication problem",
+      "url": "https://www.technologyreview.com/2026/12/08/1151583/the-download-the-download-retro-tech-ai-cryptography-communication"
     },
     {
       "also_covered_by": [],
@@ -1090,6 +1100,7 @@
       "url": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point"
     },
     {
+      "also_covered_by": [],
       "authors": [],
       "canonical_url": "https://huggingface.co/blog/ssh-post-quantum",
       "cluster_sources": [
@@ -1097,7 +1108,7 @@
       ],
       "description": "",
       "event_cluster_id": "21baa3a3dd6f",
-      "fetched_at": "2026-12-08T08:31:25Z",
+      "fetched_at": "2026-12-08T15:50:06Z",
       "id": "21baa3a3dd6fd4ff7e59",
       "image_url": "",
       "is_breaking": false,
@@ -1118,6 +1129,7 @@
       "url": "https://huggingface.co/blog/ssh-post-quantum"
     },
     {
+      "also_covered_by": [],
       "authors": [
         "Xingyu Chen",
         "Yue Chen",
@@ -1132,7 +1144,7 @@
       ],
       "description": "Looped transformers reuse parameters for iterative reasoning, but full attention incurs costs linear in recurrent depth and quadratic in input token count. We introduce LoopViM, a looped visual memory transformer that supports recurrent...",
       "event_cluster_id": "883247ea4b99",
-      "fetched_at": "2026-12-08T08:31:25Z",
+      "fetched_at": "2026-12-08T15:50:06Z",
       "id": "883247ea4b99196392c6",
       "image_url": "",
       "is_breaking": false,
@@ -1154,6 +1166,7 @@
       "url": "https://arxiv.org/abs/2612.11715v1"
     },
     {
+      "also_covered_by": [],
       "authors": [
         "Shantanu Jaiswal",
         "Mihir Prabhudesai",
@@ -1170,7 +1183,7 @@
       ],
       "description": "Test-time scaling is increasingly used to improve visual generation, yet it remains unclear how best to select and combine scaling strategies given their tradeoffs in accuracy, latency, throughput, compute cost, and visual quality. We...",
       "event_cluster_id": "c97d73020ec6",
-      "fetched_at": "2026-12-08T08:31:25Z",
+      "fetched_at": "2026-12-08T15:50:06Z",
       "id": "c97d73020ec6c09fb4ed",
       "image_url": "",
       "is_breaking": false,
@@ -1253,11 +1266,11 @@
     }
   ],
   "date_label": "Tuesday, December 8, 2026",
-  "generated_at": "2026-12-08T08:31:25Z",
+  "generated_at": "2026-12-08T15:50:06Z",
   "summary": {
     "duplicates_removed": 0,
     "failed_sources": 2,
-    "fetched_items": 196,
+    "fetched_items": 197,
     "retained_items": 38,
     "successful_sources": 19
   },
