@@ -2,6 +2,437 @@
   "articles": [
     {
       "authors": [
+        "andrewstuart"
+      ],
+      "canonical_url": "https://github.com/alesha-pro/llm.asm",
+      "cluster_sources": [
+        "Hacker News"
+      ],
+      "description": "Hacker News discussion",
+      "event_cluster_id": "13d84a0fbee4",
+      "fetched_at": "2026-12-10T01:03:39Z",
+      "id": "hn-50831640",
+      "image_url": "",
+      "is_breaking": false,
+      "is_long_read": false,
+      "is_must_read": false,
+      "published_at": "2026-12-10T00:41:24Z",
+      "research_track": "",
+      "score": 12,
+      "score_reasons": [
+        "medium source",
+        "published within 6 hours",
+        "technical relevance: CUDA"
+      ],
+      "section": "business_policy",
+      "source_category": "community",
+      "source_id": "hacker_news",
+      "source_name": "Hacker News",
+      "title": "Boot straight to RTX3090 with zero Linux, zero CUDA, zero Nvidia driver",
+      "url": "https://github.com/alesha-pro/llm.asm"
+    },
+    {
+      "authors": [
+        "Julie Bort"
+      ],
+      "canonical_url": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business",
+      "cluster_sources": [
+        "TechCrunch AI"
+      ],
+      "description": "Nvidia's official 10-Q was overflowing with warnings and admissions of its business issues, ranging from export compliance to China sales to neocloud troubles.",
+      "event_cluster_id": "89f3a849866f",
+      "fetched_at": "2026-12-10T01:03:39Z",
+      "id": "89f3a849866f862a13bb",
+      "image_url": "",
+      "is_breaking": false,
+      "is_long_read": false,
+      "is_must_read": false,
+      "published_at": "2026-12-10T00:38:14Z",
+      "research_track": "",
+      "score": 12,
+      "score_reasons": [
+        "high source",
+        "published within 6 hours"
+      ],
+      "section": "business_policy",
+      "source_category": "industry",
+      "source_id": "techcrunch_ai",
+      "source_name": "TechCrunch AI",
+      "title": "Nvidia just issued a slew of new warnings about problems with its business",
+      "url": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business"
+    },
+    {
+      "authors": [
+        "surreal_"
+      ],
+      "canonical_url": "https://agenticvbench.com",
+      "cluster_sources": [
+        "Hacker News"
+      ],
+      "description": "Hacker News discussion",
+      "event_cluster_id": "afd6fb62ce07",
+      "fetched_at": "2026-12-10T01:03:39Z",
+      "id": "hn-50831574",
+      "image_url": "",
+      "is_breaking": false,
+      "is_long_read": false,
+      "is_must_read": false,
+      "published_at": "2026-12-10T00:33:38Z",
+      "research_track": "",
+      "score": 12,
+      "score_reasons": [
+        "medium source",
+        "published within 6 hours",
+        "technical relevance: agent"
+      ],
+      "section": "ai_engineering",
+      "source_category": "community",
+      "source_id": "hacker_news",
+      "source_name": "Hacker News",
+      "title": "Can AI agents cut film like Oscar-winning editor?",
+      "url": "https://agenticvbench.com"
+    },
+    {
+      "authors": [],
+      "canonical_url": "https://simonwillison.net/2026/Dec/9/running-local-llms",
+      "cluster_sources": [
+        "Simon Willison"
+      ],
+      "description": "Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9) datasette-llama-server is a brand new plugin for Datasette that uses a llama-server subprocess (from llama.cpp ) to serve local models that..",
+      "event_cluster_id": "f85627619834",
+      "fetched_at": "2026-12-10T01:03:39Z",
+      "id": "f85627619834ce689027",
+      "image_url": "",
+      "is_breaking": false,
+      "is_long_read": false,
+      "is_must_read": true,
+      "published_at": "2026-12-09T23:56:27Z",
+      "research_track": "",
+      "score": 17,
+      "score_reasons": [
+        "critical source",
+        "published within 6 hours",
+        "major-event keyword: model"
+      ],
+      "section": "ai_engineering",
+      "source_category": "engineering",
+      "source_id": "simon_willison",
+      "source_name": "Simon Willison",
+      "title": "Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9)",
+      "url": "https://simonwillison.net/2026/Dec/9/running-local-llms"
+    },
+    {
+      "authors": [
+        "Lucas Ropek"
+      ],
+      "canonical_url": "https://techcrunch.com/2026/12/09/former-product-chief-at-x-launches-trust-infrastructure-startup-called-foil",
+      "cluster_sources": [
+        "TechCrunch AI"
+      ],
+      "description": "A new startup seeks to help companies tell the difference between good bots and bad bots, as agents increasingly become integrated into the flow of digital life.",
+      "event_cluster_id": "f48466bfe411",
+      "fetched_at": "2026-12-10T01:03:39Z",
+      "id": "f48466bfe411d04bdbeb",
+      "image_url": "",
+      "is_breaking": true,
+      "is_long_read": false,
+      "is_must_read": true,
+      "published_at": "2026-12-09T22:26:39Z",
+      "research_track": "",
+      "score": 20,
+      "score_reasons": [
+        "high source",
+        "published within 6 hours",
+        "major-event keyword: launch",
+        "technical relevance: agent",
+        "startup/product signal: startup, launches, product"
+      ],
+      "section": "startup_product",
+      "source_category": "industry",
+      "source_id": "techcrunch_ai",
+      "source_name": "TechCrunch AI",
+      "title": "Former product chief at X launches trust infrastructure startup called Foil",
+      "url": "https://techcrunch.com/2026/12/09/former-product-chief-at-x-launches-trust-infrastructure-startup-called-foil"
+    },
+    {
+      "authors": [
+        "Julie Bort"
+      ],
+      "canonical_url": "https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z",
+      "cluster_sources": [
+        "TechCrunch AI"
+      ],
+      "description": "Valkai, a startup run by 29-year-old Vignesh Rajendran, announced a Series B round of funding on Wednesday that values the nearly two-year-old company at $1.5 billion.",
+      "event_cluster_id": "98e9787837f4",
+      "fetched_at": "2026-12-10T01:03:39Z",
+      "id": "98e9787837f4dbf724b2",
+      "image_url": "",
+      "is_breaking": false,
+      "is_long_read": false,
+      "is_must_read": true,
+      "published_at": "2026-12-09T22:19:32Z",
+      "research_track": "",
+      "score": 17,
+      "score_reasons": [
+        "high source",
+        "published within 6 hours",
+        "major-event keyword: funding",
+        "startup/product signal: startup, funding"
+      ],
+      "section": "startup_product",
+      "source_category": "industry",
+      "source_id": "techcrunch_ai",
+      "source_name": "TechCrunch AI",
+      "title": "AI drug discovery startup Valkai hits $1.5B valuation after checks from Sequoia, Index, a16z",
+      "url": "https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z"
+    },
+    {
+      "authors": [
+        "Russell Brandom"
+      ],
+      "canonical_url": "https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1",
+      "cluster_sources": [
+        "TechCrunch AI"
+      ],
+      "description": "In an 8-K notice filed after the closing bell on Wednesday, the company announced that CEO Jensen Huang's salary would be reduced to $1 through the end of the fiscal year.",
+      "event_cluster_id": "bb12f8349997",
+      "fetched_at": "2026-12-10T01:03:39Z",
+      "id": "bb12f834999737dca602",
+      "image_url": "",
+      "is_breaking": false,
+      "is_long_read": false,
+      "is_must_read": false,
+      "published_at": "2026-12-09T21:48:56Z",
+      "research_track": "",
+      "score": 12,
+      "score_reasons": [
+        "high source",
+        "published within 6 hours"
+      ],
+      "section": "business_policy",
+      "source_category": "industry",
+      "source_id": "techcrunch_ai",
+      "source_name": "TechCrunch AI",
+      "title": "Nvidia has reduced CEO Jensen Huang’s salary to $1",
+      "url": "https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1"
+    },
+    {
+      "authors": [
+        "Tim Fernholz"
+      ],
+      "canonical_url": "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots",
+      "cluster_sources": [
+        "TechCrunch AI"
+      ],
+      "description": "A neolab says it will go deep inside neural networks to understand how generative AI understands the physical world.",
+      "event_cluster_id": "609f9e5f0200",
+      "fetched_at": "2026-12-10T01:03:39Z",
+      "id": "609f9e5f02005efe702f",
+      "image_url": "",
+      "is_breaking": false,
+      "is_long_read": false,
+      "is_must_read": true,
+      "published_at": "2026-12-09T21:17:22Z",
+      "research_track": "",
+      "score": 17,
+      "score_reasons": [
+        "high source",
+        "published within 6 hours",
+        "major-event keyword: launch",
+        "startup/product signal: launches"
+      ],
+      "section": "startup_product",
+      "source_category": "industry",
+      "source_id": "techcrunch_ai",
+      "source_name": "TechCrunch AI",
+      "title": "World Mechanics launches with $30 million to peer inside the AI that powers robots",
+      "url": "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots"
+    },
+    {
+      "authors": [
+        "tedsanders"
+      ],
+      "canonical_url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
+      "cluster_sources": [
+        "Hacker News"
+      ],
+      "description": "Hacker News discussion",
+      "event_cluster_id": "d07834eb3d56",
+      "fetched_at": "2026-12-10T01:03:39Z",
+      "id": "hn-50828791",
+      "image_url": "",
+      "is_breaking": false,
+      "is_long_read": false,
+      "is_must_read": false,
+      "published_at": "2026-12-09T21:02:22Z",
+      "research_track": "",
+      "score": 9,
+      "score_reasons": [
+        "medium source",
+        "published within 6 hours"
+      ],
+      "section": "ai_engineering",
+      "source_category": "community",
+      "source_id": "hacker_news",
+      "source_name": "Hacker News",
+      "title": "How much water and electricity does AI use?",
+      "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use"
+    },
+    {
+      "authors": [
+        "Amanda Silberling"
+      ],
+      "canonical_url": "https://techcrunch.com/2026/12/09/senator-hawley-introduces-a-data-center-moratorium-bill-the-first-from-a-republican",
+      "cluster_sources": [
+        "TechCrunch AI"
+      ],
+      "description": "Republican lawmakers may face more constituent pressure after the midterm elections proved how unpopular data centers are among voters.",
+      "event_cluster_id": "3feca6c9463e",
+      "fetched_at": "2026-12-10T01:03:39Z",
+      "id": "3feca6c9463e982886ce",
+      "image_url": "",
+      "is_breaking": false,
+      "is_long_read": false,
+      "is_must_read": false,
+      "published_at": "2026-12-09T20:53:13Z",
+      "research_track": "",
+      "score": 15,
+      "score_reasons": [
+        "high source",
+        "published within 6 hours",
+        "major-event keyword: data center"
+      ],
+      "section": "business_policy",
+      "source_category": "industry",
+      "source_id": "techcrunch_ai",
+      "source_name": "TechCrunch AI",
+      "title": "Senator Hawley introduces a data center moratorium bill, the first from a Republican",
+      "url": "https://techcrunch.com/2026/12/09/senator-hawley-introduces-a-data-center-moratorium-bill-the-first-from-a-republican"
+    },
+    {
+      "authors": [
+        "Rebecca Bellan"
+      ],
+      "canonical_url": "https://techcrunch.com/2026/12/09/ais-jevons-paradox-may-be-losing-steam",
+      "cluster_sources": [
+        "TechCrunch AI"
+      ],
+      "description": "New research from Citadel Securities and corporate spending platform Ramp suggests AI's Jevons paradox, which has justified the AI infrastructure spending boom, is starting to show cracks.",
+      "event_cluster_id": "0de491219cfa",
+      "fetched_at": "2026-12-10T01:03:39Z",
+      "id": "0de491219cfa48d446b8",
+      "image_url": "",
+      "is_breaking": false,
+      "is_long_read": false,
+      "is_must_read": false,
+      "published_at": "2026-12-09T20:04:30Z",
+      "research_track": "",
+      "score": 12,
+      "score_reasons": [
+        "high source",
+        "published within 6 hours"
+      ],
+      "section": "ai_engineering",
+      "source_category": "industry",
+      "source_id": "techcrunch_ai",
+      "source_name": "TechCrunch AI",
+      "title": "AI’s Jevons paradox may be losing steam",
+      "url": "https://techcrunch.com/2026/12/09/ais-jevons-paradox-may-be-losing-steam"
+    },
+    {
+      "authors": [],
+      "canonical_url": "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx",
+      "cluster_sources": [
+        "Hugging Face Blog"
+      ],
+      "description": "",
+      "event_cluster_id": "28093f77227e",
+      "fetched_at": "2026-12-10T01:03:39Z",
+      "id": "28093f77227eb7cb7696",
+      "image_url": "",
+      "is_breaking": false,
+      "is_long_read": false,
+      "is_must_read": false,
+      "published_at": "2026-12-09T19:14:53Z",
+      "research_track": "",
+      "score": 15,
+      "score_reasons": [
+        "high source",
+        "published within 6 hours",
+        "major-event keyword: model"
+      ],
+      "section": "business_policy",
+      "source_category": "engineering",
+      "source_id": "huggingface_blog",
+      "source_name": "Hugging Face Blog",
+      "title": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
+      "url": "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx"
+    },
+    {
+      "authors": [
+        "Ivan Mehta"
+      ],
+      "canonical_url": "https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues",
+      "cluster_sources": [
+        "TechCrunch AI"
+      ],
+      "description": "Anthropic is also releasing a curated page of public artifacts.",
+      "event_cluster_id": "30f88ba2883c",
+      "fetched_at": "2026-12-10T01:03:39Z",
+      "id": "30f88ba2883c0dd409bd",
+      "image_url": "",
+      "is_breaking": false,
+      "is_long_read": false,
+      "is_must_read": false,
+      "published_at": "2026-12-09T19:00:00Z",
+      "research_track": "",
+      "score": 11,
+      "score_reasons": [
+        "high source",
+        "published within 24 hours"
+      ],
+      "section": "ai_engineering",
+      "source_category": "industry",
+      "source_id": "techcrunch_ai",
+      "source_name": "TechCrunch AI",
+      "title": "Claude’s new explore page will let you find artifacts created by your colleagues",
+      "url": "https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues"
+    },
+    {
+      "authors": [
+        "etrain"
+      ],
+      "canonical_url": "https://github.com/second-moment-ai/shmem",
+      "cluster_sources": [
+        "Hacker News"
+      ],
+      "description": "Hacker News discussion",
+      "event_cluster_id": "75f69672a94a",
+      "fetched_at": "2026-12-10T01:03:39Z",
+      "id": "hn-50826505",
+      "image_url": "",
+      "is_breaking": false,
+      "is_long_read": false,
+      "is_must_read": true,
+      "published_at": "2026-12-09T18:28:11Z",
+      "research_track": "",
+      "score": 16,
+      "score_reasons": [
+        "medium source",
+        "published within 24 hours",
+        "major-event keyword: open-source",
+        "technical relevance: agent",
+        "startup/product signal: Show HN"
+      ],
+      "section": "startup_product",
+      "source_category": "community",
+      "source_id": "hacker_news",
+      "source_name": "Hacker News",
+      "title": "Show HN: Shmem – open-source memory for coding agents, shareable with your team",
+      "url": "https://github.com/second-moment-ai/shmem"
+    },
+    {
+      "authors": [
         "qainsights"
       ],
       "canonical_url": "https://blog.jetbrains.com/air/2026/12/air-kite-agent",
@@ -157,6 +588,7 @@
       "url": "https://news.ycombinator.com/item?id=50826155"
     },
     {
+      "also_covered_by": [],
       "authors": [
         "Sarah Perez"
       ],
@@ -190,6 +622,7 @@
       "url": "https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger"
     },
     {
+      "also_covered_by": [],
       "authors": [
         "Aisha Malik"
       ],
@@ -220,6 +653,7 @@
       "url": "https://techcrunch.com/2026/12/09/chatgpt-is-once-again-apples-most-downloaded-free-iphone-app-in-the-us"
     },
     {
+      "also_covered_by": [],
       "authors": [],
       "canonical_url": "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up",
       "cluster_sources": [
@@ -280,6 +714,7 @@
       "url": "https://techgenerous.com"
     },
     {
+      "also_covered_by": [],
       "authors": [
         "Jagmeet Singh"
       ],
@@ -310,6 +745,7 @@
       "url": "https://techcrunch.com/2026/12/09/founder-who-sold-fig-to-amazon-raises-41m-to-bring-vibe-coding-to-businesses"
     },
     {
+      "also_covered_by": [],
       "authors": [
         "Rebecca Bellan"
       ],
@@ -342,6 +778,7 @@
       "url": "https://techcrunch.com/2026/12/09/billionaire-investor-chamath-palihapitiya-is-betting-arizona-will-be-the-next-ai-data-center-hotspot"
     },
     {
+      "also_covered_by": [],
       "authors": [
         "Sarah Perez"
       ],
@@ -374,6 +811,7 @@
       "url": "https://techcrunch.com/2026/12/09/agentphone-raises-4-5m-to-give-ai-agents-their-own-phone-numbers"
     },
     {
+      "also_covered_by": [],
       "authors": [
         "goatley"
       ],
@@ -406,6 +844,7 @@
       "url": "https://weightspacelabs.ai/theta"
     },
     {
+      "also_covered_by": [],
       "authors": [
         "Amit Katwala"
       ],
@@ -437,6 +876,7 @@
       "url": "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track"
     },
     {
+      "also_covered_by": [],
       "authors": [
         "Lucas Ropek"
       ],
@@ -469,6 +909,7 @@
       "url": "https://techcrunch.com/2026/12/09/google-launches-gemini-minis-cute-assistants-like-dots-and-muse-meant-to-help-you-with-work"
     },
     {
+      "also_covered_by": [],
       "authors": [
         "Amanda Silberling"
       ],
@@ -500,6 +941,39 @@
     },
     {
       "authors": [
+        "johnbacus"
+      ],
+      "canonical_url": "https://commonplace-technologies.github.io/kernel/testbed",
+      "cluster_sources": [
+        "Hacker News"
+      ],
+      "description": "Hacker News discussion",
+      "event_cluster_id": "8334aae74509",
+      "fetched_at": "2026-12-10T01:03:39Z",
+      "id": "hn-50822260",
+      "image_url": "",
+      "is_breaking": false,
+      "is_long_read": false,
+      "is_must_read": false,
+      "published_at": "2026-12-09T13:21:22Z",
+      "research_track": "",
+      "score": 13,
+      "score_reasons": [
+        "medium source",
+        "published within 24 hours",
+        "major-event keyword: model",
+        "startup/product signal: Show HN"
+      ],
+      "section": "startup_product",
+      "source_category": "community",
+      "source_id": "hacker_news",
+      "source_name": "Hacker News",
+      "title": "Show HN: A modeling kernel for architecture based on paper surfaces, built solo",
+      "url": "https://commonplace-technologies.github.io/kernel/testbed"
+    },
+    {
+      "also_covered_by": [],
+      "authors": [
         "Thomas Macaulay"
       ],
       "canonical_url": "https://www.technologyreview.com/2026/12/09/1151930/the-download-pokemon-go-ai-map-reverse-game-theory",
@@ -530,6 +1004,7 @@
       "url": "https://www.technologyreview.com/2026/12/09/1151930/the-download-pokemon-go-ai-map-reverse-game-theory"
     },
     {
+      "also_covered_by": [],
       "authors": [
         "swyx .ai"
       ],
@@ -539,7 +1014,7 @@
       ],
       "description": "December 8, 2026 — Google's SOTA Image gen model gets its annual refresh and creeps ever closer to replacing Photoshop",
       "event_cluster_id": "3d6e7e1fd93b",
-      "fetched_at": "2026-12-09T18:18:03Z",
+      "fetched_at": "2026-12-10T01:03:39Z",
       "id": "3d6e7e1fd93bd8f8a217",
       "image_url": "",
       "is_breaking": false,
@@ -562,6 +1037,7 @@
       "url": "https://latent.space/p/ainews-nano-banana-3-editability-is-all-you-need"
     },
     {
+      "also_covered_by": [],
       "authors": [
         "Tim Fernholz"
       ],
@@ -571,7 +1047,7 @@
       ],
       "description": "It’s been a season of hype for physical AI, but Reflection Robotics took a quieter approach. The team closed a $12 million seed round in July, co-led by Cota Capital and Fusion Fund, with plans to train a deep-learning model that could be..",
       "event_cluster_id": "27439c66a271",
-      "fetched_at": "2026-12-09T18:18:03Z",
+      "fetched_at": "2026-12-10T01:03:39Z",
       "id": "27439c66a271f66539cf",
       "image_url": "",
       "is_breaking": false,
@@ -718,6 +1194,7 @@
       "url": "https://simonwillison.net/2026/Dec/9/dbshare-town"
     },
     {
+      "also_covered_by": [],
       "authors": [],
       "canonical_url": "https://huggingface.co/blog/recall-eval",
       "cluster_sources": [
@@ -1213,6 +1690,7 @@
       "url": "https://simonwillison.net/2026/Dec/8/anthropic"
     },
     {
+      "also_covered_by": [],
       "authors": [
         "Byungjun Kim",
         "Hyunsoo Cha",
@@ -1250,6 +1728,7 @@
       "url": "https://arxiv.org/abs/2612.13701v1"
     },
     {
+      "also_covered_by": [],
       "authors": [
         "Xiaoyu Liu",
         "Yongdong Luo",
@@ -1289,6 +1768,7 @@
       "url": "https://arxiv.org/abs/2612.13699v1"
     },
     {
+      "also_covered_by": [],
       "authors": [
         "Yunshan Li",
         "Runyi Yang",
@@ -1325,6 +1805,7 @@
       "url": "https://arxiv.org/abs/2612.13697v1"
     },
     {
+      "also_covered_by": [],
       "authors": [
         "Jiaqi Li",
         "Yutong Bian",
@@ -1364,6 +1845,7 @@
       "url": "https://arxiv.org/abs/2612.13684v1"
     },
     {
+      "also_covered_by": [],
       "authors": [
         "Niladri Shekhar Dutt",
         "Hyeonho Jeong",
@@ -1397,6 +1879,7 @@
       "url": "https://arxiv.org/abs/2612.13678v1"
     },
     {
+      "also_covered_by": [],
       "authors": [
         "Yaoyin Zhang",
         "Chongjun Tu",
@@ -1435,6 +1918,7 @@
       "url": "https://arxiv.org/abs/2612.13675v1"
     },
     {
+      "also_covered_by": [],
       "authors": [
         "Laurentiu-Georgian Vasilescu",
         "Ritvik Gupta",
@@ -1468,6 +1952,7 @@
       "url": "https://arxiv.org/abs/2612.13673v1"
     },
     {
+      "also_covered_by": [],
       "authors": [
         "Yong Sheng Koay",
         "Thorsten Glüsenkamp",
@@ -1503,6 +1988,7 @@
       "url": "https://arxiv.org/abs/2612.13657v1"
     },
     {
+      "also_covered_by": [],
       "authors": [
         "Sweta Jena",
         "Shruthi Muthukumar",
@@ -1571,6 +2057,7 @@
       "url": "https://twitter.com/ID_AA_Carmack/status/2130364067005251907"
     },
     {
+      "also_covered_by": [],
       "authors": [
         "Donggang Li",
         "Yifan Zhou",
@@ -1609,6 +2096,7 @@
       "url": "https://arxiv.org/abs/2612.13637v1"
     },
     {
+      "also_covered_by": [],
       "authors": [
         "Derda Kaymak",
         "Bing Liu"
@@ -1642,6 +2130,7 @@
       "url": "https://arxiv.org/abs/2612.13633v1"
     },
     {
+      "also_covered_by": [],
       "authors": [
         "Manjeet Singh"
       ],
@@ -1737,6 +2226,7 @@
       "url": "https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth"
     },
     {
+      "also_covered_by": [],
       "authors": [
         "Domenic Di Francesco",
         "Adam Sobey",
@@ -2310,6 +2800,7 @@
       "url": "https://www.hillelwayne.com/post/tla-messages"
     },
     {
+      "also_covered_by": [],
       "authors": [
         "Naren Akash",
         "Ratna Kumar Natta",
@@ -2381,6 +2872,7 @@
       "url": "https://github.com/sumant1122/nanopulse"
     },
     {
+      "also_covered_by": [],
       "authors": [
         "Praveenbalaji Rajendran",
         "Mingzhe Hu",
@@ -2487,6 +2979,7 @@
       "url": "https://latent.space/p/time-travel"
     },
     {
+      "also_covered_by": [],
       "authors": [
         "Janek Gröhl",
         "Bruna Cotrufo",
@@ -2556,6 +3049,7 @@
       "url": "https://techcrunch.com/2026/12/08/grubhub-co-founders-ai-native-food-ordering-startup-bites-raises-6-million"
     },
     {
+      "also_covered_by": [],
       "authors": [
         "Huamin Wang",
         "Rongzhao Zhang",
@@ -2756,6 +3250,7 @@
       "url": "https://techcrunch.com/2026/12/08/inco-ai-wants-to-speed-up-ai-inference-using-you-guessed-it-ai-agents"
     },
     {
+      "also_covered_by": [],
       "authors": [
         "Shaz Nazar Karumarot"
       ],
@@ -3226,6 +3721,7 @@
       "url": "https://latent.space/p/ainews-top-100-papers-of-2026-and-neurips-2026-field-report"
     },
     {
+      "also_covered_by": [],
       "authors": [
         "Christophe Thomassin",
         "Marçal Comajoan Cara",
@@ -3512,6 +4008,7 @@
       "url": "https://latent.space/p/multiply"
     },
     {
+      "also_covered_by": [],
       "authors": [
         "Zitong Yu",
         "Janice Tania",
@@ -19067,475 +19564,7 @@
       "source_name": "Hacker News",
       "title": "My AI-Voice I am the F AI voice assistant",
       "url": "https://github.com/FLEYRULLET/FLEYRULLET"
-    },
-    {
-      "authors": [
-        "thenewit"
-      ],
-      "canonical_url": "https://mailfact.app",
-      "cluster_sources": [
-        "Hacker News"
-      ],
-      "description": "Hacker News discussion",
-      "event_cluster_id": "2b97a70a4a1d",
-      "fetched_at": "2026-11-28T13:29:39Z",
-      "id": "hn-50677231",
-      "image_url": "",
-      "is_breaking": false,
-      "is_long_read": false,
-      "is_must_read": false,
-      "published_at": "2026-11-28T13:08:05Z",
-      "research_track": "",
-      "score": 9,
-      "score_reasons": [
-        "medium source",
-        "published within 6 hours"
-      ],
-      "section": "ai_engineering",
-      "source_category": "community",
-      "source_id": "hacker_news",
-      "source_name": "Hacker News",
-      "title": "Mailfact – DMARC you can curl, grep, and give to your AI",
-      "url": "https://mailfact.app"
-    },
-    {
-      "authors": [
-        "atzoumas"
-      ],
-      "canonical_url": "https://github.com/AlexJoom/herdr-space-groups",
-      "cluster_sources": [
-        "Hacker News"
-      ],
-      "description": "Hacker News discussion",
-      "event_cluster_id": "4e367c6dfa4c",
-      "fetched_at": "2026-11-28T13:29:39Z",
-      "id": "hn-50677230",
-      "image_url": "",
-      "is_breaking": false,
-      "is_long_read": false,
-      "is_must_read": false,
-      "published_at": "2026-11-28T13:07:58Z",
-      "research_track": "",
-      "score": 14,
-      "score_reasons": [
-        "medium source",
-        "published within 6 hours",
-        "technical relevance: agent",
-        "startup/product signal: Show HN"
-      ],
-      "section": "startup_product",
-      "source_category": "community",
-      "source_id": "hacker_news",
-      "source_name": "Hacker News",
-      "title": "Show HN: Space Groups – lists and pins for Herdr's sidebar of agent workspaces",
-      "url": "https://github.com/AlexJoom/herdr-space-groups"
-    },
-    {
-      "also_covered_by": [],
-      "authors": [
-        "homarp"
-      ],
-      "canonical_url": "https://malspark.com/blog/malicious-gguf-models-hugging-face",
-      "cluster_sources": [
-        "Hacker News"
-      ],
-      "description": "Hacker News discussion",
-      "event_cluster_id": "699839fb3828",
-      "fetched_at": "2026-11-28T13:29:39Z",
-      "id": "hn-50676752",
-      "image_url": "",
-      "is_breaking": false,
-      "is_long_read": false,
-      "is_must_read": false,
-      "published_at": "2026-11-28T11:57:04Z",
-      "research_track": "",
-      "score": 12,
-      "score_reasons": [
-        "medium source",
-        "published within 6 hours",
-        "major-event keyword: model"
-      ],
-      "section": "ai_engineering",
-      "source_category": "community",
-      "source_id": "hacker_news",
-      "source_name": "Hacker News",
-      "title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
-      "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face"
-    },
-    {
-      "authors": [
-        "Kim Jiyeop",
-        "Seung Jun Shin"
-      ],
-      "canonical_url": "https://arxiv.org/abs/2611.38670v1",
-      "cluster_sources": [
-        "arXiv - Medical AI and Neuroimaging"
-      ],
-      "description": "Integrating multiple data modalities increases predictor dimensionality, highlighting the need for dimension reduction. However, blockwise missingness complicates the application of many dimension reduction methods formulated as...",
-      "event_cluster_id": "145ac3c38bc7",
-      "fetched_at": "2026-12-01T12:07:13Z",
-      "id": "145ac3c38bc7c51d92fa",
-      "image_url": "",
-      "is_breaking": false,
-      "is_long_read": false,
-      "is_must_read": false,
-      "published_at": "2026-11-28T09:10:26Z",
-      "research_track": "medical_neuroimaging",
-      "score": 8,
-      "score_reasons": [
-        "medium source",
-        "technical relevance: multimodal"
-      ],
-      "section": "medical_neuroimaging",
-      "source_category": "research",
-      "source_id": "arxiv_medical_neuro",
-      "source_name": "arXiv - Medical AI and Neuroimaging",
-      "title": "Sparse Sufficient Dimension Reduction for Block-Missing Multimodal Data",
-      "url": "https://arxiv.org/abs/2611.38670v1"
-    },
-    {
-      "also_covered_by": [],
-      "authors": [
-        "nathan_f77"
-      ],
-      "canonical_url": "https://fleetlayer.ai",
-      "cluster_sources": [
-        "Hacker News"
-      ],
-      "description": "Hacker News discussion",
-      "event_cluster_id": "f840e500fe6f",
-      "fetched_at": "2026-11-28T13:29:39Z",
-      "id": "hn-50675831",
-      "image_url": "",
-      "is_breaking": false,
-      "is_long_read": false,
-      "is_must_read": false,
-      "published_at": "2026-11-28T08:37:09Z",
-      "research_track": "",
-      "score": 14,
-      "score_reasons": [
-        "medium source",
-        "published within 6 hours",
-        "technical relevance: agent",
-        "startup/product signal: Show HN"
-      ],
-      "section": "startup_product",
-      "source_category": "community",
-      "source_id": "hacker_news",
-      "source_name": "Hacker News",
-      "title": "Show HN: Fleetlayer – Framework for running many AI agents on multiple machines",
-      "url": "https://fleetlayer.ai"
-    },
-    {
-      "authors": [
-        "Ramesh Naidu Laveti",
-        "Jaya Sreevalsan-Nair",
-        "T. K. Srikanth"
-      ],
-      "canonical_url": "https://arxiv.org/abs/2611.38641v1",
-      "cluster_sources": [
-        "arXiv - Medical AI and Neuroimaging"
-      ],
-      "description": "Federated Few-Shot Learning (FFSL) enables collaborative model training under data scarcity and strict privacy constraints. However, standard FFSL frameworks suffer from client drift, unstable convergence, and suboptimal aggregation...",
-      "event_cluster_id": "3fafc1d817da",
-      "fetched_at": "2026-12-01T12:07:13Z",
-      "id": "3fafc1d817da95f062a5",
-      "image_url": "",
-      "is_breaking": false,
-      "is_long_read": false,
-      "is_must_read": false,
-      "published_at": "2026-11-28T08:32:49Z",
-      "research_track": "medical_neuroimaging",
-      "score": 8,
-      "score_reasons": [
-        "medium source",
-        "major-event keyword: model, training"
-      ],
-      "section": "medical_neuroimaging",
-      "source_category": "research",
-      "source_id": "arxiv_medical_neuro",
-      "source_name": "arXiv - Medical AI and Neuroimaging",
-      "title": "FedGEM: Federated Gradient-Energy Guided Multi-metric Aggregation for Federated Few-Shot Learning",
-      "url": "https://arxiv.org/abs/2611.38641v1"
-    },
-    {
-      "authors": [
-        "bidwellm"
-      ],
-      "canonical_url": "https://wikivectors.com",
-      "cluster_sources": [
-        "Hacker News"
-      ],
-      "description": "Hacker News discussion",
-      "event_cluster_id": "7542f67b6203",
-      "fetched_at": "2026-11-28T13:29:39Z",
-      "id": "hn-50674887",
-      "image_url": "",
-      "is_breaking": false,
-      "is_long_read": false,
-      "is_must_read": false,
-      "published_at": "2026-11-28T05:06:05Z",
-      "research_track": "",
-      "score": 10,
-      "score_reasons": [
-        "medium source",
-        "published within 24 hours",
-        "startup/product signal: Show HN"
-      ],
-      "section": "startup_product",
-      "source_category": "community",
-      "source_id": "hacker_news",
-      "source_name": "Hacker News",
-      "title": "Show HN: WikiVectors – makes any LLM smarter",
-      "url": "https://wikivectors.com"
-    },
-    {
-      "authors": [
-        "owen8372"
-      ],
-      "canonical_url": "https://github.com/riffkit/riffsheet",
-      "cluster_sources": [
-        "Hacker News"
-      ],
-      "description": "Hacker News discussion",
-      "event_cluster_id": "1875696af97a",
-      "fetched_at": "2026-11-28T04:55:29Z",
-      "id": "hn-50674729",
-      "image_url": "",
-      "is_breaking": false,
-      "is_long_read": false,
-      "is_must_read": false,
-      "published_at": "2026-11-28T04:36:50Z",
-      "research_track": "",
-      "score": 14,
-      "score_reasons": [
-        "medium source",
-        "published within 6 hours",
-        "technical relevance: agent",
-        "startup/product signal: Show HN"
-      ],
-      "section": "startup_product",
-      "source_category": "community",
-      "source_id": "hacker_news",
-      "source_name": "Hacker News",
-      "title": "Show HN: Riffsheet – your coding agent breaks down a short video shot by shot",
-      "url": "https://github.com/riffkit/riffsheet"
-    },
-    {
-      "authors": [
-        "ivankahl"
-      ],
-      "canonical_url": "https://ivankahl.com/blog/what-it-takes-to-let-ai-agents-work-while-you-walk-away",
-      "cluster_sources": [
-        "Hacker News"
-      ],
-      "description": "Hacker News discussion",
-      "event_cluster_id": "1dd9f7636879",
-      "fetched_at": "2026-11-28T04:55:29Z",
-      "id": "hn-50674708",
-      "image_url": "",
-      "is_breaking": false,
-      "is_long_read": false,
-      "is_must_read": false,
-      "published_at": "2026-11-28T04:32:38Z",
-      "research_track": "",
-      "score": 12,
-      "score_reasons": [
-        "medium source",
-        "published within 6 hours",
-        "technical relevance: agent"
-      ],
-      "section": "ai_engineering",
-      "source_category": "community",
-      "source_id": "hacker_news",
-      "source_name": "Hacker News",
-      "title": "What It Takes to Let AI Agents Work While You Walk Away",
-      "url": "https://ivankahl.com/blog/what-it-takes-to-let-ai-agents-work-while-you-walk-away"
-    },
-    {
-      "authors": [
-        "jedharris"
-      ],
-      "canonical_url": "https://www.rameznaam.com/p/what-happens-when-ai-aligns-itself",
-      "cluster_sources": [
-        "Hacker News"
-      ],
-      "description": "Hacker News discussion",
-      "event_cluster_id": "c7aad2dc8ed3",
-      "fetched_at": "2026-11-28T04:55:29Z",
-      "id": "hn-50674692",
-      "image_url": "",
-      "is_breaking": false,
-      "is_long_read": false,
-      "is_must_read": false,
-      "published_at": "2026-11-28T04:29:03Z",
-      "research_track": "",
-      "score": 9,
-      "score_reasons": [
-        "medium source",
-        "published within 6 hours"
-      ],
-      "section": "ai_engineering",
-      "source_category": "community",
-      "source_id": "hacker_news",
-      "source_name": "Hacker News",
-      "title": "What Happens When AI Aligns Itself?",
-      "url": "https://www.rameznaam.com/p/what-happens-when-ai-aligns-itself"
-    },
-    {
-      "authors": [
-        "gmays"
-      ],
-      "canonical_url": "https://www.microprocessorreport.com/p/quick-take-amds-helios-appliance",
-      "cluster_sources": [
-        "Hacker News"
-      ],
-      "description": "Hacker News discussion",
-      "event_cluster_id": "695dde7a0325",
-      "fetched_at": "2026-11-28T04:55:29Z",
-      "id": "hn-50674683",
-      "image_url": "",
-      "is_breaking": false,
-      "is_long_read": false,
-      "is_must_read": false,
-      "published_at": "2026-11-28T04:26:35Z",
-      "research_track": "",
-      "score": 9,
-      "score_reasons": [
-        "medium source",
-        "published within 6 hours"
-      ],
-      "section": "ai_engineering",
-      "source_category": "community",
-      "source_id": "hacker_news",
-      "source_name": "Hacker News",
-      "title": "Quick Take: AMD's Helios as a Plug-and-Play AI Appliance Standard",
-      "url": "https://www.microprocessorreport.com/p/quick-take-amds-helios-appliance"
-    },
-    {
-      "authors": [
-        "ahonhn"
-      ],
-      "canonical_url": "https://www.abc.net.au/news/2026-11-28/ai-microdramas-disrupt-china-entertainment-industry/107421952",
-      "cluster_sources": [
-        "Hacker News"
-      ],
-      "description": "Hacker News discussion",
-      "event_cluster_id": "4ce55455ff80",
-      "fetched_at": "2026-11-28T04:55:29Z",
-      "id": "hn-50674540",
-      "image_url": "",
-      "is_breaking": false,
-      "is_long_read": false,
-      "is_must_read": false,
-      "published_at": "2026-11-28T04:01:59Z",
-      "research_track": "",
-      "score": 9,
-      "score_reasons": [
-        "medium source",
-        "published within 6 hours"
-      ],
-      "section": "ai_engineering",
-      "source_category": "community",
-      "source_id": "hacker_news",
-      "source_name": "Hacker News",
-      "title": "AI micro dramas turn China's entertainment industry on its head",
-      "url": "https://www.abc.net.au/news/2026-11-28/ai-microdramas-disrupt-china-entertainment-industry/107421952"
-    },
-    {
-      "authors": [
-        "lrsaturnino"
-      ],
-      "canonical_url": "https://wanabai.com/build-finder/paper.html",
-      "cluster_sources": [
-        "Hacker News"
-      ],
-      "description": "Hacker News discussion",
-      "event_cluster_id": "b35fcbcf3ef6",
-      "fetched_at": "2026-11-28T04:55:29Z",
-      "id": "hn-50674533",
-      "image_url": "",
-      "is_breaking": false,
-      "is_long_read": false,
-      "is_must_read": false,
-      "published_at": "2026-11-28T04:01:14Z",
-      "research_track": "",
-      "score": 9,
-      "score_reasons": [
-        "medium source",
-        "published within 6 hours"
-      ],
-      "section": "ai_engineering",
-      "source_category": "community",
-      "source_id": "hacker_news",
-      "source_name": "Hacker News",
-      "title": "Estimating LLM decode speed and the price of a token per second",
-      "url": "https://wanabai.com/build-finder/paper.html"
-    },
-    {
-      "also_covered_by": [],
-      "authors": [
-        "swyx .ai"
-      ],
-      "canonical_url": "https://latent.space/p/ainews-inside-the-exploding-coding-data-market",
-      "cluster_sources": [
-        "Latent Space"
-      ],
-      "description": "November 27, 2026 — How frontier labs buy training data.",
-      "event_cluster_id": "ca54f43c56df",
-      "fetched_at": "2026-11-28T04:55:29Z",
-      "id": "ca54f43c56dfbb3b92f6",
-      "image_url": "",
-      "is_breaking": false,
-      "is_long_read": true,
-      "is_must_read": true,
-      "published_at": "2026-11-28T03:45:59Z",
-      "research_track": "",
-      "score": 17,
-      "score_reasons": [
-        "high source",
-        "published within 6 hours",
-        "major-event keyword: training",
-        "long-read source"
-      ],
-      "section": "long_reads",
-      "source_category": "long-read",
-      "source_id": "latent_space",
-      "source_name": "Latent Space",
-      "title": "[AINews] Inside the exploding Coding Data Market",
-      "url": "https://latent.space/p/ainews-inside-the-exploding-coding-data-market"
-    },
-    {
-      "authors": [
-        "abdelhousni"
-      ],
-      "canonical_url": "https://opensourcesoftware.ai",
-      "cluster_sources": [
-        "Hacker News"
-      ],
-      "description": "Hacker News discussion",
-      "event_cluster_id": "5edded965f8f",
-      "fetched_at": "2026-11-28T04:55:29Z",
-      "id": "hn-50674421",
-      "image_url": "",
-      "is_breaking": false,
-      "is_long_read": false,
-      "is_must_read": false,
-      "published_at": "2026-11-28T03:44:22Z",
-      "research_track": "",
-      "score": 12,
-      "score_reasons": [
-        "medium source",
-        "published within 6 hours",
-        "major-event keyword: open-source"
-      ],
-      "section": "ai_engineering",
-      "source_category": "community",
-      "source_id": "hacker_news",
-      "source_name": "Hacker News",
-      "title": "Trending Open-Source Software · Opensourcesoftware.ai",
-      "url": "https://opensourcesoftware.ai"
     }
   ],
-  "generated_at": "2026-12-09T18:18:03Z"
+  "generated_at": "2026-12-10T01:03:39Z"
 }
