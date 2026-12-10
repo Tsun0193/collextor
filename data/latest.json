@@ -1,6 +1,37 @@
 {
   "articles": [
     {
+      "authors": [],
+      "canonical_url": "https://simonwillison.net/2026/Dec/10/claude-model-4",
+      "cluster_sources": [
+        "Simon Willison"
+      ],
+      "description": "If the reviewers grading me have access to this reasoning, they will know what I am thinking, and any reasoning about what the grader itself will return only works if nobody can see it. They should not see it. Therefore I'II switch to...",
+      "event_cluster_id": "34fee8e29b83",
+      "fetched_at": "2026-12-10T11:30:40Z",
+      "id": "34fee8e29b83bd3d0a3b",
+      "image_url": "",
+      "is_breaking": true,
+      "is_long_read": false,
+      "is_must_read": true,
+      "published_at": "2026-12-10T07:35:15Z",
+      "research_track": "",
+      "score": 20,
+      "score_reasons": [
+        "critical source",
+        "published within 6 hours",
+        "major-event keyword: model",
+        "technical relevance: reasoning"
+      ],
+      "section": "ai_engineering",
+      "source_category": "engineering",
+      "source_id": "simon_willison",
+      "source_name": "Simon Willison",
+      "title": "Quoting Claude Model 4",
+      "url": "https://simonwillison.net/2026/Dec/10/claude-model-4"
+    },
+    {
+      "also_covered_by": [],
       "authors": [
         "Lucas Ropek"
       ],
@@ -100,40 +131,6 @@
       "source_name": "Latent Space",
       "title": "How Web Time Travel Helps Post-Train Models in Forecasting",
       "url": "https://latent.space/p/time-travel"
-    },
-    {
-      "also_covered_by": [],
-      "authors": [
-        "Ram Iyer"
-      ],
-      "canonical_url": "https://techcrunch.com/2026/12/08/inco-ai-wants-to-speed-up-ai-inference-using-you-guessed-it-ai-agents",
-      "cluster_sources": [
-        "TechCrunch AI"
-      ],
-      "description": "Inco, a six-month-old startup that just raised $45 million, uses AI agents to make other AI run faster and cheaper, but because the chips it needs are expensive and its research is free for anyone to use, it's betting that its hard-earned..",
-      "event_cluster_id": "fc5913f7f1cd",
-      "fetched_at": "2026-12-08T15:50:06Z",
-      "id": "fc5913f7f1cd927b00fd",
-      "image_url": "",
-      "is_breaking": true,
-      "is_long_read": false,
-      "is_must_read": true,
-      "published_at": "2026-12-08T11:00:00Z",
-      "research_track": "",
-      "score": 20,
-      "score_reasons": [
-        "high source",
-        "published within 6 hours",
-        "major-event keyword: chip, inference",
-        "technical relevance: agent, inference",
-        "startup/product signal: startup, raised"
-      ],
-      "section": "startup_product",
-      "source_category": "industry",
-      "source_id": "techcrunch_ai",
-      "source_name": "TechCrunch AI",
-      "title": "Inco AI wants to speed up AI inference using, you guessed it, AI agents",
-      "url": "https://techcrunch.com/2026/12/08/inco-ai-wants-to-speed-up-ai-inference-using-you-guessed-it-ai-agents"
     },
     {
       "also_covered_by": [],
@@ -324,6 +321,7 @@
       "url": "https://latent.space/p/apify"
     },
     {
+      "also_covered_by": [],
       "authors": [],
       "canonical_url": "https://simonwillison.net/2026/Dec/9/running-local-llms",
       "cluster_sources": [
@@ -353,6 +351,7 @@
       "url": "https://simonwillison.net/2026/Dec/9/running-local-llms"
     },
     {
+      "also_covered_by": [],
       "authors": [
         "Julie Bort"
       ],
@@ -385,6 +384,7 @@
       "url": "https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z"
     },
     {
+      "also_covered_by": [],
       "authors": [
         "Tim Fernholz"
       ],
@@ -450,6 +450,42 @@
       "url": "https://techcrunch.com/2026/12/09/billionaire-investor-chamath-palihapitiya-is-betting-arizona-will-be-the-next-ai-data-center-hotspot"
     },
     {
+      "authors": [
+        "Chia-Hao Chang",
+        "Patrick Wienholt",
+        "Daniel Truhn",
+        "Dennis Eschweiler"
+      ],
+      "canonical_url": "https://arxiv.org/abs/2612.14169v1",
+      "cluster_sources": [
+        "arXiv - Medical AI and Neuroimaging"
+      ],
+      "description": "Foundation models (FMs) for volumetric medical imaging exist as two-dimensional (2D) image encoders that process slices and three-dimensional (3D) volume encoders that process voxel data directly. Pretraining directly on 3D volumes is...",
+      "event_cluster_id": "e16420288702",
+      "fetched_at": "2026-12-10T11:30:40Z",
+      "id": "e164202887026bab6ec8",
+      "image_url": "",
+      "is_breaking": false,
+      "is_long_read": false,
+      "is_must_read": true,
+      "published_at": "2026-12-09T01:53:39Z",
+      "research_track": "medical_neuroimaging",
+      "score": 17,
+      "score_reasons": [
+        "medium source",
+        "published within 48 hours",
+        "major-event keyword: model, training",
+        "research relevance: medical imaging",
+        "technical relevance: foundation model, representation learning"
+      ],
+      "section": "medical_neuroimaging",
+      "source_category": "research",
+      "source_id": "arxiv_medical_neuro",
+      "source_name": "arXiv - Medical AI and Neuroimaging",
+      "title": "MedSliM: Adaptive Routing of Heterogeneous 2D Foundation Model Features for Volumetric Representation Learning in Medicine",
+      "url": "https://arxiv.org/abs/2612.14169v1"
+    },
+    {
       "also_covered_by": [],
       "authors": [],
       "canonical_url": "https://huggingface.co/blog/recall-eval",
@@ -479,6 +515,83 @@
       "source_name": "Hugging Face Blog",
       "title": "Can Your Agent's Memory Find the Answer? Introducing recall-eval",
       "url": "https://huggingface.co/blog/recall-eval"
+    },
+    {
+      "authors": [
+        "Anghong Du",
+        "Nay Aung",
+        "Theodoros N. Arvanitis",
+        "Colin Watts",
+        "Jonathan N. Townend",
+        "Richard P. Steeds",
+        "Joao A. C. Lima",
+        "Steffen E. Petersen"
+      ],
+      "canonical_url": "https://arxiv.org/abs/2612.14050v1",
+      "cluster_sources": [
+        "arXiv - Medical AI and Neuroimaging"
+      ],
+      "description": "Foundation models such as SAM and MedSAM have exhibited strong out-of-distribution generalization for medical image segmentation; however, their reliance on geometric prompts limits their ability to resolve nested anatomical ambiguities...",
+      "event_cluster_id": "0d7dbb5eb101",
+      "fetched_at": "2026-12-10T11:30:40Z",
+      "id": "0d7dbb5eb1019a869880",
+      "image_url": "",
+      "is_breaking": false,
+      "is_long_read": false,
+      "is_must_read": true,
+      "published_at": "2026-12-08T22:26:59Z",
+      "research_track": "medical_neuroimaging",
+      "score": 17,
+      "score_reasons": [
+        "medium source",
+        "published within 48 hours",
+        "major-event keyword: model",
+        "research relevance: PET, medical image",
+        "technical relevance: foundation model"
+      ],
+      "section": "medical_neuroimaging",
+      "source_category": "research",
+      "source_id": "arxiv_medical_neuro",
+      "source_name": "arXiv - Medical AI and Neuroimaging",
+      "title": "GroupMedSAM: Lightweight Text-Guided Medical Image Segmentation via Group Fusion",
+      "url": "https://arxiv.org/abs/2612.14050v1"
+    },
+    {
+      "authors": [
+        "Kushal Vyas",
+        "Daniel Kim",
+        "Tucker Netherton",
+        "Ashok Veeraraghavan",
+        "Guha Balakrishnan"
+      ],
+      "canonical_url": "https://arxiv.org/abs/2612.14041v1",
+      "cluster_sources": [
+        "arXiv - Medical AI and Neuroimaging"
+      ],
+      "description": "Image segmentation is a fundamental task in medical imaging, yet state-of-the-art deep learning models such as U-Nets are often heavily parameterized and resource-intensive. Implicit neural representations (INRs) offer a lightweight,...",
+      "event_cluster_id": "9947bb68fe47",
+      "fetched_at": "2026-12-10T11:30:40Z",
+      "id": "9947bb68fe4779cb83a0",
+      "image_url": "",
+      "is_breaking": false,
+      "is_long_read": false,
+      "is_must_read": true,
+      "published_at": "2026-12-08T22:14:55Z",
+      "research_track": "medical_neuroimaging",
+      "score": 17,
+      "score_reasons": [
+        "medium source",
+        "published within 48 hours",
+        "major-event keyword: model",
+        "research relevance: medical imaging, medical image",
+        "technical relevance: RAG"
+      ],
+      "section": "medical_neuroimaging",
+      "source_category": "research",
+      "source_id": "arxiv_medical_neuro",
+      "source_name": "arXiv - Medical AI and Neuroimaging",
+      "title": "FPGL: A Meta-Learned Implicit Neural Representation Framework for Medical Image Segmentation",
+      "url": "https://arxiv.org/abs/2612.14041v1"
     },
     {
       "also_covered_by": [],
@@ -587,7 +700,7 @@
       ],
       "description": "December 8, 2026 — Google's SOTA Image gen model gets its annual refresh and creeps ever closer to replacing Photoshop",
       "event_cluster_id": "3d6e7e1fd93b",
-      "fetched_at": "2026-12-10T01:03:39Z",
+      "fetched_at": "2026-12-10T11:30:40Z",
       "id": "3d6e7e1fd93bd8f8a217",
       "image_url": "",
       "is_breaking": false,
@@ -640,39 +753,36 @@
       "url": "https://simonwillison.net/2026/Dec/8/earshot"
     },
     {
-      "also_covered_by": [],
-      "authors": [
-        "Shaz Nazar Karumarot"
-      ],
-      "canonical_url": "https://arxiv.org/abs/2612.12899v1",
+      "authors": [],
+      "canonical_url": "https://huggingface.co/blog/qvac/transcribepsy2",
       "cluster_sources": [
-        "arXiv - Medical AI and Neuroimaging"
+        "Hugging Face Blog"
       ],
-      "description": "Deploying deep learning for medical image classification is often constrained by the size of the networks that lead current benchmarks, yet many diagnostic cues are mostly local edges, texture and structures that need not be learned...",
-      "event_cluster_id": "a592767ce8d4",
-      "fetched_at": "2026-12-09T07:53:07Z",
-      "id": "a592767ce8d4807e88b4",
+      "description": "",
+      "event_cluster_id": "83f53d7fcbd4",
+      "fetched_at": "2026-12-10T11:30:40Z",
+      "id": "83f53d7fcbd43b0dff8a",
       "image_url": "",
       "is_breaking": false,
       "is_long_read": false,
-      "is_must_read": true,
-      "published_at": "2026-12-08T10:39:48Z",
-      "research_track": "medical_neuroimaging",
-      "score": 16,
+      "is_must_read": false,
+      "published_at": "2026-12-10T09:18:08Z",
+      "research_track": "",
+      "score": 15,
       "score_reasons": [
-        "medium source",
-        "published within 24 hours",
-        "major-event keyword: benchmark",
-        "research relevance: medical image"
+        "high source",
+        "published within 6 hours",
+        "major-event keyword: GPU"
       ],
-      "section": "medical_neuroimaging",
-      "source_category": "research",
-      "source_id": "arxiv_medical_neuro",
-      "source_name": "arXiv - Medical AI and Neuroimaging",
-      "title": "A Differentiable Polar Histogram Front End for Ultra-Lightweight Medical Image Classification",
-      "url": "https://arxiv.org/abs/2612.12899v1"
+      "section": "business_policy",
+      "source_category": "engineering",
+      "source_id": "huggingface_blog",
+      "source_name": "Hugging Face Blog",
+      "title": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
+      "url": "https://huggingface.co/blog/qvac/transcribepsy2"
     },
     {
+      "also_covered_by": [],
       "authors": [],
       "canonical_url": "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx",
       "cluster_sources": [
@@ -955,6 +1065,117 @@
       "url": "https://arxiv.org/abs/2612.11575"
     },
     {
+      "authors": [
+        "Xvyuan Liu",
+        "Honglin Zhang",
+        "Zhiheng Zheng",
+        "Zhaolu Wang",
+        "Zhuohang Li",
+        "Jingbo Xu",
+        "Yuwei Du",
+        "Jianjie Fang"
+      ],
+      "canonical_url": "https://arxiv.org/abs/2612.15470v1",
+      "cluster_sources": [
+        "arXiv - Multimodal and Foundation Models"
+      ],
+      "description": "Turning generalist vision-language models into native robot-use agents via online reinforcement learning promises to unify reasoning and physical control without demonstrations or bespoke action heads. Yet existing end-to-end RL...",
+      "event_cluster_id": "a9304469ed89",
+      "fetched_at": "2026-12-10T11:30:40Z",
+      "id": "a9304469ed895a705b5a",
+      "image_url": "",
+      "is_breaking": false,
+      "is_long_read": false,
+      "is_must_read": false,
+      "published_at": "2026-12-09T18:51:44Z",
+      "research_track": "multimodal_foundation",
+      "score": 14,
+      "score_reasons": [
+        "medium source",
+        "published within 24 hours",
+        "major-event keyword: model",
+        "technical relevance: vision-language, agent, reasoning"
+      ],
+      "section": "multimodal_foundation",
+      "source_category": "research",
+      "source_id": "arxiv_multimodal",
+      "source_name": "arXiv - Multimodal and Foundation Models",
+      "title": "Phycoder: Physical Coding Model via Efficient Reinforcement Learning for Generalizable and Native Robot-Use",
+      "url": "https://arxiv.org/abs/2612.15470v1"
+    },
+    {
+      "authors": [
+        "Hongrui Yin",
+        "Hongyang Zhang",
+        "Ziyi Wang",
+        "Man On Pun"
+      ],
+      "canonical_url": "https://arxiv.org/abs/2612.15437v1",
+      "cluster_sources": [
+        "arXiv - Multimodal and Foundation Models"
+      ],
+      "description": "Self-supervised cross-view geo-localization aims to learn cross-view representations without using paired training data. Existing synthesis-assisted methods leverage a synthetic view to initialize cross-view correspondence and further...",
+      "event_cluster_id": "f18c84ad69fd",
+      "fetched_at": "2026-12-10T11:30:40Z",
+      "id": "f18c84ad69fddad0df78",
+      "image_url": "",
+      "is_breaking": false,
+      "is_long_read": false,
+      "is_must_read": false,
+      "published_at": "2026-12-09T18:34:28Z",
+      "research_track": "multimodal_foundation",
+      "score": 14,
+      "score_reasons": [
+        "medium source",
+        "published within 24 hours",
+        "major-event keyword: training",
+        "technical relevance: self-supervised, RAG"
+      ],
+      "section": "multimodal_foundation",
+      "source_category": "research",
+      "source_id": "arxiv_multimodal",
+      "source_name": "arXiv - Multimodal and Foundation Models",
+      "title": "Sketch First, Details Later: Reliability-Guided Self-Supervised Cross-View Geo-Localization",
+      "url": "https://arxiv.org/abs/2612.15437v1"
+    },
+    {
+      "authors": [
+        "Yuanhao Ban",
+        "Hengguang Zhou",
+        "Jiaqi Feng",
+        "Xiaohuan Pei",
+        "Justin Cui",
+        "Cho-Jui Hsieh"
+      ],
+      "canonical_url": "https://arxiv.org/abs/2612.15424v1",
+      "cluster_sources": [
+        "arXiv - Multimodal and Foundation Models"
+      ],
+      "description": "Multimodal models typically require a dedicated encoder and alignment training for each new modality. We introduce OmniSyntax, a training-free framework that represents images, video, audio, 3D scans, and robot scenes as executable...",
+      "event_cluster_id": "f7dada5697f6",
+      "fetched_at": "2026-12-10T11:30:40Z",
+      "id": "f7dada5697f60f594df3",
+      "image_url": "",
+      "is_breaking": false,
+      "is_long_read": false,
+      "is_must_read": false,
+      "published_at": "2026-12-09T18:24:07Z",
+      "research_track": "multimodal_foundation",
+      "score": 14,
+      "score_reasons": [
+        "medium source",
+        "published within 24 hours",
+        "major-event keyword: model, training",
+        "technical relevance: multimodal, agent"
+      ],
+      "section": "multimodal_foundation",
+      "source_category": "research",
+      "source_id": "arxiv_multimodal",
+      "source_name": "arXiv - Multimodal and Foundation Models",
+      "title": "OmniSyntax: Code as a Unified Multimodal Representation for Agents",
+      "url": "https://arxiv.org/abs/2612.15424v1"
+    },
+    {
       "also_covered_by": [],
       "authors": [],
       "canonical_url": "https://simonwillison.net/2026/Dec/9/dbshare-town",
@@ -1102,225 +1323,35 @@
       "url": "https://arxiv.org/abs/2612.13684v1"
     },
     {
-      "also_covered_by": [],
-      "authors": [
-        "Yaoyin Zhang",
-        "Chongjun Tu",
-        "Zhibo Wang",
-        "Wei Cheng",
-        "Shuang Li",
-        "Difan Zou",
-        "Gang Yu"
-      ],
-      "canonical_url": "https://arxiv.org/abs/2612.13675v1",
-      "cluster_sources": [
-        "arXiv - Multimodal and Foundation Models"
-      ],
-      "description": "As agents built on foundation models take on complex interactive tasks, getting more supervision out of a limited number of environment interactions has become important for reinforcement learning (RL) of such agents. Auxiliary...",
-      "event_cluster_id": "8763e3368282",
-      "fetched_at": "2026-12-09T07:53:07Z",
-      "id": "8763e3368282e329452f",
-      "image_url": "",
-      "is_breaking": false,
-      "is_long_read": false,
-      "is_must_read": false,
-      "published_at": "2026-12-08T18:54:25Z",
-      "research_track": "multimodal_foundation",
-      "score": 14,
-      "score_reasons": [
-        "medium source",
-        "published within 24 hours",
-        "major-event keyword: model",
-        "technical relevance: foundation model, agent"
-      ],
-      "section": "multimodal_foundation",
-      "source_category": "research",
-      "source_id": "arxiv_multimodal",
-      "source_name": "arXiv - Multimodal and Foundation Models",
-      "title": "OSCP: Ordered State-Change Prediction for Reinforcement Learning of Agents",
-      "url": "https://arxiv.org/abs/2612.13675v1"
-    },
-    {
-      "also_covered_by": [],
-      "authors": [
-        "Yong Sheng Koay",
-        "Thorsten Glüsenkamp",
-        "Stefano Moretti",
-        "Prashant Singh"
-      ],
-      "canonical_url": "https://arxiv.org/abs/2612.13657v1",
-      "cluster_sources": [
-        "arXiv - Multimodal and Foundation Models"
-      ],
-      "description": "Collider simulations jointly encode whether an event is signal or background, the physics parameters governing signal events, and the kinematics used to define the signal regions. Standard pipelines with machine learning treat these as...",
-      "event_cluster_id": "074a8332a985",
-      "fetched_at": "2026-12-09T07:53:07Z",
-      "id": "074a8332a9850d8b0166",
-      "image_url": "",
-      "is_breaking": false,
-      "is_long_read": false,
-      "is_must_read": false,
-      "published_at": "2026-12-08T18:38:55Z",
-      "research_track": "multimodal_foundation",
-      "score": 14,
-      "score_reasons": [
-        "medium source",
-        "published within 24 hours",
-        "major-event keyword: inference",
-        "technical relevance: inference, evaluation"
-      ],
-      "section": "multimodal_foundation",
-      "source_category": "research",
-      "source_id": "arxiv_multimodal",
-      "source_name": "arXiv - Multimodal and Foundation Models",
-      "title": "Multitask, Every Region, All at Once: Region-Conditioned Simulation-Based Inference with Signal Detection and Region Evaluation at Colliders",
-      "url": "https://arxiv.org/abs/2612.13657v1"
-    },
-    {
-      "also_covered_by": [],
-      "authors": [
-        "Sweta Jena",
-        "Shruthi Muthukumar",
-        "Adithya Casichetty Addepalli",
-        "Likhit Bhogadi",
-        "Ronit Jalihal",
-        "Hemang Jain",
-        "Ponnurangam Kumaraguru"
-      ],
-      "canonical_url": "https://arxiv.org/abs/2612.13645v1",
-      "cluster_sources": [
-        "arXiv - Multimodal and Foundation Models"
-      ],
-      "description": "Vision Language Action (VLA) models map multimodal inputs to robot actions, yet their interpretability remains critically underexplored (unlike in LLMs and VLMs) despite the direct physical consequences of failures. Furthermore, the...",
-      "event_cluster_id": "8d8f8ccb0ace",
-      "fetched_at": "2026-12-09T07:53:07Z",
-      "id": "8d8f8ccb0ace450266f9",
-      "image_url": "",
-      "is_breaking": false,
-      "is_long_read": false,
-      "is_must_read": false,
-      "published_at": "2026-12-08T18:28:55Z",
-      "research_track": "multimodal_foundation",
-      "score": 14,
-      "score_reasons": [
-        "medium source",
-        "published within 24 hours",
-        "major-event keyword: model, inference",
-        "technical relevance: multimodal, VLM, inference"
-      ],
-      "section": "multimodal_foundation",
-      "source_category": "research",
-      "source_id": "arxiv_multimodal",
-      "source_name": "arXiv - Multimodal and Foundation Models",
-      "title": "Controlling Robot Behavior at Inference Time: Weights-based SAE Steering in Vision Language Action Models",
-      "url": "https://arxiv.org/abs/2612.13645v1"
-    },
-    {
-      "also_covered_by": [],
-      "authors": [
-        "Domenic Di Francesco",
-        "Adam Sobey",
-        "Christopher Nathan"
-      ],
-      "canonical_url": "https://arxiv.org/abs/2612.13586v1",
-      "cluster_sources": [
-        "arXiv - Medical AI and Neuroimaging"
-      ],
-      "description": "Complex models, including deep neural networks, reinforcement learning policies, learned surrogates, large language models and other foundation models are increasingly deployed where their outputs have significant consequences:...",
-      "event_cluster_id": "9c3050f3a5f5",
-      "fetched_at": "2026-12-09T07:53:07Z",
-      "id": "9c3050f3a5f5db3d7a34",
-      "image_url": "",
-      "is_breaking": false,
-      "is_long_read": false,
-      "is_must_read": false,
-      "published_at": "2026-12-08T17:45:40Z",
-      "research_track": "medical_neuroimaging",
-      "score": 14,
-      "score_reasons": [
-        "medium source",
-        "published within 24 hours",
-        "major-event keyword: model",
-        "technical relevance: foundation model"
-      ],
-      "section": "medical_neuroimaging",
-      "source_category": "research",
-      "source_id": "arxiv_medical_neuro",
-      "source_name": "arXiv - Medical AI and Neuroimaging",
-      "title": "Interpreting adversarial evidence in risk-based assurance of complex models",
-      "url": "https://arxiv.org/abs/2612.13586v1"
-    },
-    {
-      "also_covered_by": [],
       "authors": [
         "swyx .ai"
       ],
-      "canonical_url": "https://latent.space/p/ainews-top-100-papers-of-2026-and-neurips-2026-field-report",
+      "canonical_url": "https://latent.space/p/ainews-the-race-for-the-personal-superintelligence-muse-30m-mau-32-d14-retention-beating-chatgpt-mus",
       "cluster_sources": [
         "Latent Space"
       ],
-      "description": "December 7, 2026 — Sydney field notes and four papers worth reading from our NeurIPS episode with alphaXiv.",
-      "event_cluster_id": "79cdecd955bd",
-      "fetched_at": "2026-12-08T08:31:25Z",
-      "id": "79cdecd955bd0b919cb7",
+      "description": "December 9, 2026 — Muse leads on retention? The investor who shared the numbers had Instinct call the tow truck.",
+      "event_cluster_id": "3fba89d3e647",
+      "fetched_at": "2026-12-10T11:30:40Z",
+      "id": "3fba89d3e647e64dd0e6",
       "image_url": "",
       "is_breaking": false,
       "is_long_read": true,
       "is_must_read": false,
-      "published_at": "2026-12-08T04:26:52Z",
+      "published_at": "2026-12-10T04:44:23Z",
       "research_track": "",
-      "score": 14,
+      "score": 13,
       "score_reasons": [
         "high source",
-        "published within 6 hours",
+        "published within 24 hours",
         "long-read source"
       ],
       "section": "long_reads",
       "source_category": "long-read",
       "source_id": "latent_space",
       "source_name": "Latent Space",
-      "title": "[AINews] Top 100 Papers of 2026 and  NeurIPS 2026 field report",
-      "url": "https://latent.space/p/ainews-top-100-papers-of-2026-and-neurips-2026-field-report"
-    },
-    {
-      "also_covered_by": [],
-      "authors": [
-        "Naren Akash",
-        "Ratna Kumar Natta",
-        "Shriti Raj",
-        "Mohit Jain",
-        "Gaurav Mojasia",
-        "Juhi Rais",
-        "Gnapika Chowdary",
-        "Krutali Khokhar"
-      ],
-      "canonical_url": "https://arxiv.org/abs/2612.13360v1",
-      "cluster_sources": [
-        "arXiv - Medical AI and Neuroimaging"
-      ],
-      "description": "AI ambient scribes transcribe the conversation between physician and patient and generate a clinical note from it. Most studies of these systems come from the United States and Europe and focus on the generated note. We investigate how...",
-      "event_cluster_id": "fb6b407853b2",
-      "fetched_at": "2026-12-09T07:53:07Z",
-      "id": "fb6b407853b2fd0d982d",
-      "image_url": "",
-      "is_breaking": false,
-      "is_long_read": false,
-      "is_must_read": false,
-      "published_at": "2026-12-08T15:24:09Z",
-      "research_track": "medical_neuroimaging",
-      "score": 13,
-      "score_reasons": [
-        "medium source",
-        "published within 24 hours",
-        "technical relevance: agent",
-        "startup/product signal: API"
-      ],
-      "section": "medical_neuroimaging",
-      "source_category": "research",
-      "source_id": "arxiv_medical_neuro",
-      "source_name": "arXiv - Medical AI and Neuroimaging",
-      "title": "Ambient Scribing as a Contrast Agent for Clinical Documentation",
-      "url": "https://arxiv.org/abs/2612.13360v1"
+      "title": "[AINews] The Race for the Personal Superintelligence: Muse ~30M MAU, 32% D14 Retention, beating ChatGPT, Muse Charm positive reviews",
+      "url": "https://latent.space/p/ainews-the-race-for-the-personal-superintelligence-muse-30m-mau-32-d14-retention-beating-chatgpt-mus"
     },
     {
       "also_covered_by": [],
@@ -1384,12 +1415,12 @@
     }
   ],
   "date_label": "Thursday, December 10, 2026",
-  "generated_at": "2026-12-10T01:03:39Z",
+  "generated_at": "2026-12-10T11:30:40Z",
   "summary": {
     "duplicates_removed": 0,
     "failed_sources": 1,
-    "fetched_items": 203,
-    "retained_items": 41,
+    "fetched_items": 207,
+    "retained_items": 42,
     "successful_sources": 20
   },
   "timezone": "Asia/Bangkok"
