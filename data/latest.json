@@ -34,40 +34,6 @@
     {
       "also_covered_by": [],
       "authors": [
-        "Lucas Ropek"
-      ],
-      "canonical_url": "https://techcrunch.com/2026/12/09/former-product-chief-at-x-launches-trust-infrastructure-startup-called-foil",
-      "cluster_sources": [
-        "TechCrunch AI"
-      ],
-      "description": "A new startup seeks to help companies tell the difference between good bots and bad bots, as agents increasingly become integrated into the flow of digital life.",
-      "event_cluster_id": "f48466bfe411",
-      "fetched_at": "2026-12-10T01:03:39Z",
-      "id": "f48466bfe411d04bdbeb",
-      "image_url": "",
-      "is_breaking": true,
-      "is_long_read": false,
-      "is_must_read": true,
-      "published_at": "2026-12-09T22:26:39Z",
-      "research_track": "",
-      "score": 20,
-      "score_reasons": [
-        "high source",
-        "published within 6 hours",
-        "major-event keyword: launch",
-        "technical relevance: agent",
-        "startup/product signal: startup, launches, product"
-      ],
-      "section": "startup_product",
-      "source_category": "industry",
-      "source_id": "techcrunch_ai",
-      "source_name": "TechCrunch AI",
-      "title": "Former product chief at X launches trust infrastructure startup called Foil",
-      "url": "https://techcrunch.com/2026/12/09/former-product-chief-at-x-launches-trust-infrastructure-startup-called-foil"
-    },
-    {
-      "also_covered_by": [],
-      "authors": [
         "Gayatri Deshmukh",
         "Onkar Susladkar",
         "Kiet A. Nguyen",
@@ -148,6 +114,97 @@
       "url": "https://arxiv.org/abs/2612.16740v1"
     },
     {
+      "authors": [
+        "swyx .ai"
+      ],
+      "canonical_url": "https://latent.space/p/ainews-template-substack-style-02ee96225573512b",
+      "cluster_sources": [
+        "Latent Space"
+      ],
+      "description": "December 10, 2026 — The TRACE Act has different rules for the person who uploads the weights and the one who downloads them.",
+      "event_cluster_id": "240177be74fd",
+      "fetched_at": "2026-12-12T03:40:04Z",
+      "id": "240177be74fdc221a7dd",
+      "image_url": "",
+      "is_breaking": false,
+      "is_long_read": true,
+      "is_must_read": true,
+      "published_at": "2026-12-12T01:57:00Z",
+      "research_track": "",
+      "score": 17,
+      "score_reasons": [
+        "high source",
+        "published within 6 hours",
+        "technical relevance: open weights",
+        "long-read source"
+      ],
+      "section": "long_reads",
+      "source_category": "long-read",
+      "source_id": "latent_space",
+      "source_name": "Latent Space",
+      "title": "[AINews] TRACE Act tracks Open Weights Downloads",
+      "url": "https://latent.space/p/ainews-template-substack-style-02ee96225573512b"
+    },
+    {
+      "authors": [],
+      "canonical_url": "https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette",
+      "cluster_sources": [
+        "Simon Willison"
+      ],
+      "description": "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11) The datasette-graphql plugin adds a GraphQL endpoint to Datasette, so you can run GraphQL queries against your data in SQLite. The latest...",
+      "event_cluster_id": "3767ebdca3f4",
+      "fetched_at": "2026-12-12T03:40:04Z",
+      "id": "3767ebdca3f4fd606b15",
+      "image_url": "",
+      "is_breaking": false,
+      "is_long_read": false,
+      "is_must_read": true,
+      "published_at": "2026-12-11T23:52:35Z",
+      "research_track": "",
+      "score": 17,
+      "score_reasons": [
+        "critical source",
+        "published within 6 hours",
+        "technical relevance: agent"
+      ],
+      "section": "ai_engineering",
+      "source_category": "engineering",
+      "source_id": "simon_willison",
+      "source_name": "Simon Willison",
+      "title": "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)",
+      "url": "https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette"
+    },
+    {
+      "authors": [],
+      "canonical_url": "https://simonwillison.net/2026/Dec/11/gpt-63-astra",
+      "cluster_sources": [
+        "Simon Willison"
+      ],
+      "description": "GPT-6.3 Astra Presumably OpenAI's last flagship model of 2026? It looks like it's a really good one. OpenAI's self-reported benchmarks are strong: On Terminal-Bench 4.1, GPT‑6.3 Astra scores higher than both Gemini 4 Neon and Claude Fable..",
+      "event_cluster_id": "7ffe01c610ec",
+      "fetched_at": "2026-12-12T03:40:04Z",
+      "id": "7ffe01c610ece69a8581",
+      "image_url": "https://static.simonwillison.net/static/2026/astra-6.3-xhigh.webp",
+      "is_breaking": false,
+      "is_long_read": false,
+      "is_must_read": true,
+      "published_at": "2026-12-11T22:30:41Z",
+      "research_track": "",
+      "score": 17,
+      "score_reasons": [
+        "critical source",
+        "published within 6 hours",
+        "major-event keyword: model, benchmark"
+      ],
+      "section": "ai_engineering",
+      "source_category": "engineering",
+      "source_id": "simon_willison",
+      "source_name": "Simon Willison",
+      "title": "GPT-6.3 Astra",
+      "url": "https://simonwillison.net/2026/Dec/11/gpt-63-astra"
+    },
+    {
+      "also_covered_by": [],
       "authors": [
         "Tim De Chant"
       ],
@@ -310,66 +367,36 @@
     },
     {
       "also_covered_by": [],
-      "authors": [],
-      "canonical_url": "https://simonwillison.net/2026/Dec/9/running-local-llms",
-      "cluster_sources": [
-        "Simon Willison"
-      ],
-      "description": "Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9) datasette-llama-server is a brand new plugin for Datasette that uses a llama-server subprocess (from llama.cpp ) to serve local models that..",
-      "event_cluster_id": "f85627619834",
-      "fetched_at": "2026-12-10T01:03:39Z",
-      "id": "f85627619834ce689027",
-      "image_url": "",
-      "is_breaking": false,
-      "is_long_read": false,
-      "is_must_read": true,
-      "published_at": "2026-12-09T23:56:27Z",
-      "research_track": "",
-      "score": 17,
-      "score_reasons": [
-        "critical source",
-        "published within 6 hours",
-        "major-event keyword: model"
-      ],
-      "section": "ai_engineering",
-      "source_category": "engineering",
-      "source_id": "simon_willison",
-      "source_name": "Simon Willison",
-      "title": "Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9)",
-      "url": "https://simonwillison.net/2026/Dec/9/running-local-llms"
-    },
-    {
-      "also_covered_by": [],
       "authors": [
-        "Julie Bort"
+        "Rebecca Bellan"
       ],
-      "canonical_url": "https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z",
+      "canonical_url": "https://techcrunch.com/2026/12/09/billionaire-investor-chamath-palihapitiya-is-betting-arizona-will-be-the-next-ai-data-center-hotspot",
       "cluster_sources": [
         "TechCrunch AI"
       ],
-      "description": "Valkai, a startup run by 29-year-old Vignesh Rajendran, announced a Series B round of funding on Wednesday that values the nearly two-year-old company at $1.5 billion.",
-      "event_cluster_id": "98e9787837f4",
-      "fetched_at": "2026-12-10T01:03:39Z",
-      "id": "98e9787837f4dbf724b2",
+      "description": "Chamath Palihapitiya and Anita Verma-Lallian are betting hundreds of millions on Arizona becoming the next AI infrastructure hub, as power constraints and community opposition threaten data center development across the country.",
+      "event_cluster_id": "f7f304ddc43b",
+      "fetched_at": "2026-12-09T18:18:03Z",
+      "id": "f7f304ddc43b4d55fe70",
       "image_url": "",
       "is_breaking": false,
       "is_long_read": false,
       "is_must_read": true,
-      "published_at": "2026-12-09T22:19:32Z",
+      "published_at": "2026-12-09T16:30:00Z",
       "research_track": "",
       "score": 17,
       "score_reasons": [
         "high source",
         "published within 6 hours",
-        "major-event keyword: funding",
-        "startup/product signal: startup, funding"
+        "major-event keyword: data center",
+        "startup/product signal: API"
       ],
-      "section": "startup_product",
+      "section": "business_policy",
       "source_category": "industry",
       "source_id": "techcrunch_ai",
       "source_name": "TechCrunch AI",
-      "title": "AI drug discovery startup Valkai hits $1.5B valuation after checks from Sequoia, Index, a16z",
-      "url": "https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z"
+      "title": "Billionaire investor Chamath Palihapitiya is betting Arizona will be the next AI data center hotspot",
+      "url": "https://techcrunch.com/2026/12/09/billionaire-investor-chamath-palihapitiya-is-betting-arizona-will-be-the-next-ai-data-center-hotspot"
     },
     {
       "also_covered_by": [],
@@ -436,6 +463,70 @@
     },
     {
       "authors": [
+        "mfrw"
+      ],
+      "canonical_url": "https://netflixtechblog.com/inference-in-netflixs-model-serving-from-classical-ml-to-llms-28ba6b9b08f1",
+      "cluster_sources": [
+        "Hacker News"
+      ],
+      "description": "Hacker News discussion",
+      "event_cluster_id": "e6ab9f2d1d09",
+      "fetched_at": "2026-12-12T03:40:04Z",
+      "id": "hn-50862311",
+      "image_url": "",
+      "is_breaking": false,
+      "is_long_read": false,
+      "is_must_read": false,
+      "published_at": "2026-12-12T03:23:44Z",
+      "research_track": "",
+      "score": 15,
+      "score_reasons": [
+        "medium source",
+        "published within 6 hours",
+        "major-event keyword: model, inference",
+        "technical relevance: inference, serving"
+      ],
+      "section": "ai_engineering",
+      "source_category": "community",
+      "source_id": "hacker_news",
+      "source_name": "Hacker News",
+      "title": "Inference in Netflix's Model Serving: From Classical ML to LLMs",
+      "url": "https://netflixtechblog.com/inference-in-netflixs-model-serving-from-classical-ml-to-llms-28ba6b9b08f1"
+    },
+    {
+      "authors": [
+        "Lucas Ropek"
+      ],
+      "canonical_url": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot",
+      "cluster_sources": [
+        "TechCrunch AI"
+      ],
+      "description": "Hyprlabs, the company co-founded by Tim Kentley-Klay, says it's committed to a business model that eliminates delivery fees for customers.",
+      "event_cluster_id": "491ca8157d3b",
+      "fetched_at": "2026-12-12T03:40:04Z",
+      "id": "491ca8157d3b32635963",
+      "image_url": "",
+      "is_breaking": false,
+      "is_long_read": false,
+      "is_must_read": false,
+      "published_at": "2026-12-12T00:11:21Z",
+      "research_track": "",
+      "score": 15,
+      "score_reasons": [
+        "high source",
+        "published within 6 hours",
+        "major-event keyword: model"
+      ],
+      "section": "ai_engineering",
+      "source_category": "industry",
+      "source_id": "techcrunch_ai",
+      "source_name": "TechCrunch AI",
+      "title": "Zoox co-founder’s newest project is a shape-shifting delivery robot",
+      "url": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot"
+    },
+    {
+      "also_covered_by": [],
+      "authors": [
         "Tim De Chant"
       ],
       "canonical_url": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints",
@@ -464,6 +555,38 @@
       "source_name": "TechCrunch AI",
       "title": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
       "url": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints"
+    },
+    {
+      "also_covered_by": [],
+      "authors": [
+        "Rebecca Bellan"
+      ],
+      "canonical_url": "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai",
+      "cluster_sources": [
+        "TechCrunch AI"
+      ],
+      "description": "U.S. officials are exploring “soft nationalization” of AI, but foreign citizenship, drug use, and unconventional lifestyles could complicate security clearances for some of Silicon Valley’s most sought-after frontier AI researchers.",
+      "event_cluster_id": "9dbc0fd0b014",
+      "fetched_at": "2026-12-11T21:18:03Z",
+      "id": "9dbc0fd0b014748eccc3",
+      "image_url": "",
+      "is_breaking": false,
+      "is_long_read": false,
+      "is_must_read": false,
+      "published_at": "2026-12-11T16:05:06Z",
+      "research_track": "",
+      "score": 15,
+      "score_reasons": [
+        "high source",
+        "published within 6 hours",
+        "major-event keyword: security"
+      ],
+      "section": "ai_engineering",
+      "source_category": "industry",
+      "source_id": "techcrunch_ai",
+      "source_name": "TechCrunch AI",
+      "title": "Sex, drugs, and security clearances: The trouble with nationalizing AI",
+      "url": "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai"
     },
     {
       "also_covered_by": [],
@@ -554,6 +677,38 @@
       "source_name": "Hugging Face Blog",
       "title": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
       "url": "https://huggingface.co/blog/qvac/transcribepsy2"
+    },
+    {
+      "authors": [
+        "aiexplore369"
+      ],
+      "canonical_url": "https://singhpratech.github.io/gpuviewer",
+      "cluster_sources": [
+        "Hacker News"
+      ],
+      "description": "Hacker News discussion",
+      "event_cluster_id": "0a95911de6a7",
+      "fetched_at": "2026-12-12T03:40:04Z",
+      "id": "hn-50862231",
+      "image_url": "",
+      "is_breaking": false,
+      "is_long_read": false,
+      "is_must_read": false,
+      "published_at": "2026-12-12T03:10:52Z",
+      "research_track": "",
+      "score": 14,
+      "score_reasons": [
+        "medium source",
+        "published within 6 hours",
+        "major-event keyword: GPU",
+        "startup/product signal: Show HN"
+      ],
+      "section": "startup_product",
+      "source_category": "community",
+      "source_id": "hacker_news",
+      "source_name": "Hacker News",
+      "title": "Show HN: Gpuviewer – a GPU task manager that remembers what happened",
+      "url": "https://singhpratech.github.io/gpuviewer"
     },
     {
       "authors": [
@@ -652,37 +807,7 @@
       "url": "https://gottheimer.house.gov/posts/release-gottheimer-moolenaar-introduce-bipartisan-legislation-to-stop-cybercriminals-from-using-open-source-ai-hacking-tools"
     },
     {
-      "authors": [
-        "petethomas"
-      ],
-      "canonical_url": "https://www.bloomberg.com/news/articles/2026-12-10/texas-grid-postpones-18-ai-projects-in-abbott-mandated-audit",
-      "cluster_sources": [
-        "Hacker News"
-      ],
-      "description": "Hacker News discussion",
-      "event_cluster_id": "7273a74d206c",
-      "fetched_at": "2026-12-11T03:47:01Z",
-      "id": "hn-50848157",
-      "image_url": "",
-      "is_breaking": false,
-      "is_long_read": false,
-      "is_must_read": false,
-      "published_at": "2026-12-11T03:23:22Z",
-      "research_track": "",
-      "score": 14,
-      "score_reasons": [
-        "medium source",
-        "published within 6 hours",
-        "research relevance: PET"
-      ],
-      "section": "ai_engineering",
-      "source_category": "community",
-      "source_id": "hacker_news",
-      "source_name": "Hacker News",
-      "title": "Texas Grid's Delay of 18 Projects Risks Adding to AI Fears",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-10/texas-grid-postpones-18-ai-projects-in-abbott-mandated-audit"
-    },
-    {
+      "also_covered_by": [],
       "authors": [],
       "canonical_url": "https://pytorch.org/blog/save-the-dates-for-pytorch-conferences-in-2027",
       "cluster_sources": [
@@ -739,38 +864,6 @@
       "source_name": "Simon Willison",
       "title": "sqlite-utils migrations, for repeatably applying schema changes to a SQLite database (Advent Day 10)",
       "url": "https://simonwillison.net/2026/Dec/10/sqlite-utils-migrations"
-    },
-    {
-      "authors": [
-        "odig"
-      ],
-      "canonical_url": "https://github.com/usehoplite/cine3",
-      "cluster_sources": [
-        "Hacker News"
-      ],
-      "description": "Hacker News discussion",
-      "event_cluster_id": "acfd8dcf0742",
-      "fetched_at": "2026-12-11T03:47:01Z",
-      "id": "hn-50846072",
-      "image_url": "",
-      "is_breaking": false,
-      "is_long_read": false,
-      "is_must_read": false,
-      "published_at": "2026-12-10T23:10:45Z",
-      "research_track": "",
-      "score": 14,
-      "score_reasons": [
-        "medium source",
-        "published within 6 hours",
-        "technical relevance: agent",
-        "startup/product signal: product, Show HN"
-      ],
-      "section": "startup_product",
-      "source_category": "community",
-      "source_id": "hacker_news",
-      "source_name": "Hacker News",
-      "title": "Show HN: Cinema Production Environment for Agents",
-      "url": "https://github.com/usehoplite/cine3"
     },
     {
       "also_covered_by": [],
@@ -1006,125 +1099,6 @@
     },
     {
       "also_covered_by": [],
-      "authors": [],
-      "canonical_url": "https://huggingface.co/blog/color-speech",
-      "cluster_sources": [
-        "Hugging Face Blog"
-      ],
-      "description": "",
-      "event_cluster_id": "e139230d88f7",
-      "fetched_at": "2026-12-10T20:03:35Z",
-      "id": "e139230d88f71be26c8c",
-      "image_url": "",
-      "is_breaking": false,
-      "is_long_read": false,
-      "is_must_read": false,
-      "published_at": "2026-12-10T00:00:00Z",
-      "research_track": "",
-      "score": 14,
-      "score_reasons": [
-        "high source",
-        "published within 24 hours",
-        "major-event keyword: model"
-      ],
-      "section": "ai_engineering",
-      "source_category": "engineering",
-      "source_id": "huggingface_blog",
-      "source_name": "Hugging Face Blog",
-      "title": "Accelerating Color’s beta development with open models",
-      "url": "https://huggingface.co/blog/color-speech"
-    },
-    {
-      "also_covered_by": [],
-      "authors": [],
-      "canonical_url": "https://huggingface.co/blog/evaleval-eu-ai-office",
-      "cluster_sources": [
-        "Hugging Face Blog"
-      ],
-      "description": "",
-      "event_cluster_id": "361e2de483d0",
-      "fetched_at": "2026-12-10T20:03:35Z",
-      "id": "361e2de483d07cc46886",
-      "image_url": "",
-      "is_breaking": false,
-      "is_long_read": false,
-      "is_must_read": false,
-      "published_at": "2026-12-10T00:00:00Z",
-      "research_track": "",
-      "score": 14,
-      "score_reasons": [
-        "high source",
-        "published within 24 hours",
-        "technical relevance: evaluation"
-      ],
-      "section": "ai_engineering",
-      "source_category": "engineering",
-      "source_id": "huggingface_blog",
-      "source_name": "Hugging Face Blog",
-      "title": "Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations",
-      "url": "https://huggingface.co/blog/evaleval-eu-ai-office"
-    },
-    {
-      "also_covered_by": [],
-      "authors": [],
-      "canonical_url": "https://pytorch.org/blog/meta-and-nvidia-accelerate-a-muse-spark-open-pretraining-workload-4x-on-vera-rubin-nvl72-with-torchtitan",
-      "cluster_sources": [
-        "PyTorch Blog"
-      ],
-      "description": "",
-      "event_cluster_id": "490e626b5cfe",
-      "fetched_at": "2026-12-10T20:03:35Z",
-      "id": "490e626b5cfe6b6168ed",
-      "image_url": "",
-      "is_breaking": false,
-      "is_long_read": false,
-      "is_must_read": false,
-      "published_at": "2026-12-10T00:00:00Z",
-      "research_track": "",
-      "score": 14,
-      "score_reasons": [
-        "high source",
-        "published within 24 hours",
-        "major-event keyword: training"
-      ],
-      "section": "business_policy",
-      "source_category": "engineering",
-      "source_id": "pytorch_blog",
-      "source_name": "PyTorch Blog",
-      "title": "Meta and NVIDIA Accelerate a Muse Spark Open Pretraining Workload 4× on Vera Rubin NVL72 with TorchTitan",
-      "url": "https://pytorch.org/blog/meta-and-nvidia-accelerate-a-muse-spark-open-pretraining-workload-4x-on-vera-rubin-nvl72-with-torchtitan"
-    },
-    {
-      "also_covered_by": [],
-      "authors": [],
-      "canonical_url": "https://pytorch.org/blog/pytorch-profiler-integration-with-spyre",
-      "cluster_sources": [
-        "PyTorch Blog"
-      ],
-      "description": "",
-      "event_cluster_id": "6ef7ad635433",
-      "fetched_at": "2026-12-10T20:03:35Z",
-      "id": "6ef7ad6354333171c03b",
-      "image_url": "",
-      "is_breaking": false,
-      "is_long_read": false,
-      "is_must_read": false,
-      "published_at": "2026-12-10T00:00:00Z",
-      "research_track": "",
-      "score": 14,
-      "score_reasons": [
-        "high source",
-        "published within 24 hours",
-        "technical relevance: PyTorch"
-      ],
-      "section": "ai_engineering",
-      "source_category": "engineering",
-      "source_id": "pytorch_blog",
-      "source_name": "PyTorch Blog",
-      "title": "PyTorch Profiler Integration with Spyre",
-      "url": "https://pytorch.org/blog/pytorch-profiler-integration-with-spyre"
-    },
-    {
       "authors": [
         "Thomas Macaulay"
       ],
@@ -1134,7 +1108,7 @@
       ],
       "description": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. AI is infiltrating IVF. We don’t know if it’s actually helping. Artificial intelligence is rapidly...",
       "event_cluster_id": "1cf2121ae87b",
-      "fetched_at": "2026-12-11T21:18:03Z",
+      "fetched_at": "2026-12-12T03:40:04Z",
       "id": "1cf2121ae87bd13a467b",
       "image_url": "",
       "is_breaking": false,
@@ -1223,31 +1197,31 @@
     {
       "also_covered_by": [],
       "authors": [],
-      "canonical_url": "https://simonwillison.net/2026/Dec/10/donate",
+      "canonical_url": "https://huggingface.co/blog/training-swarms-part-2",
       "cluster_sources": [
-        "Simon Willison"
+        "Hugging Face Blog"
       ],
-      "description": "PSF Fundraiser campaign for 2026 Our Python Software Foundation annual fundraiser page now has a tool for making your own snake! Here's mine - I decided to recreate myself as a karaoke snake: Great work by Cristián Maureira-Fredes, Georgi..",
-      "event_cluster_id": "349341b279e8",
-      "fetched_at": "2026-12-10T20:03:35Z",
-      "id": "349341b279e81783a98e",
-      "image_url": "https://static.simonwillison.net/static/2026/karaoke-snake.webp",
+      "description": "",
+      "event_cluster_id": "3b891474f1ec",
+      "fetched_at": "2026-12-11T21:18:03Z",
+      "id": "3b891474f1ec041d53fe",
+      "image_url": "",
       "is_breaking": false,
       "is_long_read": false,
       "is_must_read": false,
-      "published_at": "2026-12-10T01:39:20Z",
+      "published_at": "2026-12-11T00:00:00Z",
       "research_track": "",
-      "score": 13,
+      "score": 11,
       "score_reasons": [
-        "critical source",
+        "high source",
         "published within 24 hours"
       ],
       "section": "ai_engineering",
       "source_category": "engineering",
-      "source_id": "simon_willison",
-      "source_name": "Simon Willison",
-      "title": "PSF Fundraiser campaign for 2026",
-      "url": "https://simonwillison.net/2026/Dec/10/donate"
+      "source_id": "huggingface_blog",
+      "source_name": "Hugging Face Blog",
+      "title": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
+      "url": "https://huggingface.co/blog/training-swarms-part-2"
     },
     {
       "also_covered_by": [],
@@ -1314,34 +1288,6 @@
     {
       "also_covered_by": [],
       "authors": [],
-      "canonical_url": "https://www.anthropic.com/news/risk-report-updates",
-      "cluster_sources": [
-        "Anthropic News"
-      ],
-      "description": "We’re publishing two updates to our August 2026 Risk Report, on catastrophic risk from misalignment and from automated AI research and development.",
-      "event_cluster_id": "88ab0d834e14",
-      "fetched_at": "2026-12-11T21:18:03Z",
-      "id": "88ab0d834e140996004a",
-      "image_url": "",
-      "is_breaking": false,
-      "is_long_read": false,
-      "is_must_read": false,
-      "published_at": "2026-12-10T00:00:00Z",
-      "research_track": "",
-      "score": 11,
-      "score_reasons": [
-        "critical source",
-        "published within 48 hours"
-      ],
-      "section": "ai_engineering",
-      "source_category": "official-lab",
-      "source_id": "anthropic_news",
-      "source_name": "Anthropic News",
-      "title": "Updating the alignment and AI R&D risk assessments from our August Risk Report",
-      "url": "https://www.anthropic.com/news/risk-report-updates"
-    },
-    {
-      "authors": [],
       "canonical_url": "https://research.google/blog/10-years-from-a-landmark-paper-to-one-million-ai-eye-screenings",
       "cluster_sources": [
         "Google Research Blog"
@@ -1367,45 +1313,15 @@
       "source_name": "Google Research Blog",
       "title": "December 11, 2026 10 years: From a landmark paper to one million AI eye screenings Health & Bioscience · Machine Intelligence",
       "url": "https://research.google/blog/10-years-from-a-landmark-paper-to-one-million-ai-eye-screenings"
-    },
-    {
-      "also_covered_by": [],
-      "authors": [],
-      "canonical_url": "https://www.microsoft.com/en-us/research/blog/research-shaping-the-future-of-ai-microsoft-at-neurips-2026",
-      "cluster_sources": [
-        "Microsoft Research Blog"
-      ],
-      "description": "",
-      "event_cluster_id": "a180b5870445",
-      "fetched_at": "2026-12-11T21:18:03Z",
-      "id": "a180b58704452dd2719e",
-      "image_url": "",
-      "is_breaking": false,
-      "is_long_read": false,
-      "is_must_read": false,
-      "published_at": "2026-12-10T00:00:00Z",
-      "research_track": "",
-      "score": 8,
-      "score_reasons": [
-        "medium source",
-        "published within 48 hours",
-        "startup/product signal: API"
-      ],
-      "section": "ai_engineering",
-      "source_category": "research-lab",
-      "source_id": "microsoft_research",
-      "source_name": "Microsoft Research Blog",
-      "title": "Research Shaping the Future of AI: Microsoft at NeurIPS 2026",
-      "url": "https://www.microsoft.com/en-us/research/blog/research-shaping-the-future-of-ai-microsoft-at-neurips-2026"
     }
   ],
   "date_label": "Saturday, December 12, 2026",
-  "generated_at": "2026-12-11T21:18:03Z",
+  "generated_at": "2026-12-12T03:40:04Z",
   "summary": {
     "duplicates_removed": 0,
     "failed_sources": 1,
-    "fetched_items": 198,
-    "retained_items": 43,
+    "fetched_items": 204,
+    "retained_items": 40,
     "successful_sources": 20
   },
   "timezone": "Asia/Bangkok"
