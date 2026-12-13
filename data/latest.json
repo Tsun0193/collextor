@@ -1,6 +1,7 @@
 {
   "articles": [
     {
+      "also_covered_by": [],
       "authors": [
         "Rebecca Bellan"
       ],
@@ -385,39 +386,6 @@
     {
       "also_covered_by": [],
       "authors": [
-        "Latent.Space"
-      ],
-      "canonical_url": "https://latent.space/p/lovable",
-      "cluster_sources": [
-        "Latent Space"
-      ],
-      "description": "Give 100 coding agents the same problem and you can throw out every answer that fails to compile. What if all 100 pass? At AI Engineer CODE, we teamed up with Scott Tolinski of Syntax to ask Lovable cofounder and CTO Fabian ...",
-      "event_cluster_id": "9e23a0f69ef6",
-      "fetched_at": "2026-12-11T03:47:01Z",
-      "id": "9e23a0f69ef60fff4dd7",
-      "image_url": "https://i.ytimg.com/vi/BSh9_j5MtOA/maxresdefault.jpg",
-      "is_breaking": false,
-      "is_long_read": true,
-      "is_must_read": true,
-      "published_at": "2026-12-10T21:51:50Z",
-      "research_track": "",
-      "score": 17,
-      "score_reasons": [
-        "high source",
-        "published within 6 hours",
-        "technical relevance: agent",
-        "long-read source"
-      ],
-      "section": "ai_engineering",
-      "source_category": "long-read",
-      "source_id": "latent_space",
-      "source_name": "Latent Space",
-      "title": "Inside Lovable: Engineering the $13B Vibe Coding Machine — A Latent Space × Syntax.fm Special",
-      "url": "https://latent.space/p/lovable"
-    },
-    {
-      "also_covered_by": [],
-      "authors": [
         "Rebecca Bellan"
       ],
       "canonical_url": "https://techcrunch.com/2026/12/09/billionaire-investor-chamath-palihapitiya-is-betting-arizona-will-be-the-next-ai-data-center-hotspot",
@@ -492,7 +460,7 @@
       ],
       "description": "December 11, 2026 — When is it worth giving Codex the whole day? OpenAI’s kernel benchmark makes a good case.",
       "event_cluster_id": "4f1ed4e7db7b",
-      "fetched_at": "2026-12-12T19:59:42Z",
+      "fetched_at": "2026-12-13T02:13:44Z",
       "id": "4f1ed4e7db7bfd1e87eb",
       "image_url": "",
       "is_breaking": false,
@@ -515,34 +483,36 @@
       "url": "https://latent.space/p/ainews-template-substack-style-c0d3c3f9f64c1b07"
     },
     {
-      "also_covered_by": [],
-      "authors": [],
-      "canonical_url": "https://huggingface.co/blog/hf-s3ream",
-      "cluster_sources": [
-        "Hugging Face Blog"
+      "authors": [
+        "blueSky1989"
       ],
-      "description": "",
-      "event_cluster_id": "5232e4b68b58",
-      "fetched_at": "2026-12-11T21:18:03Z",
-      "id": "5232e4b68b587092bc7d",
+      "canonical_url": "https://arxiv.org/abs/2612.05657",
+      "cluster_sources": [
+        "Hacker News"
+      ],
+      "description": "Hacker News discussion",
+      "event_cluster_id": "ab32577ae8ed",
+      "fetched_at": "2026-12-13T02:13:44Z",
+      "id": "hn-50872095",
       "image_url": "",
       "is_breaking": false,
       "is_long_read": false,
-      "is_must_read": true,
-      "published_at": "2026-12-11T00:00:00Z",
+      "is_must_read": false,
+      "published_at": "2026-12-13T02:02:45Z",
       "research_track": "",
-      "score": 16,
+      "score": 15,
       "score_reasons": [
-        "high source",
-        "published within 24 hours",
-        "research relevance: PET"
+        "medium source",
+        "published within 6 hours",
+        "major-event keyword: inference",
+        "technical relevance: agent, inference"
       ],
       "section": "ai_engineering",
-      "source_category": "engineering",
-      "source_id": "huggingface_blog",
-      "source_name": "Hugging Face Blog",
-      "title": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
-      "url": "https://huggingface.co/blog/hf-s3ream"
+      "source_category": "community",
+      "source_id": "hacker_news",
+      "source_name": "Hacker News",
+      "title": "Coding agent harnesses can double inference costs without improving success",
+      "url": "https://arxiv.org/abs/2612.05657"
     },
     {
       "authors": [
@@ -673,6 +643,34 @@
       "url": "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai"
     },
     {
+      "authors": [],
+      "canonical_url": "https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky",
+      "cluster_sources": [
+        "Simon Willison"
+      ],
+      "description": "Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12) This video introduces the brand new datasette-auth-atproto plugin for Datasette, which adds the ability to \"Sign in with Bluesky\", or any...",
+      "event_cluster_id": "115ec7a0cef8",
+      "fetched_at": "2026-12-13T02:13:44Z",
+      "id": "115ec7a0cef8ca4ed03a",
+      "image_url": "",
+      "is_breaking": false,
+      "is_long_read": false,
+      "is_must_read": false,
+      "published_at": "2026-12-12T23:54:53Z",
+      "research_track": "",
+      "score": 14,
+      "score_reasons": [
+        "critical source",
+        "published within 6 hours"
+      ],
+      "section": "ai_engineering",
+      "source_category": "engineering",
+      "source_id": "simon_willison",
+      "source_name": "Simon Willison",
+      "title": "Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12)",
+      "url": "https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky"
+    },
+    {
       "authors": [
         "tejasghutukade"
       ],
@@ -737,38 +735,6 @@
       "url": "https://singhpratech.github.io/gpuviewer"
     },
     {
-      "authors": [
-        "slymax"
-      ],
-      "canonical_url": "https://socket.dev/blog/eslint-ends-paid-contributor-program",
-      "cluster_sources": [
-        "Hacker News"
-      ],
-      "description": "Hacker News discussion",
-      "event_cluster_id": "968a44871ee4",
-      "fetched_at": "2026-12-11T12:16:51Z",
-      "id": "hn-50851840",
-      "image_url": "",
-      "is_breaking": false,
-      "is_long_read": false,
-      "is_must_read": false,
-      "published_at": "2026-12-11T12:06:42Z",
-      "research_track": "",
-      "score": 14,
-      "score_reasons": [
-        "medium source",
-        "published within 6 hours",
-        "major-event keyword: open source",
-        "startup/product signal: open source"
-      ],
-      "section": "ai_engineering",
-      "source_category": "community",
-      "source_id": "hacker_news",
-      "source_name": "Hacker News",
-      "title": "ESLint Ends Paid Contributor Program as AI Upends Open Source Collaboration",
-      "url": "https://socket.dev/blog/eslint-ends-paid-contributor-program"
-    },
-    {
       "also_covered_by": [],
       "authors": [
         "Jessica Hamzelou"
@@ -799,65 +765,6 @@
       "source_name": "MIT Technology Review - Artificial Intelligence",
       "title": "AI is infiltrating IVF. We don’t know if it’s actually helping.",
       "url": "https://www.technologyreview.com/2026/12/11/1152260/ai-is-infiltrating-ivf-we-dont-know-if-its-actually-helping"
-    },
-    {
-      "also_covered_by": [],
-      "authors": [],
-      "canonical_url": "https://pytorch.org/blog/save-the-dates-for-pytorch-conferences-in-2027",
-      "cluster_sources": [
-        "PyTorch Blog"
-      ],
-      "description": "",
-      "event_cluster_id": "c51620914ace",
-      "fetched_at": "2026-12-11T21:18:03Z",
-      "id": "c51620914acebc065719",
-      "image_url": "https://secure.gravatar.com/avatar/0bd53fc563e2fd47807578f67b82fe9265860573f919d6e353d0686fc5423551?s=70&d=mm&r=g",
-      "is_breaking": false,
-      "is_long_read": false,
-      "is_must_read": false,
-      "published_at": "2026-12-11T00:00:00Z",
-      "research_track": "",
-      "score": 14,
-      "score_reasons": [
-        "high source",
-        "published within 24 hours",
-        "technical relevance: PyTorch"
-      ],
-      "section": "ai_engineering",
-      "source_category": "engineering",
-      "source_id": "pytorch_blog",
-      "source_name": "PyTorch Blog",
-      "title": "Save the Dates for PyTorch Conferences in 2027",
-      "url": "https://pytorch.org/blog/save-the-dates-for-pytorch-conferences-in-2027"
-    },
-    {
-      "also_covered_by": [],
-      "authors": [],
-      "canonical_url": "https://simonwillison.net/2026/Dec/10/sqlite-utils-migrations",
-      "cluster_sources": [
-        "Simon Willison"
-      ],
-      "description": "sqlite-utils migrations, for repeatably applying schema changes to a SQLite database (Advent Day 10) I added database migrations to sqlite-utils in version 4 in July, then today I extended them to add CLI commands for creating new...",
-      "event_cluster_id": "e435c0fed747",
-      "fetched_at": "2026-12-11T03:47:01Z",
-      "id": "e435c0fed7478319e099",
-      "image_url": "",
-      "is_breaking": false,
-      "is_long_read": false,
-      "is_must_read": false,
-      "published_at": "2026-12-10T23:29:13Z",
-      "research_track": "",
-      "score": 14,
-      "score_reasons": [
-        "critical source",
-        "published within 6 hours"
-      ],
-      "section": "ai_engineering",
-      "source_category": "engineering",
-      "source_id": "simon_willison",
-      "source_name": "Simon Willison",
-      "title": "sqlite-utils migrations, for repeatably applying schema changes to a SQLite database (Advent Day 10)",
-      "url": "https://simonwillison.net/2026/Dec/10/sqlite-utils-migrations"
     },
     {
       "also_covered_by": [],
@@ -970,73 +877,15 @@
       "source_name": "MIT Technology Review - Artificial Intelligence",
       "title": "The Download: AI’s IVF gamble and Nvidia’s anti-smuggling plan",
       "url": "https://www.technologyreview.com/2026/12/11/1152456/the-download-ai-ivf-biocreep-nvidia-chip-smuggling"
-    },
-    {
-      "also_covered_by": [],
-      "authors": [],
-      "canonical_url": "https://huggingface.co/blog/training-swarms-part-2",
-      "cluster_sources": [
-        "Hugging Face Blog"
-      ],
-      "description": "",
-      "event_cluster_id": "3b891474f1ec",
-      "fetched_at": "2026-12-11T21:18:03Z",
-      "id": "3b891474f1ec041d53fe",
-      "image_url": "",
-      "is_breaking": false,
-      "is_long_read": false,
-      "is_must_read": false,
-      "published_at": "2026-12-11T00:00:00Z",
-      "research_track": "",
-      "score": 11,
-      "score_reasons": [
-        "high source",
-        "published within 24 hours"
-      ],
-      "section": "ai_engineering",
-      "source_category": "engineering",
-      "source_id": "huggingface_blog",
-      "source_name": "Hugging Face Blog",
-      "title": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
-      "url": "https://huggingface.co/blog/training-swarms-part-2"
-    },
-    {
-      "also_covered_by": [],
-      "authors": [],
-      "canonical_url": "https://research.google/blog/10-years-from-a-landmark-paper-to-one-million-ai-eye-screenings",
-      "cluster_sources": [
-        "Google Research Blog"
-      ],
-      "description": "December 11, 2026",
-      "event_cluster_id": "5333c8c95fdb",
-      "fetched_at": "2026-12-11T21:18:03Z",
-      "id": "5333c8c95fdbd25eedf1",
-      "image_url": "https://storage.googleapis.com/gweb-research2023-media/original_images/AIEyeScreeningsFigure1-RetinalFundusScreening.png",
-      "is_breaking": false,
-      "is_long_read": false,
-      "is_must_read": false,
-      "published_at": "2026-12-11T00:00:00Z",
-      "research_track": "",
-      "score": 8,
-      "score_reasons": [
-        "medium source",
-        "published within 24 hours"
-      ],
-      "section": "ai_engineering",
-      "source_category": "research-lab",
-      "source_id": "google_research",
-      "source_name": "Google Research Blog",
-      "title": "December 11, 2026 10 years: From a landmark paper to one million AI eye screenings Health & Bioscience · Machine Intelligence",
-      "url": "https://research.google/blog/10-years-from-a-landmark-paper-to-one-million-ai-eye-screenings"
     }
   ],
   "date_label": "Sunday, December 13, 2026",
-  "generated_at": "2026-12-12T19:59:42Z",
+  "generated_at": "2026-12-13T02:13:44Z",
   "summary": {
     "duplicates_removed": 0,
     "failed_sources": 1,
-    "fetched_items": 199,
-    "retained_items": 31,
+    "fetched_items": 196,
+    "retained_items": 26,
     "successful_sources": 20
   },
   "timezone": "Asia/Bangkok"
