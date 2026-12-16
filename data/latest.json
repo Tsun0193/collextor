@@ -1,6 +1,7 @@
 {
   "articles": [
     {
+      "also_covered_by": [],
       "authors": [],
       "canonical_url": "https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent",
       "cluster_sources": [
@@ -66,6 +67,41 @@
       "url": "https://techcrunch.com/2026/12/09/former-product-chief-at-x-launches-trust-infrastructure-startup-called-foil"
     },
     {
+      "also_covered_by": [],
+      "authors": [
+        "Sarah Perez"
+      ],
+      "canonical_url": "https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger",
+      "cluster_sources": [
+        "TechCrunch AI"
+      ],
+      "description": "Meta's Muse is now available in Messenger's app and in Messenger on Facebook.",
+      "event_cluster_id": "1e8021788ceb",
+      "fetched_at": "2026-12-09T18:18:03Z",
+      "id": "1e8021788ceb06ab3ed4",
+      "image_url": "",
+      "is_breaking": true,
+      "is_long_read": false,
+      "is_must_read": true,
+      "published_at": "2026-12-09T17:50:19Z",
+      "research_track": "",
+      "score": 20,
+      "score_reasons": [
+        "high source",
+        "published within 6 hours",
+        "major-event keyword: launch",
+        "technical relevance: agent",
+        "startup/product signal: launches"
+      ],
+      "section": "startup_product",
+      "source_category": "industry",
+      "source_id": "techcrunch_ai",
+      "source_name": "TechCrunch AI",
+      "title": "As Google launches its AI agent ‘minis,’ Meta’s Muse comes to Messenger",
+      "url": "https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger"
+    },
+    {
+      "also_covered_by": [],
       "authors": [
         "Heming Dong",
         "Yibing Fu",
@@ -106,6 +142,7 @@
       "url": "https://arxiv.org/abs/2612.24124v1"
     },
     {
+      "also_covered_by": [],
       "authors": [
         "Jia Yu",
         "Qiong Ma",
@@ -217,6 +254,7 @@
       "url": "https://huggingface.co/blog/ibm-research/rad-tfm"
     },
     {
+      "also_covered_by": [],
       "authors": [
         "Shiran Yu",
         "Alin Achim",
@@ -228,7 +266,7 @@
       ],
       "description": "Magnetic Resonance Fingerprinting (MRF) enables fast multi-parametric tissue mapping from a single, highly undersampled acquisition. However, its aggressive undersampling introduces severe aliasing artefacts into the reconstructed...",
       "event_cluster_id": "b5c57a6fda93",
-      "fetched_at": "2026-12-16T04:50:43Z",
+      "fetched_at": "2026-12-16T10:16:48Z",
       "id": "b5c57a6fda93dbf328b7",
       "image_url": "",
       "is_breaking": false,
@@ -745,6 +783,7 @@
       "url": "https://arxiv.org/abs/2612.22002v1"
     },
     {
+      "also_covered_by": [],
       "authors": [
         "Jagmeet Singh",
         "Ivan Mehta"
@@ -937,6 +976,72 @@
       "url": "https://beta.skytalelabs.com"
     },
     {
+      "authors": [
+        "swyx .ai"
+      ],
+      "canonical_url": "https://latent.space/p/ainews-template-substack-style-bd107cc9b44bc123",
+      "cluster_sources": [
+        "Latent Space"
+      ],
+      "description": "December 15, 2026 — Four documents in 20 minutes. What happens if you leave a few pieces out?",
+      "event_cluster_id": "f37ec12bed0b",
+      "fetched_at": "2026-12-16T10:16:48Z",
+      "id": "f37ec12bed0b7396a4da",
+      "image_url": "",
+      "is_breaking": false,
+      "is_long_read": true,
+      "is_must_read": false,
+      "published_at": "2026-12-16T05:10:37Z",
+      "research_track": "",
+      "score": 14,
+      "score_reasons": [
+        "high source",
+        "published within 6 hours",
+        "long-read source"
+      ],
+      "section": "long_reads",
+      "source_category": "long-read",
+      "source_id": "latent_space",
+      "source_name": "Latent Space",
+      "title": "[AINews] GPT-6.3 Unshreds Paper and Shreds Minds",
+      "url": "https://latent.space/p/ainews-template-substack-style-bd107cc9b44bc123"
+    },
+    {
+      "authors": [
+        "Viet Nguyen",
+        "Chi Tran",
+        "Anh Nguyen",
+        "Vishal M. Patel"
+      ],
+      "canonical_url": "https://arxiv.org/abs/2612.25141v1",
+      "cluster_sources": [
+        "arXiv - Multimodal and Foundation Models"
+      ],
+      "description": "Unified multimodal models (UMMs) integrate multimodal understanding and image generation within a single model, but improving safety across both capabilities while preserving utility remains challenging. Our analysis shows that directly...",
+      "event_cluster_id": "c48c1bf6b55d",
+      "fetched_at": "2026-12-16T10:16:48Z",
+      "id": "c48c1bf6b55dacd767a4",
+      "image_url": "",
+      "is_breaking": false,
+      "is_long_read": false,
+      "is_must_read": false,
+      "published_at": "2026-12-15T18:58:43Z",
+      "research_track": "multimodal_foundation",
+      "score": 14,
+      "score_reasons": [
+        "medium source",
+        "published within 24 hours",
+        "major-event keyword: model, safety",
+        "technical relevance: multimodal, serving"
+      ],
+      "section": "multimodal_foundation",
+      "source_category": "research",
+      "source_id": "arxiv_multimodal",
+      "source_name": "arXiv - Multimodal and Foundation Models",
+      "title": "SafeUMM: Safety Alignment of Unified Multimodal Models with Learned Refinement and Utility-Aware Rewards",
+      "url": "https://arxiv.org/abs/2612.25141v1"
+    },
+    {
       "also_covered_by": [],
       "authors": [],
       "canonical_url": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
@@ -945,7 +1050,7 @@
       ],
       "description": "",
       "event_cluster_id": "470c3da240f3",
-      "fetched_at": "2026-12-16T04:50:43Z",
+      "fetched_at": "2026-12-16T10:16:48Z",
       "id": "470c3da240f30e89a189",
       "image_url": "",
       "is_breaking": false,
@@ -965,45 +1070,6 @@
       "source_name": "Hugging Face Blog",
       "title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
       "url": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model"
-    },
-    {
-      "authors": [
-        "Junyan Wang",
-        "Zheyuan Liu",
-        "Bo Miao",
-        "Kangyi Ji",
-        "Qi Chen",
-        "Yang Bai",
-        "Bingzhang Hu",
-        "Xinyu Zhang"
-      ],
-      "canonical_url": "https://arxiv.org/abs/2612.24836v1",
-      "cluster_sources": [
-        "arXiv - Multimodal and Foundation Models"
-      ],
-      "description": "World action models (WAMs) jointly predict future video and actions. Most WAMs act from the current observation or a short history. In memory-dependent manipulation, the information that a later step depends on disappears from view...",
-      "event_cluster_id": "20ff59a6a822",
-      "fetched_at": "2026-12-16T04:50:43Z",
-      "id": "20ff59a6a822ba4893e1",
-      "image_url": "",
-      "is_breaking": false,
-      "is_long_read": false,
-      "is_must_read": false,
-      "published_at": "2026-12-15T16:38:47Z",
-      "research_track": "multimodal_foundation",
-      "score": 14,
-      "score_reasons": [
-        "medium source",
-        "published within 24 hours",
-        "major-event keyword: model",
-        "technical relevance: agent"
-      ],
-      "section": "multimodal_foundation",
-      "source_category": "research",
-      "source_id": "arxiv_multimodal",
-      "source_name": "arXiv - Multimodal and Foundation Models",
-      "title": "Mind the Cache: Agentic KV Memory Control for World Action Models",
-      "url": "https://arxiv.org/abs/2612.24836v1"
     },
     {
       "also_covered_by": [],
@@ -1066,6 +1132,7 @@
       "url": "https://developer.nvidia.com/blog/nvidia-nemotron-3-5-decision-brings-fast-accurate-decisions-to-ai-agents"
     },
     {
+      "also_covered_by": [],
       "authors": [
         "Xiaodi Li",
         "Sai Vuruma",
@@ -1079,7 +1146,7 @@
       ],
       "description": "Objective: To develop and evaluate an agentic AI framework for optimizing clinical trial eligibility by integrating protocol information, real-world feasibility, and treatment-outcome heterogeneity, using Alzheimer's disease trial...",
       "event_cluster_id": "753ce0b2b2ef",
-      "fetched_at": "2026-12-16T04:50:43Z",
+      "fetched_at": "2026-12-16T10:16:48Z",
       "id": "753ce0b2b2efe8dee0f0",
       "image_url": "",
       "is_breaking": false,
@@ -1100,38 +1167,6 @@
       "source_name": "arXiv - Medical AI and Neuroimaging",
       "title": "Agentic AI for Real-World Evidence-Driven Eligibility Optimization in Clinical Trials",
       "url": "https://arxiv.org/abs/2612.23428v1"
-    },
-    {
-      "also_covered_by": [],
-      "authors": [
-        "James O'Donnell"
-      ],
-      "canonical_url": "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves",
-      "cluster_sources": [
-        "MIT Technology Review - Artificial Intelligence"
-      ],
-      "description": "Drug companies pay billions of dollars to doctors each year for market research, trying to understand why they prescribe the way they do, but a wave of startups is betting that they’ll try a cheaper and faster approach: paying to...",
-      "event_cluster_id": "295fb28d665d",
-      "fetched_at": "2026-12-14T10:58:04Z",
-      "id": "295fb28d665ddc086ced",
-      "image_url": "",
-      "is_breaking": false,
-      "is_long_read": true,
-      "is_must_read": false,
-      "published_at": "2026-12-14T10:00:00Z",
-      "research_track": "",
-      "score": 14,
-      "score_reasons": [
-        "high source",
-        "published within 6 hours",
-        "startup/product signal: startup"
-      ],
-      "section": "startup_product",
-      "source_category": "analysis",
-      "source_id": "mit_tr_ai",
-      "source_name": "MIT Technology Review - Artificial Intelligence",
-      "title": "Doctors are getting paid $500 an hour to create AI clones of themselves",
-      "url": "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves"
     },
     {
       "also_covered_by": [],
@@ -1231,7 +1266,7 @@
       ],
       "description": "",
       "event_cluster_id": "1e8315f87eba",
-      "fetched_at": "2026-12-16T04:50:43Z",
+      "fetched_at": "2026-12-16T10:16:48Z",
       "id": "1e8315f87ebad291c626",
       "image_url": "",
       "is_breaking": false,
@@ -1323,7 +1358,7 @@
       ],
       "description": "Our report details how Claude was used in an operation to deceptively recruit foreign nationals for Russia’s war against Ukraine, and how we responded.",
       "event_cluster_id": "8613b98d30c2",
-      "fetched_at": "2026-12-16T04:50:43Z",
+      "fetched_at": "2026-12-16T10:16:48Z",
       "id": "8613b98d30c20058ed6a",
       "image_url": "",
       "is_breaking": false,
@@ -1352,7 +1387,7 @@
       ],
       "description": "Seven principles for laws that would embed independent evaluators inside frontier AI companies, covering access, independence, public reporting, and government action.",
       "event_cluster_id": "18c4d44b746c",
-      "fetched_at": "2026-12-16T04:50:43Z",
+      "fetched_at": "2026-12-16T10:16:48Z",
       "id": "18c4d44b746c5f8c7875",
       "image_url": "",
       "is_breaking": false,
@@ -1412,7 +1447,7 @@
       ],
       "description": "December 15, 2026",
       "event_cluster_id": "eb18a02d6be7",
-      "fetched_at": "2026-12-16T04:50:43Z",
+      "fetched_at": "2026-12-16T10:16:48Z",
       "id": "eb18a02d6be740e28bf0",
       "image_url": "https://storage.googleapis.com/gweb-research2023-media/original_images/EOY2026Figure0-HeroCollage.gif",
       "is_breaking": false,
@@ -1434,12 +1469,12 @@
     }
   ],
   "date_label": "Wednesday, December 16, 2026",
-  "generated_at": "2026-12-16T04:50:43Z",
+  "generated_at": "2026-12-16T10:16:48Z",
   "summary": {
     "duplicates_removed": 0,
     "failed_sources": 1,
-    "fetched_items": 204,
-    "retained_items": 43,
+    "fetched_items": 206,
+    "retained_items": 44,
     "successful_sources": 20
   },
   "timezone": "Asia/Bangkok"
