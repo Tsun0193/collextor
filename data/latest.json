@@ -1,6 +1,37 @@
 {
   "articles": [
     {
+      "authors": [],
+      "canonical_url": "https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent",
+      "cluster_sources": [
+        "Simon Willison"
+      ],
+      "description": "Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15) Fly.io released Sprites 2.0 today - the upgraded version of their Sprites sandboxing product, which I first wrote about back in January . I've..",
+      "event_cluster_id": "846835537df5",
+      "fetched_at": "2026-12-16T04:50:43Z",
+      "id": "846835537df51a8025b3",
+      "image_url": "",
+      "is_breaking": true,
+      "is_long_read": false,
+      "is_must_read": true,
+      "published_at": "2026-12-15T23:54:07Z",
+      "research_track": "",
+      "score": 22,
+      "score_reasons": [
+        "critical source",
+        "published within 6 hours",
+        "major-event keyword: release, released",
+        "technical relevance: agent",
+        "startup/product signal: product"
+      ],
+      "section": "ai_engineering",
+      "source_category": "engineering",
+      "source_id": "simon_willison",
+      "source_name": "Simon Willison",
+      "title": "Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15)",
+      "url": "https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent"
+    },
+    {
       "also_covered_by": [],
       "authors": [
         "Lucas Ropek"
@@ -33,6 +64,86 @@
       "source_name": "TechCrunch AI",
       "title": "Former product chief at X launches trust infrastructure startup called Foil",
       "url": "https://techcrunch.com/2026/12/09/former-product-chief-at-x-launches-trust-infrastructure-startup-called-foil"
+    },
+    {
+      "authors": [
+        "Heming Dong",
+        "Yibing Fu",
+        "Yihao Niu",
+        "Jun Zhao",
+        "Haoyuan Hu",
+        "Hongming Shan",
+        "Wei Ji",
+        "Lai Jiang"
+      ],
+      "canonical_url": "https://arxiv.org/abs/2612.24124v1",
+      "cluster_sources": [
+        "arXiv - Medical AI and Neuroimaging"
+      ],
+      "description": "Magnetic resonance imaging (MRI) relies on multiple sequences that provide complementary information, making their joint interpretation essential for clinical diagnosis. Despite recent advances in medical multimodal large language models...",
+      "event_cluster_id": "22cb2114f882",
+      "fetched_at": "2026-12-16T04:50:43Z",
+      "id": "22cb2114f882a6f6ab88",
+      "image_url": "",
+      "is_breaking": false,
+      "is_long_read": false,
+      "is_must_read": true,
+      "published_at": "2026-12-15T09:52:35Z",
+      "research_track": "medical_neuroimaging",
+      "score": 19,
+      "score_reasons": [
+        "medium source",
+        "published within 24 hours",
+        "major-event keyword: model, benchmark",
+        "research relevance: MRI",
+        "technical relevance: multimodal, vision-language"
+      ],
+      "section": "medical_neuroimaging",
+      "source_category": "research",
+      "source_id": "arxiv_medical_neuro",
+      "source_name": "arXiv - Medical AI and Neuroimaging",
+      "title": "OmniMRExam: A Comprehensive Multimodal Benchmark and a Vision-Language Model for Multi-Sequence MRI Understanding",
+      "url": "https://arxiv.org/abs/2612.24124v1"
+    },
+    {
+      "authors": [
+        "Jia Yu",
+        "Qiong Ma",
+        "Liheng Liu",
+        "Danqi Sun",
+        "Jie Yuan",
+        "Jihong Sun",
+        "Fu Shen",
+        "Feng Feng"
+      ],
+      "canonical_url": "https://arxiv.org/abs/2612.23765v1",
+      "cluster_sources": [
+        "arXiv - Medical AI and Neuroimaging"
+      ],
+      "description": "Rectal magnetic resonance imaging (MRI) guides rectal cancer management, yet qualitative interpretation suffers from inter-observer variability, while existing models remain task-specific or lack staging specificity. Here we present...",
+      "event_cluster_id": "b02402e1093d",
+      "fetched_at": "2026-12-16T04:50:43Z",
+      "id": "b02402e1093da2b12603",
+      "image_url": "",
+      "is_breaking": false,
+      "is_long_read": false,
+      "is_must_read": true,
+      "published_at": "2026-12-15T05:31:54Z",
+      "research_track": "medical_neuroimaging",
+      "score": 19,
+      "score_reasons": [
+        "medium source",
+        "published within 24 hours",
+        "major-event keyword: model",
+        "research relevance: MRI",
+        "technical relevance: foundation model"
+      ],
+      "section": "medical_neuroimaging",
+      "source_category": "research",
+      "source_id": "arxiv_medical_neuro",
+      "source_name": "arXiv - Medical AI and Neuroimaging",
+      "title": "A multi-sequence MRI foundation model for rectal cancer assessment",
+      "url": "https://arxiv.org/abs/2612.23765v1"
     },
     {
       "also_covered_by": [],
@@ -76,44 +187,6 @@
     },
     {
       "also_covered_by": [],
-      "authors": [
-        "Jagan Mohan Reddy Dwarampudi",
-        "Karthik Reddy Mettu",
-        "Md Mostafijur Rahman",
-        "Tania Banerjee"
-      ],
-      "canonical_url": "https://arxiv.org/abs/2612.21332v1",
-      "cluster_sources": [
-        "arXiv - Medical AI and Neuroimaging"
-      ],
-      "description": "We investigated whether structural MRI improves estimates of baseline cognitive performance beyond clinical measures in Parkinson's disease, where differences in acquisition and patient populations may confound predictive gains. Using...",
-      "event_cluster_id": "cc811846317e",
-      "fetched_at": "2026-12-16T00:39:42Z",
-      "id": "cc811846317ef390bf0c",
-      "image_url": "",
-      "is_breaking": false,
-      "is_long_read": false,
-      "is_must_read": true,
-      "published_at": "2026-12-14T01:58:44Z",
-      "research_track": "medical_neuroimaging",
-      "score": 19,
-      "score_reasons": [
-        "medium source",
-        "published within 48 hours",
-        "major-event keyword: acquisition",
-        "research relevance: MRI",
-        "technical relevance: multimodal",
-        "startup/product signal: acquisition"
-      ],
-      "section": "medical_neuroimaging",
-      "source_category": "research",
-      "source_id": "arxiv_medical_neuro",
-      "source_name": "arXiv - Medical AI and Neuroimaging",
-      "title": "Auditing Scanner Effects in Multimodal MRI-Based Cognitive Prediction in Parkinson's Disease",
-      "url": "https://arxiv.org/abs/2612.21332v1"
-    },
-    {
-      "also_covered_by": [],
       "authors": [],
       "canonical_url": "https://huggingface.co/blog/ibm-research/rad-tfm",
       "cluster_sources": [
@@ -142,6 +215,41 @@
       "source_name": "Hugging Face Blog",
       "title": "Building Robust and Domain-Adapted Tabular Foundation Models",
       "url": "https://huggingface.co/blog/ibm-research/rad-tfm"
+    },
+    {
+      "authors": [
+        "Shiran Yu",
+        "Alin Achim",
+        "Mohammad Golbabaee"
+      ],
+      "canonical_url": "https://arxiv.org/abs/2612.24425v1",
+      "cluster_sources": [
+        "arXiv - Medical AI and Neuroimaging"
+      ],
+      "description": "Magnetic Resonance Fingerprinting (MRF) enables fast multi-parametric tissue mapping from a single, highly undersampled acquisition. However, its aggressive undersampling introduces severe aliasing artefacts into the reconstructed...",
+      "event_cluster_id": "b5c57a6fda93",
+      "fetched_at": "2026-12-16T04:50:43Z",
+      "id": "b5c57a6fda93dbf328b7",
+      "image_url": "",
+      "is_breaking": false,
+      "is_long_read": false,
+      "is_must_read": true,
+      "published_at": "2026-12-15T13:02:29Z",
+      "research_track": "medical_neuroimaging",
+      "score": 18,
+      "score_reasons": [
+        "medium source",
+        "published within 24 hours",
+        "major-event keyword: acquisition, training",
+        "research relevance: MRI",
+        "startup/product signal: acquisition"
+      ],
+      "section": "medical_neuroimaging",
+      "source_category": "research",
+      "source_id": "arxiv_medical_neuro",
+      "source_name": "arXiv - Medical AI and Neuroimaging",
+      "title": "FlowQmap: Flow Matching with Training-Free Physics Consistency for Fast Multi-Parametric Quantitative MRI",
+      "url": "https://arxiv.org/abs/2612.24425v1"
     },
     {
       "also_covered_by": [],
@@ -177,6 +285,7 @@
       "url": "https://techcrunch.com/2026/12/15/neuralwatt-says-it-can-double-inference-capacity-without-new-power-plants-heres-how"
     },
     {
+      "also_covered_by": [],
       "authors": [
         "Latent.Space"
       ],
@@ -209,6 +318,7 @@
       "url": "https://latent.space/p/harbor"
     },
     {
+      "also_covered_by": [],
       "authors": [
         "Julie Bort"
       ],
@@ -636,6 +746,38 @@
     },
     {
       "authors": [
+        "Jagmeet Singh",
+        "Ivan Mehta"
+      ],
+      "canonical_url": "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp",
+      "cluster_sources": [
+        "TechCrunch AI"
+      ],
+      "description": "Muse app will be available only on iOS in India at launch",
+      "event_cluster_id": "5d88a7249303",
+      "fetched_at": "2026-12-16T04:50:43Z",
+      "id": "5d88a7249303c6ae526e",
+      "image_url": "",
+      "is_breaking": false,
+      "is_long_read": false,
+      "is_must_read": false,
+      "published_at": "2026-12-16T03:42:00Z",
+      "research_track": "",
+      "score": 15,
+      "score_reasons": [
+        "high source",
+        "published within 6 hours",
+        "major-event keyword: launch"
+      ],
+      "section": "ai_engineering",
+      "source_category": "industry",
+      "source_id": "techcrunch_ai",
+      "source_name": "TechCrunch AI",
+      "title": "Meta brings Muse to India after forcing Instinct off WhatsApp",
+      "url": "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp"
+    },
+    {
+      "authors": [
         "andsoitis"
       ],
       "canonical_url": "https://confer.to/blog/2026/01/private-inference",
@@ -667,6 +809,7 @@
       "url": "https://confer.to/blog/2026/01/private-inference"
     },
     {
+      "also_covered_by": [],
       "authors": [
         "Lucas Ropek"
       ],
@@ -676,7 +819,7 @@
       ],
       "description": "Goodfire, launched in 2024, was one of a handful just hired by OpenAI to help it better understand (and control) the powerful models that it creates.",
       "event_cluster_id": "df36a0036976",
-      "fetched_at": "2026-12-16T00:39:42Z",
+      "fetched_at": "2026-12-16T04:50:43Z",
       "id": "df36a00369765391b390",
       "image_url": "",
       "is_breaking": false,
@@ -694,10 +837,11 @@
       "source_category": "industry",
       "source_id": "techcrunch_ai",
       "source_name": "TechCrunch AI",
-      "title": "Goodfire, one of OpenAI’s safety auditors,  raises $200M at $2.1B valuation",
+      "title": "Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation",
       "url": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation"
     },
     {
+      "also_covered_by": [],
       "authors": [
         "Russell Brandom"
       ],
@@ -729,6 +873,7 @@
       "url": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents"
     },
     {
+      "also_covered_by": [],
       "authors": [
         "Russell Brandom"
       ],
@@ -758,38 +903,6 @@
       "source_name": "TechCrunch AI",
       "title": "AI agents are running into a busywork problem",
       "url": "https://techcrunch.com/2026/12/15/ai-agents-are-running-into-a-busywork-problem"
-    },
-    {
-      "also_covered_by": [],
-      "authors": [
-        "Rebecca Bellan"
-      ],
-      "canonical_url": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china",
-      "cluster_sources": [
-        "TechCrunch AI"
-      ],
-      "description": "Nvidia is pausing shipments of several AI chips to China, even though it is technically permitted to sell these chips under current U.S. export control laws.",
-      "event_cluster_id": "3ab3767b19a2",
-      "fetched_at": "2026-12-15T16:59:33Z",
-      "id": "3ab3767b19a24c0f5e04",
-      "image_url": "",
-      "is_breaking": false,
-      "is_long_read": false,
-      "is_must_read": false,
-      "published_at": "2026-12-15T15:11:14Z",
-      "research_track": "",
-      "score": 15,
-      "score_reasons": [
-        "high source",
-        "published within 6 hours",
-        "major-event keyword: chip"
-      ],
-      "section": "business_policy",
-      "source_category": "industry",
-      "source_id": "techcrunch_ai",
-      "source_name": "TechCrunch AI",
-      "title": "Nvidia reportedly pauses AI chip shipments to China",
-      "url": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china"
     },
     {
       "authors": [
@@ -824,6 +937,7 @@
       "url": "https://beta.skytalelabs.com"
     },
     {
+      "also_covered_by": [],
       "authors": [],
       "canonical_url": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
       "cluster_sources": [
@@ -831,7 +945,7 @@
       ],
       "description": "",
       "event_cluster_id": "470c3da240f3",
-      "fetched_at": "2026-12-16T00:39:42Z",
+      "fetched_at": "2026-12-16T04:50:43Z",
       "id": "470c3da240f30e89a189",
       "image_url": "",
       "is_breaking": false,
@@ -851,6 +965,45 @@
       "source_name": "Hugging Face Blog",
       "title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
       "url": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model"
+    },
+    {
+      "authors": [
+        "Junyan Wang",
+        "Zheyuan Liu",
+        "Bo Miao",
+        "Kangyi Ji",
+        "Qi Chen",
+        "Yang Bai",
+        "Bingzhang Hu",
+        "Xinyu Zhang"
+      ],
+      "canonical_url": "https://arxiv.org/abs/2612.24836v1",
+      "cluster_sources": [
+        "arXiv - Multimodal and Foundation Models"
+      ],
+      "description": "World action models (WAMs) jointly predict future video and actions. Most WAMs act from the current observation or a short history. In memory-dependent manipulation, the information that a later step depends on disappears from view...",
+      "event_cluster_id": "20ff59a6a822",
+      "fetched_at": "2026-12-16T04:50:43Z",
+      "id": "20ff59a6a822ba4893e1",
+      "image_url": "",
+      "is_breaking": false,
+      "is_long_read": false,
+      "is_must_read": false,
+      "published_at": "2026-12-15T16:38:47Z",
+      "research_track": "multimodal_foundation",
+      "score": 14,
+      "score_reasons": [
+        "medium source",
+        "published within 24 hours",
+        "major-event keyword: model",
+        "technical relevance: agent"
+      ],
+      "section": "multimodal_foundation",
+      "source_category": "research",
+      "source_id": "arxiv_multimodal",
+      "source_name": "arXiv - Multimodal and Foundation Models",
+      "title": "Mind the Cache: Agentic KV Memory Control for World Action Models",
+      "url": "https://arxiv.org/abs/2612.24836v1"
     },
     {
       "also_covered_by": [],
@@ -913,40 +1066,40 @@
       "url": "https://developer.nvidia.com/blog/nvidia-nemotron-3-5-decision-brings-fast-accurate-decisions-to-ai-agents"
     },
     {
-      "also_covered_by": [],
       "authors": [
-        "Bihe Zhao",
-        "Xun Wang",
-        "Franziska Boenisch",
-        "Adam Dziedzic"
+        "Xiaodi Li",
+        "Sai Vuruma",
+        "Sunyang Fu",
+        "Maria Vassilaki",
+        "Nansu Zong"
       ],
-      "canonical_url": "https://arxiv.org/abs/2612.22953v1",
+      "canonical_url": "https://arxiv.org/abs/2612.23428v1",
       "cluster_sources": [
-        "arXiv - Multimodal and Foundation Models"
+        "arXiv - Medical AI and Neuroimaging"
       ],
-      "description": "World models have become foundational environments for agent training, as training in imagination is more efficient than collecting expensive real-world interactions. However, no existing mechanism can verify whether a deployed agent...",
-      "event_cluster_id": "04104e6324ef",
-      "fetched_at": "2026-12-15T16:59:33Z",
-      "id": "04104e6324efc8b1ae2f",
+      "description": "Objective: To develop and evaluate an agentic AI framework for optimizing clinical trial eligibility by integrating protocol information, real-world feasibility, and treatment-outcome heterogeneity, using Alzheimer's disease trial...",
+      "event_cluster_id": "753ce0b2b2ef",
+      "fetched_at": "2026-12-16T04:50:43Z",
+      "id": "753ce0b2b2efe8dee0f0",
       "image_url": "",
       "is_breaking": false,
       "is_long_read": false,
       "is_must_read": false,
-      "published_at": "2026-12-14T18:59:16Z",
-      "research_track": "multimodal_foundation",
+      "published_at": "2026-12-14T23:10:51Z",
+      "research_track": "medical_neuroimaging",
       "score": 14,
       "score_reasons": [
         "medium source",
-        "published within 24 hours",
-        "major-event keyword: model, training",
+        "published within 48 hours",
+        "research relevance: Alzheimer, Alzheimer's disease",
         "technical relevance: agent"
       ],
-      "section": "multimodal_foundation",
+      "section": "medical_neuroimaging",
       "source_category": "research",
-      "source_id": "arxiv_multimodal",
-      "source_name": "arXiv - Multimodal and Foundation Models",
-      "title": "Provenance Tracing for World Models: Was This Agent Trained in My World Model?",
-      "url": "https://arxiv.org/abs/2612.22953v1"
+      "source_id": "arxiv_medical_neuro",
+      "source_name": "arXiv - Medical AI and Neuroimaging",
+      "title": "Agentic AI for Real-World Evidence-Driven Eligibility Optimization in Clinical Trials",
+      "url": "https://arxiv.org/abs/2612.23428v1"
     },
     {
       "also_covered_by": [],
@@ -1011,40 +1164,6 @@
     },
     {
       "also_covered_by": [],
-      "authors": [
-        "Shivam Zample",
-        "Abhishek Singh Sambyal",
-        "Deepti R Bathula"
-      ],
-      "canonical_url": "https://arxiv.org/abs/2612.22116v1",
-      "cluster_sources": [
-        "arXiv - Medical AI and Neuroimaging"
-      ],
-      "description": "Few-shot learning is attractive for medical image classification, where annotations for rare conditions are scarce. Clinical deployment, however, demands stability as well as plasticity: adapting to a new diagnostic task must not...",
-      "event_cluster_id": "911ecbd7ad84",
-      "fetched_at": "2026-12-15T07:54:41Z",
-      "id": "911ecbd7ad84c1b13753",
-      "image_url": "",
-      "is_breaking": false,
-      "is_long_read": false,
-      "is_must_read": false,
-      "published_at": "2026-12-14T12:24:29Z",
-      "research_track": "medical_neuroimaging",
-      "score": 13,
-      "score_reasons": [
-        "medium source",
-        "published within 24 hours",
-        "research relevance: medical imaging, medical image"
-      ],
-      "section": "medical_neuroimaging",
-      "source_category": "research",
-      "source_id": "arxiv_medical_neuro",
-      "source_name": "arXiv - Medical AI and Neuroimaging",
-      "title": "Forgetting-Resistant Few-Shot Adaptation in Medical Imaging via Localized Plasticity in Kolmogorov-Arnold Networks",
-      "url": "https://arxiv.org/abs/2612.22116v1"
-    },
-    {
-      "also_covered_by": [],
       "authors": [],
       "canonical_url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
       "cluster_sources": [
@@ -1104,6 +1223,7 @@
       "url": "https://www.technologyreview.com/2026/12/15/1152991/the-download-robots-learn-to-move-ai-clones"
     },
     {
+      "also_covered_by": [],
       "authors": [],
       "canonical_url": "https://huggingface.co/blog/diffusersjs",
       "cluster_sources": [
@@ -1111,7 +1231,7 @@
       ],
       "description": "",
       "event_cluster_id": "1e8315f87eba",
-      "fetched_at": "2026-12-16T00:39:42Z",
+      "fetched_at": "2026-12-16T04:50:43Z",
       "id": "1e8315f87ebad291c626",
       "image_url": "",
       "is_breaking": false,
@@ -1174,7 +1294,7 @@
       ],
       "description": "Today’s robots are great at planning, but they fail to execute these plans reliably or fast enough. No amount of semantic understanding, internet data, or videos of people doing tasks will solve that, and neither will watching a person....",
       "event_cluster_id": "47d388dc203a",
-      "fetched_at": "2026-12-16T00:39:42Z",
+      "fetched_at": "2026-12-16T04:50:43Z",
       "id": "47d388dc203a71739a1d",
       "image_url": "",
       "is_breaking": false,
@@ -1195,6 +1315,7 @@
       "url": "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move"
     },
     {
+      "also_covered_by": [],
       "authors": [],
       "canonical_url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
       "cluster_sources": [
@@ -1202,7 +1323,7 @@
       ],
       "description": "Our report details how Claude was used in an operation to deceptively recruit foreign nationals for Russia’s war against Ukraine, and how we responded.",
       "event_cluster_id": "8613b98d30c2",
-      "fetched_at": "2026-12-16T00:39:42Z",
+      "fetched_at": "2026-12-16T04:50:43Z",
       "id": "8613b98d30c20058ed6a",
       "image_url": "",
       "is_breaking": false,
@@ -1223,6 +1344,7 @@
       "url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia"
     },
     {
+      "also_covered_by": [],
       "authors": [],
       "canonical_url": "https://www.anthropic.com/news/policy-principles-embedded-evaluators",
       "cluster_sources": [
@@ -1230,7 +1352,7 @@
       ],
       "description": "Seven principles for laws that would embed independent evaluators inside frontier AI companies, covering access, independence, public reporting, and government action.",
       "event_cluster_id": "18c4d44b746c",
-      "fetched_at": "2026-12-16T00:39:42Z",
+      "fetched_at": "2026-12-16T04:50:43Z",
       "id": "18c4d44b746c5f8c7875",
       "image_url": "",
       "is_breaking": false,
@@ -1283,40 +1405,6 @@
     },
     {
       "also_covered_by": [],
-      "authors": [
-        "Fizza Rubab",
-        "Ekaterina Rapinchuk",
-        "Arun Ross"
-      ],
-      "canonical_url": "https://arxiv.org/abs/2612.21473v1",
-      "cluster_sources": [
-        "arXiv - Medical AI and Neuroimaging"
-      ],
-      "description": "Comparing different vision-based deep neural networks usually requires shared images, which may be unavailable when data are private or checkpoints are released without them. For tasks with spatially registered inputs such as aligned...",
-      "event_cluster_id": "e0fb52d8b366",
-      "fetched_at": "2026-12-16T00:39:42Z",
-      "id": "e0fb52d8b3666d91f8e0",
-      "image_url": "",
-      "is_breaking": false,
-      "is_long_read": false,
-      "is_must_read": false,
-      "published_at": "2026-12-14T04:37:20Z",
-      "research_track": "medical_neuroimaging",
-      "score": 11,
-      "score_reasons": [
-        "medium source",
-        "published within 48 hours",
-        "major-event keyword: release, released",
-        "startup/product signal: API"
-      ],
-      "section": "medical_neuroimaging",
-      "source_category": "research",
-      "source_id": "arxiv_medical_neuro",
-      "source_name": "arXiv - Medical AI and Neuroimaging",
-      "title": "Weight Footprints: Comparing Vision Networks Without Data",
-      "url": "https://arxiv.org/abs/2612.21473v1"
-    },
-    {
       "authors": [],
       "canonical_url": "https://research.google/blog/asking-bold-questions-accelerating-breakthroughs",
       "cluster_sources": [
@@ -1324,7 +1412,7 @@
       ],
       "description": "December 15, 2026",
       "event_cluster_id": "eb18a02d6be7",
-      "fetched_at": "2026-12-16T00:39:42Z",
+      "fetched_at": "2026-12-16T04:50:43Z",
       "id": "eb18a02d6be740e28bf0",
       "image_url": "https://storage.googleapis.com/gweb-research2023-media/original_images/EOY2026Figure0-HeroCollage.gif",
       "is_breaking": false,
@@ -1346,12 +1434,12 @@
     }
   ],
   "date_label": "Wednesday, December 16, 2026",
-  "generated_at": "2026-12-16T00:39:42Z",
+  "generated_at": "2026-12-16T04:50:43Z",
   "summary": {
     "duplicates_removed": 0,
     "failed_sources": 1,
-    "fetched_items": 202,
-    "retained_items": 41,
+    "fetched_items": 204,
+    "retained_items": 43,
     "successful_sources": 20
   },
   "timezone": "Asia/Bangkok"
