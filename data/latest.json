@@ -134,6 +134,7 @@
       "url": "https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months"
     },
     {
+      "also_covered_by": [],
       "authors": [
         "Qizhen Lan",
         "Hang Zhang",
@@ -150,7 +151,7 @@
       ],
       "description": "Radiologists read brain MRIs through a sequence of visual judgments across patient visits and synthesize their findings into a written report. However, existing vision-language model (VLM) benchmarks only ask isolated questions on...",
       "event_cluster_id": "700970a4caeb",
-      "fetched_at": "2026-12-17T11:12:18Z",
+      "fetched_at": "2026-12-17T16:53:15Z",
       "id": "700970a4caeb03942d66",
       "image_url": "",
       "is_breaking": false,
@@ -174,6 +175,7 @@
       "url": "https://arxiv.org/abs/2612.27086v1"
     },
     {
+      "also_covered_by": [],
       "authors": [
         "Xiaofan Zhang",
         "Hongsheng Li",
@@ -288,6 +290,7 @@
       "url": "https://www.anthropic.com/news/model-hardware-standard-arm"
     },
     {
+      "also_covered_by": [],
       "authors": [
         "Ilias I. Giannakopoulos",
         "Marcelo V. Zibetti",
@@ -328,73 +331,6 @@
     },
     {
       "also_covered_by": [],
-      "authors": [],
-      "canonical_url": "https://huggingface.co/blog/ibm-research/rad-tfm",
-      "cluster_sources": [
-        "Hugging Face Blog"
-      ],
-      "description": "",
-      "event_cluster_id": "a83e276b86e0",
-      "fetched_at": "2026-12-15T16:59:33Z",
-      "id": "a83e276b86e03943633c",
-      "image_url": "",
-      "is_breaking": true,
-      "is_long_read": false,
-      "is_must_read": true,
-      "published_at": "2026-12-15T15:13:08Z",
-      "research_track": "",
-      "score": 18,
-      "score_reasons": [
-        "high source",
-        "published within 6 hours",
-        "major-event keyword: model",
-        "technical relevance: foundation model"
-      ],
-      "section": "ai_engineering",
-      "source_category": "engineering",
-      "source_id": "huggingface_blog",
-      "source_name": "Hugging Face Blog",
-      "title": "Building Robust and Domain-Adapted Tabular Foundation Models",
-      "url": "https://huggingface.co/blog/ibm-research/rad-tfm"
-    },
-    {
-      "also_covered_by": [],
-      "authors": [
-        "Shiran Yu",
-        "Alin Achim",
-        "Mohammad Golbabaee"
-      ],
-      "canonical_url": "https://arxiv.org/abs/2612.24425v1",
-      "cluster_sources": [
-        "arXiv - Medical AI and Neuroimaging"
-      ],
-      "description": "Magnetic Resonance Fingerprinting (MRF) enables fast multi-parametric tissue mapping from a single, highly undersampled acquisition. However, its aggressive undersampling introduces severe aliasing artefacts into the reconstructed...",
-      "event_cluster_id": "b5c57a6fda93",
-      "fetched_at": "2026-12-16T10:16:48Z",
-      "id": "b5c57a6fda93dbf328b7",
-      "image_url": "",
-      "is_breaking": false,
-      "is_long_read": false,
-      "is_must_read": true,
-      "published_at": "2026-12-15T13:02:29Z",
-      "research_track": "medical_neuroimaging",
-      "score": 18,
-      "score_reasons": [
-        "medium source",
-        "published within 24 hours",
-        "major-event keyword: acquisition, training",
-        "research relevance: MRI",
-        "startup/product signal: acquisition"
-      ],
-      "section": "medical_neuroimaging",
-      "source_category": "research",
-      "source_id": "arxiv_medical_neuro",
-      "source_name": "arXiv - Medical AI and Neuroimaging",
-      "title": "FlowQmap: Flow Matching with Training-Free Physics Consistency for Fast Multi-Parametric Quantitative MRI",
-      "url": "https://arxiv.org/abs/2612.24425v1"
-    },
-    {
-      "also_covered_by": [],
       "authors": [
         "Tim De Chant"
       ],
@@ -427,6 +363,71 @@
       "url": "https://techcrunch.com/2026/12/15/neuralwatt-says-it-can-double-inference-capacity-without-new-power-plants-heres-how"
     },
     {
+      "authors": [
+        "Richard MacManus"
+      ],
+      "canonical_url": "https://latent.space/p/top-5-ai-dev-trends-2026",
+      "cluster_sources": [
+        "Latent Space"
+      ],
+      "description": "Our picks for the defining AI engineering trends of 2026, including dim factories, token-maxxing, rogue agents, and the SaaSpocalypse!",
+      "event_cluster_id": "891ad5fb702b",
+      "fetched_at": "2026-12-17T16:53:15Z",
+      "id": "891ad5fb702b6514cc92",
+      "image_url": "https://beehiiv-images-production.s3.amazonaws.com/uploads/asset/file/0aaeeacc-a535-4074-b8a6-1bf04525652d/feature-image-dev-trends26.png?t=1797454074",
+      "is_breaking": false,
+      "is_long_read": true,
+      "is_must_read": true,
+      "published_at": "2026-12-17T15:00:00Z",
+      "research_track": "",
+      "score": 17,
+      "score_reasons": [
+        "high source",
+        "published within 6 hours",
+        "technical relevance: agent",
+        "long-read source"
+      ],
+      "section": "ai_engineering",
+      "source_category": "long-read",
+      "source_id": "latent_space",
+      "source_name": "Latent Space",
+      "title": "Top 5 AI Software Development Trends of 2026",
+      "url": "https://latent.space/p/top-5-ai-dev-trends-2026"
+    },
+    {
+      "authors": [
+        "Latent.Space"
+      ],
+      "canonical_url": "https://latent.space/p/langchain-agents",
+      "cluster_sources": [
+        "Latent Space"
+      ],
+      "description": "Give an agent a goal. Eliminate every bug in the codebase. It deletes the repo. Zero bugs. How did it do? That’s Harrison Chase’s thought experiment. The version we kept coming back to at LangChain is harder to catch. A writing agent...",
+      "event_cluster_id": "1fad00c95fe3",
+      "fetched_at": "2026-12-17T16:53:15Z",
+      "id": "1fad00c95fe3e1943995",
+      "image_url": "https://i.ytimg.com/vi/SX1e13JPYvA/maxresdefault.jpg",
+      "is_breaking": false,
+      "is_long_read": true,
+      "is_must_read": true,
+      "published_at": "2026-12-17T14:07:52Z",
+      "research_track": "",
+      "score": 17,
+      "score_reasons": [
+        "high source",
+        "published within 6 hours",
+        "technical relevance: agent",
+        "long-read source"
+      ],
+      "section": "ai_engineering",
+      "source_category": "long-read",
+      "source_id": "latent_space",
+      "source_name": "Latent Space",
+      "title": "The State of Agent Engineering — Harrison Chase & Julia Schottenstein, LangChain",
+      "url": "https://latent.space/p/langchain-agents"
+    },
+    {
+      "also_covered_by": [],
       "authors": [
         "swyx .ai"
       ],
@@ -639,7 +640,7 @@
       ],
       "description": "Vision foundation models (VFMs) pre-trained on large-scale natural image datasets have shown remarkable transferability across visual domains, yet their systematic evaluation for medical imaging remains limited. In this work, we...",
       "event_cluster_id": "2de5073f5c61",
-      "fetched_at": "2026-12-17T11:12:18Z",
+      "fetched_at": "2026-12-17T16:53:15Z",
       "id": "2de5073f5c61479ac7a6",
       "image_url": "",
       "is_breaking": false,
@@ -698,39 +699,6 @@
     {
       "also_covered_by": [],
       "authors": [
-        "cleett"
-      ],
-      "canonical_url": "https://github.com/cleett/amda",
-      "cluster_sources": [
-        "Hacker News"
-      ],
-      "description": "Hacker News discussion",
-      "event_cluster_id": "186f727486d6",
-      "fetched_at": "2026-12-15T16:59:33Z",
-      "id": "hn-50906026",
-      "image_url": "",
-      "is_breaking": false,
-      "is_long_read": false,
-      "is_must_read": true,
-      "published_at": "2026-12-15T15:21:50Z",
-      "research_track": "",
-      "score": 17,
-      "score_reasons": [
-        "medium source",
-        "published within 6 hours",
-        "major-event keyword: GPU",
-        "technical relevance: CUDA",
-        "startup/product signal: Show HN"
-      ],
-      "section": "startup_product",
-      "source_category": "community",
-      "source_id": "hacker_news",
-      "source_name": "Hacker News",
-      "title": "Show HN: AMDA – Run CUDA Binaries on AMD GPUs Without ROCm (10 MB, Pure Rust)",
-      "url": "https://github.com/cleett/amda"
-    },
-    {
-      "authors": [
         "Anastasiia Lelekova",
         "Alexandra Ovsyannikova",
         "Anastasiia Leskova",
@@ -745,7 +713,7 @@
       ],
       "description": "We present LidarCity, a novel approach for LiDAR generation that harnesses frontier LLMs to automatically construct procedural simulators. Existing approaches to LiDAR generation typically rely on end-to-end generative models, which...",
       "event_cluster_id": "17366e12275d",
-      "fetched_at": "2026-12-17T11:12:18Z",
+      "fetched_at": "2026-12-17T16:53:15Z",
       "id": "17366e12275df531129f",
       "image_url": "",
       "is_breaking": false,
@@ -768,6 +736,7 @@
       "url": "https://arxiv.org/abs/2612.27206v1"
     },
     {
+      "also_covered_by": [],
       "authors": [
         "Alberto Dorizza",
         "Giulia Marchiori Pietrosanti",
@@ -843,6 +812,38 @@
       "url": "https://arxiv.org/abs/2612.26318v1"
     },
     {
+      "authors": [
+        "Tim Fernholz"
+      ],
+      "canonical_url": "https://techcrunch.com/2026/12/17/frontier-labs-arent-opening-up-ai-chatbots-for-user-safety-testing",
+      "cluster_sources": [
+        "TechCrunch AI"
+      ],
+      "description": "AI safety researchers say they can't determine if chatbots are safe for users' mental health without more access from frontier labs.",
+      "event_cluster_id": "c0edce071873",
+      "fetched_at": "2026-12-17T16:53:15Z",
+      "id": "c0edce07187341a7c7d4",
+      "image_url": "",
+      "is_breaking": false,
+      "is_long_read": false,
+      "is_must_read": false,
+      "published_at": "2026-12-17T15:21:16Z",
+      "research_track": "",
+      "score": 15,
+      "score_reasons": [
+        "high source",
+        "published within 6 hours",
+        "major-event keyword: safety"
+      ],
+      "section": "ai_engineering",
+      "source_category": "industry",
+      "source_id": "techcrunch_ai",
+      "source_name": "TechCrunch AI",
+      "title": "Frontier labs aren’t opening up AI chatbots for user safety testing",
+      "url": "https://techcrunch.com/2026/12/17/frontier-labs-arent-opening-up-ai-chatbots-for-user-safety-testing"
+    },
+    {
+      "also_covered_by": [],
       "authors": [
         "Michelle Kim"
       ],
@@ -1034,6 +1035,96 @@
       "url": "https://confer.to/blog/2026/01/private-inference"
     },
     {
+      "authors": [
+        "ecballer17"
+      ],
+      "canonical_url": "https://www.impulselabs.ai",
+      "cluster_sources": [
+        "Hacker News"
+      ],
+      "description": "Hacker News discussion",
+      "event_cluster_id": "586936654117",
+      "fetched_at": "2026-12-17T16:53:15Z",
+      "id": "hn-50936869",
+      "image_url": "",
+      "is_breaking": false,
+      "is_long_read": false,
+      "is_must_read": false,
+      "published_at": "2026-12-17T15:08:05Z",
+      "research_track": "",
+      "score": 14,
+      "score_reasons": [
+        "medium source",
+        "published within 6 hours",
+        "technical relevance: agent",
+        "startup/product signal: Show HN"
+      ],
+      "section": "startup_product",
+      "source_category": "community",
+      "source_id": "hacker_news",
+      "source_name": "Hacker News",
+      "title": "Show HN: We built an ML engineer agent that topped OpenAI's MLE-bench",
+      "url": "https://www.impulselabs.ai"
+    },
+    {
+      "authors": [],
+      "canonical_url": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
+      "cluster_sources": [
+        "Hugging Face Blog"
+      ],
+      "description": "",
+      "event_cluster_id": "995fb32450b5",
+      "fetched_at": "2026-12-17T16:53:15Z",
+      "id": "995fb32450b59999efcb",
+      "image_url": "",
+      "is_breaking": false,
+      "is_long_read": false,
+      "is_must_read": false,
+      "published_at": "2026-12-17T00:00:00Z",
+      "research_track": "",
+      "score": 14,
+      "score_reasons": [
+        "high source",
+        "published within 24 hours",
+        "technical relevance: evaluation"
+      ],
+      "section": "ai_engineering",
+      "source_category": "engineering",
+      "source_id": "huggingface_blog",
+      "source_name": "Hugging Face Blog",
+      "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
+      "url": "https://huggingface.co/blog/mapping-evaluation-ecosystem"
+    },
+    {
+      "authors": [],
+      "canonical_url": "https://pytorch.org/blog/pytorch-foundation-ambassador-community-highlights-december-2026",
+      "cluster_sources": [
+        "PyTorch Blog"
+      ],
+      "description": "",
+      "event_cluster_id": "e5f098907c5a",
+      "fetched_at": "2026-12-17T16:53:15Z",
+      "id": "e5f098907c5aa5d835bc",
+      "image_url": "",
+      "is_breaking": false,
+      "is_long_read": false,
+      "is_must_read": false,
+      "published_at": "2026-12-17T00:00:00Z",
+      "research_track": "",
+      "score": 14,
+      "score_reasons": [
+        "high source",
+        "published within 24 hours",
+        "technical relevance: PyTorch"
+      ],
+      "section": "ai_engineering",
+      "source_category": "engineering",
+      "source_id": "pytorch_blog",
+      "source_name": "PyTorch Blog",
+      "title": "PyTorch Foundation Ambassador Community Highlights December 2026",
+      "url": "https://pytorch.org/blog/pytorch-foundation-ambassador-community-highlights-december-2026"
+    },
+    {
       "also_covered_by": [],
       "authors": [],
       "canonical_url": "https://simonwillison.net/2026/Dec/16/xkcd-3338-internet-friends",
@@ -1063,6 +1154,7 @@
       "url": "https://simonwillison.net/2026/Dec/16/xkcd-3338-internet-friends"
     },
     {
+      "also_covered_by": [],
       "authors": [
         "Shilong Zhang",
         "Shoufa Chen",
@@ -1079,7 +1171,7 @@
       ],
       "description": "The variational autoencoder (VAE), a core component of latent diffusion models, is widely believed to suffer from a reconstruction-diffusability dilemma. Recent work has shown that aligning its clean latents with pretrained...",
       "event_cluster_id": "76e4b629f787",
-      "fetched_at": "2026-12-17T11:12:18Z",
+      "fetched_at": "2026-12-17T16:53:15Z",
       "id": "76e4b629f7877c993253",
       "image_url": "",
       "is_breaking": false,
@@ -1102,6 +1194,7 @@
       "url": "https://arxiv.org/abs/2612.27231v1"
     },
     {
+      "also_covered_by": [],
       "authors": [
         "Jiacheng Cui",
         "Xinyue Bi",
@@ -1115,7 +1208,7 @@
       ],
       "description": "Modern image generation relies on implicit visual representations by GANs, diffusion or autoregressive models, which synthesize pixels without explicit objects, lights or camera, so their output cannot be verified or corrected except by...",
       "event_cluster_id": "d0068020553d",
-      "fetched_at": "2026-12-17T11:12:18Z",
+      "fetched_at": "2026-12-17T16:53:15Z",
       "id": "d0068020553d6ec22560",
       "image_url": "",
       "is_breaking": false,
@@ -1138,6 +1231,7 @@
       "url": "https://arxiv.org/abs/2612.27210v1"
     },
     {
+      "also_covered_by": [],
       "authors": [
         "Jiaxing Wu",
         "Wenqi Zhang",
@@ -1154,7 +1248,7 @@
       ],
       "description": "Large language models increasingly interact with humans and other AI agents, raising concerns for multi-agent safety. Yet little is known about how they internally represent their social counterparts and how such representations shape...",
       "event_cluster_id": "66bd0ef64a9f",
-      "fetched_at": "2026-12-17T11:12:18Z",
+      "fetched_at": "2026-12-17T16:53:15Z",
       "id": "66bd0ef64a9fc0d48ff9",
       "image_url": "",
       "is_breaking": false,
@@ -1239,6 +1333,45 @@
       "url": "https://pytorch.org/blog/performant-profiling-mapping-cuda-graph-kernels-to-fully-qualified-pytorch-layer-names"
     },
     {
+      "authors": [
+        "Ozkan Cigdem",
+        "Silvia Zottin",
+        "David L. Barbee",
+        "Sravya Koduri",
+        "Sherif B. Elsherif",
+        "Michael J. Zelefsky",
+        "Valentina Mazzoli",
+        "Riccardo Lattanzi"
+      ],
+      "canonical_url": "https://arxiv.org/abs/2612.25386v1",
+      "cluster_sources": [
+        "arXiv - Medical AI and Neuroimaging"
+      ],
+      "description": "Hydrogel rectal spacers used during prostate radiotherapy alter the appearance of the posterior prostate on magnetic resonance imaging (MRI), whereas available prostate segmentation models were trained on MRI without spacers. We...",
+      "event_cluster_id": "bfab1002d6c5",
+      "fetched_at": "2026-12-17T03:29:06Z",
+      "id": "bfab1002d6c52508f228",
+      "image_url": "",
+      "is_breaking": false,
+      "is_long_read": false,
+      "is_must_read": false,
+      "published_at": "2026-12-15T19:28:47Z",
+      "research_track": "medical_neuroimaging",
+      "score": 14,
+      "score_reasons": [
+        "medium source",
+        "published within 48 hours",
+        "major-event keyword: model",
+        "research relevance: MRI"
+      ],
+      "section": "medical_neuroimaging",
+      "source_category": "research",
+      "source_id": "arxiv_medical_neuro",
+      "source_name": "arXiv - Medical AI and Neuroimaging",
+      "title": "Automatic joint segmentation of the prostate and hydrogel rectal spacer on T2-weighted MRI for radiotherapy planning",
+      "url": "https://arxiv.org/abs/2612.25386v1"
+    },
+    {
       "also_covered_by": [],
       "authors": [],
       "canonical_url": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
@@ -1269,23 +1402,22 @@
       "url": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model"
     },
     {
-      "also_covered_by": [],
       "authors": [
-        "MIT Technology Review Insights"
+        "Thomas Macaulay"
       ],
-      "canonical_url": "https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai",
+      "canonical_url": "https://www.technologyreview.com/2026/12/17/1153824/the-download-ai-2026-charts-china-rare-earths",
       "cluster_sources": [
         "MIT Technology Review - Artificial Intelligence"
       ],
-      "description": "For 15 years, cloud-first was the prevailing approach for enterprise IT. The presumption was that new workloads belonged in the cloud, unless there was a compelling exception. But today, IT leaders are reassessing that strategy, with many..",
-      "event_cluster_id": "5f6f56d9fead",
-      "fetched_at": "2026-12-16T15:35:08Z",
-      "id": "5f6f56d9fead80bc9709",
+      "description": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. These 10 charts show what changed in AI in 2026 It’s been a crazy year for AI. The technology is...",
+      "event_cluster_id": "030cb47408f8",
+      "fetched_at": "2026-12-17T16:53:15Z",
+      "id": "030cb47408f893505941",
       "image_url": "",
       "is_breaking": false,
       "is_long_read": true,
       "is_must_read": false,
-      "published_at": "2026-12-16T13:30:00Z",
+      "published_at": "2026-12-17T13:10:00Z",
       "research_track": "",
       "score": 12,
       "score_reasons": [
@@ -1296,68 +1428,66 @@
       "source_category": "analysis",
       "source_id": "mit_tr_ai",
       "source_name": "MIT Technology Review - Artificial Intelligence",
-      "title": "Modernizing enterprise infrastructure for AI",
-      "url": "https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai"
+      "title": "The Download: AI’s year in 10 charts and China’s grip on rare earths",
+      "url": "https://www.technologyreview.com/2026/12/17/1153824/the-download-ai-2026-charts-china-rare-earths"
     },
     {
-      "also_covered_by": [],
-      "authors": [],
-      "canonical_url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
-      "cluster_sources": [
-        "Hugging Face Blog"
+      "authors": [
+        "Casey Crownhart"
       ],
-      "description": "",
-      "event_cluster_id": "b0322f4778df",
-      "fetched_at": "2026-12-15T16:59:33Z",
-      "id": "b0322f4778df8572a953",
+      "canonical_url": "https://www.technologyreview.com/2026/12/17/1153529/rare-earth-metals-china",
+      "cluster_sources": [
+        "MIT Technology Review - Artificial Intelligence"
+      ],
+      "description": "Leaders from the world’s largest economies met this week at the G20 summit, where they discussed huge topics like the war in Ukraine and how to govern artificial intelligence. Also on the agenda? Dysprosium. That’s right, the...",
+      "event_cluster_id": "ea0ff1a2a76b",
+      "fetched_at": "2026-12-17T16:53:15Z",
+      "id": "ea0ff1a2a76b4aa18be8",
       "image_url": "",
       "is_breaking": false,
-      "is_long_read": false,
+      "is_long_read": true,
       "is_must_read": false,
-      "published_at": "2026-12-15T15:47:52Z",
+      "published_at": "2026-12-17T11:00:00Z",
       "research_track": "",
       "score": 12,
       "score_reasons": [
         "high source",
         "published within 6 hours"
+      ],
+      "section": "long_reads",
+      "source_category": "analysis",
+      "source_id": "mit_tr_ai",
+      "source_name": "MIT Technology Review - Artificial Intelligence",
+      "title": "Why is the world so worried about China’s control of rare earths?",
+      "url": "https://www.technologyreview.com/2026/12/17/1153529/rare-earth-metals-china"
+    },
+    {
+      "authors": [],
+      "canonical_url": "https://huggingface.co/blog/smolswarm",
+      "cluster_sources": [
+        "Hugging Face Blog"
+      ],
+      "description": "",
+      "event_cluster_id": "41ca1e71c1d1",
+      "fetched_at": "2026-12-17T16:53:15Z",
+      "id": "41ca1e71c1d1023b9e2c",
+      "image_url": "",
+      "is_breaking": false,
+      "is_long_read": false,
+      "is_must_read": false,
+      "published_at": "2026-12-17T00:00:00Z",
+      "research_track": "",
+      "score": 11,
+      "score_reasons": [
+        "high source",
+        "published within 24 hours"
       ],
       "section": "ai_engineering",
       "source_category": "engineering",
       "source_id": "huggingface_blog",
       "source_name": "Hugging Face Blog",
-      "title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
-      "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm"
-    },
-    {
-      "also_covered_by": [],
-      "authors": [
-        "Thomas Macaulay"
-      ],
-      "canonical_url": "https://www.technologyreview.com/2026/12/15/1152991/the-download-robots-learn-to-move-ai-clones",
-      "cluster_sources": [
-        "MIT Technology Review - Artificial Intelligence"
-      ],
-      "description": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. AI taught robots to think. Now they need to learn to move. —Pulkit Agrawal, director of the...",
-      "event_cluster_id": "076c75a52d82",
-      "fetched_at": "2026-12-15T16:59:33Z",
-      "id": "076c75a52d82ae1fc027",
-      "image_url": "",
-      "is_breaking": false,
-      "is_long_read": true,
-      "is_must_read": false,
-      "published_at": "2026-12-15T13:10:00Z",
-      "research_track": "",
-      "score": 12,
-      "score_reasons": [
-        "high source",
-        "published within 6 hours"
-      ],
-      "section": "long_reads",
-      "source_category": "analysis",
-      "source_id": "mit_tr_ai",
-      "source_name": "MIT Technology Review - Artificial Intelligence",
-      "title": "The Download: Teaching robots to move and the AI clone economy",
-      "url": "https://www.technologyreview.com/2026/12/15/1152991/the-download-robots-learn-to-move-ai-clones"
+      "title": "SmolSwarm: learning to collaborate through self-distillation",
+      "url": "https://huggingface.co/blog/smolswarm"
     },
     {
       "also_covered_by": [],
@@ -1426,7 +1556,7 @@
       ],
       "description": "December 16, 2026",
       "event_cluster_id": "97468ff51b26",
-      "fetched_at": "2026-12-17T11:12:18Z",
+      "fetched_at": "2026-12-17T16:53:15Z",
       "id": "97468ff51b265be9c1c9",
       "image_url": "https://storage.googleapis.com/gweb-research2023-media/original_images/OutbreakResilienceFigure1-GoogleEarthAIHero.gif",
       "is_breaking": false,
@@ -1448,13 +1578,13 @@
     }
   ],
   "date_label": "Thursday, December 17, 2026",
-  "generated_at": "2026-12-17T11:12:18Z",
+  "generated_at": "2026-12-17T16:53:15Z",
   "summary": {
-    "duplicates_removed": 1,
-    "failed_sources": 0,
-    "fetched_items": 215,
-    "retained_items": 43,
-    "successful_sources": 21
+    "duplicates_removed": 0,
+    "failed_sources": 1,
+    "fetched_items": 200,
+    "retained_items": 47,
+    "successful_sources": 20
   },
   "timezone": "Asia/Bangkok"
 }
