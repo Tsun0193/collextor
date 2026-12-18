@@ -1,6 +1,7 @@
 {
   "articles": [
     {
+      "also_covered_by": [],
       "authors": [
         "Jagmeet Singh"
       ],
@@ -34,6 +35,7 @@
       "url": "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident"
     },
     {
+      "also_covered_by": [],
       "authors": [
         "Rebecca Bellan"
       ],
@@ -43,10 +45,10 @@
       ],
       "description": "French AI startup Mistral has released two smaller, highly capable open-weight models that rival Chinese competitors on performance and efficiency, as it sets its sights on leading the AI frontier.",
       "event_cluster_id": "fa4fe6f1d015",
-      "fetched_at": "2026-12-18T02:40:05Z",
+      "fetched_at": "2026-12-18T10:44:53Z",
       "id": "fa4fe6f1d0157298c467",
       "image_url": "",
-      "is_breaking": true,
+      "is_breaking": false,
       "is_long_read": false,
       "is_must_read": true,
       "published_at": "2026-12-17T18:29:37Z",
@@ -168,6 +170,7 @@
       "url": "https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months"
     },
     {
+      "also_covered_by": [],
       "authors": [
         "Jagmeet Singh"
       ],
@@ -198,6 +201,120 @@
       "source_name": "TechCrunch AI",
       "title": "India’s deep tech ambitions collide with its VCs’ risk appetite",
       "url": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite"
+    },
+    {
+      "authors": [
+        "Tirthajit Baruah",
+        "Punit Rathore"
+      ],
+      "canonical_url": "https://arxiv.org/abs/2612.29120v1",
+      "cluster_sources": [
+        "arXiv - Medical AI and Neuroimaging"
+      ],
+      "description": "Self-supervised pretraining for medical images often restores patches damaged by multiple corruptions simultaneously, such as masking, noise, and rotation, on the assumption that each corruption teaches something useful. In our initial...",
+      "event_cluster_id": "c0a6a8e62fcd",
+      "fetched_at": "2026-12-18T10:44:53Z",
+      "id": "c0a6a8e62fcd0dac9cc9",
+      "image_url": "",
+      "is_breaking": false,
+      "is_long_read": false,
+      "is_must_read": true,
+      "published_at": "2026-12-17T16:48:31Z",
+      "research_track": "medical_neuroimaging",
+      "score": 19,
+      "score_reasons": [
+        "medium source",
+        "published within 24 hours",
+        "major-event keyword: training",
+        "research relevance: medical imaging, medical image",
+        "technical relevance: self-supervised"
+      ],
+      "section": "medical_neuroimaging",
+      "source_category": "research",
+      "source_id": "arxiv_medical_neuro",
+      "source_name": "arXiv - Medical AI and Neuroimaging",
+      "title": "When the target is still in the input: how added corruptions change what masked pretraining learns in medical imaging",
+      "url": "https://arxiv.org/abs/2612.29120v1"
+    },
+    {
+      "authors": [
+        "Vivien van Veldhuizen",
+        "Tim Veenboer",
+        "Eric Marcus",
+        "George Yiasemis",
+        "Luuk Balkenende",
+        "Ritse M. Mann",
+        "Jonas Teuwen",
+        "Kevin B. W. Groot Lipman"
+      ],
+      "canonical_url": "https://arxiv.org/abs/2612.29117v1",
+      "cluster_sources": [
+        "arXiv - Medical AI and Neuroimaging"
+      ],
+      "description": "Breast MRI is a multi-sequence, volumetric modality for breast cancer screening, diagnosis and treatment monitoring, yet deep learning models in this domain remain limited by scarce expert annotations and single-task specialization....",
+      "event_cluster_id": "a4f25ab0264f",
+      "fetched_at": "2026-12-18T10:44:53Z",
+      "id": "a4f25ab0264ff1d984ba",
+      "image_url": "",
+      "is_breaking": false,
+      "is_long_read": false,
+      "is_must_read": true,
+      "published_at": "2026-12-17T16:48:03Z",
+      "research_track": "medical_neuroimaging",
+      "score": 19,
+      "score_reasons": [
+        "medium source",
+        "published within 24 hours",
+        "major-event keyword: model",
+        "research relevance: MRI",
+        "technical relevance: foundation model"
+      ],
+      "section": "medical_neuroimaging",
+      "source_category": "research",
+      "source_id": "arxiv_medical_neuro",
+      "source_name": "arXiv - Medical AI and Neuroimaging",
+      "title": "Juno: a Volumetric Foundation Model for Breast MRI",
+      "url": "https://arxiv.org/abs/2612.29117v1"
+    },
+    {
+      "authors": [
+        "Weiwei Cao",
+        "Jianqin Liu",
+        "Shiyuan Ma",
+        "Wanxing Chang",
+        "Ruifeng Yuan",
+        "Bowen Shi",
+        "Ling Zhang",
+        "Jianpeng Zhang"
+      ],
+      "canonical_url": "https://arxiv.org/abs/2612.28370v1",
+      "cluster_sources": [
+        "arXiv - Medical AI and Neuroimaging"
+      ],
+      "description": "Reasoning multimodal large language models (MLLMs) excel in general domains, but extending this success to 3D medical imaging remains challenging. Most existing medical MLLMs typically following a forward reasoning paradigm that...",
+      "event_cluster_id": "fe8971a27826",
+      "fetched_at": "2026-12-18T10:44:53Z",
+      "id": "fe8971a27826de5e83ce",
+      "image_url": "",
+      "is_breaking": false,
+      "is_long_read": false,
+      "is_must_read": true,
+      "published_at": "2026-12-17T10:45:02Z",
+      "research_track": "medical_neuroimaging",
+      "score": 19,
+      "score_reasons": [
+        "medium source",
+        "published within 24 hours",
+        "major-event keyword: model",
+        "research relevance: medical imaging, 3D medical imaging",
+        "technical relevance: multimodal, reasoning"
+      ],
+      "section": "medical_neuroimaging",
+      "source_category": "research",
+      "source_id": "arxiv_medical_neuro",
+      "source_name": "arXiv - Medical AI and Neuroimaging",
+      "title": "Enhancing 3D Medical MLLM via Reverse Chain-of-Thought Reasoning",
+      "url": "https://arxiv.org/abs/2612.28370v1"
     },
     {
       "also_covered_by": [],
@@ -282,49 +399,6 @@
       "url": "https://arxiv.org/abs/2612.26808v1"
     },
     {
-      "also_covered_by": [
-        "arXiv - Medical AI and Neuroimaging"
-      ],
-      "authors": [
-        "Hanyi Zhang",
-        "Zsófia Somogyiné Nagy",
-        "Weilu Chai",
-        "Johannes Haubold",
-        "Christoph M. Friedrich",
-        "Börge Schmidt",
-        "Fabian Bamberg",
-        "Christopher L. Schlett"
-      ],
-      "canonical_url": "https://arxiv.org/abs/2612.26279v1",
-      "cluster_sources": [
-        "arXiv - Multimodal and Foundation Models"
-      ],
-      "description": "Pancreatic cancer is one of the most lethal malignancies and is usually diagnosed at an advanced stage. Pancreatic cystic lesions (PCLs), some of which can progress to pancreatic cancer, and changes of the ductal system are important...",
-      "event_cluster_id": "3dd6db3be617",
-      "fetched_at": "2026-12-17T03:29:06Z",
-      "id": "3dd6db3be617f1006c1d",
-      "image_url": "",
-      "is_breaking": false,
-      "is_long_read": false,
-      "is_must_read": true,
-      "published_at": "2026-12-16T10:08:07Z",
-      "research_track": "multimodal_foundation",
-      "score": 19,
-      "score_reasons": [
-        "medium source",
-        "published within 24 hours",
-        "research relevance: MRI",
-        "technical relevance: vision-language, agent, reasoning",
-        "covered by multiple configured sources"
-      ],
-      "section": "multimodal_foundation",
-      "source_category": "research",
-      "source_id": "arxiv_multimodal",
-      "source_name": "arXiv - Multimodal and Foundation Models",
-      "title": "Anatomy in the Loop: Prior-Guided Multi-Agent Vision-Language Reasoning for Complex Pancreas and Incidental Cyst Assessment on MRI",
-      "url": "https://arxiv.org/abs/2612.26279v1"
-    },
-    {
       "authors": [],
       "canonical_url": "https://huggingface.co/blog/nvidia/nemotron-decide-handoff",
       "cluster_sources": [
@@ -393,39 +467,6 @@
       "source_name": "arXiv - Medical AI and Neuroimaging",
       "title": "CLOUPE: Contrast- and Acceleration-Conditioned Sampling and Reconstruction for Accelerated MRI",
       "url": "https://arxiv.org/abs/2612.26912v1"
-    },
-    {
-      "also_covered_by": [],
-      "authors": [
-        "Tim De Chant"
-      ],
-      "canonical_url": "https://techcrunch.com/2026/12/15/neuralwatt-says-it-can-double-inference-capacity-without-new-power-plants-heres-how",
-      "cluster_sources": [
-        "TechCrunch AI"
-      ],
-      "description": "Neuralwatt has built software that it says can let today's data centers handle twice as much inference without needing additional power.",
-      "event_cluster_id": "f586f7d43542",
-      "fetched_at": "2026-12-15T16:59:33Z",
-      "id": "f586f7d435428e1daafb",
-      "image_url": "",
-      "is_breaking": true,
-      "is_long_read": false,
-      "is_must_read": true,
-      "published_at": "2026-12-15T12:00:00Z",
-      "research_track": "",
-      "score": 18,
-      "score_reasons": [
-        "high source",
-        "published within 6 hours",
-        "major-event keyword: inference, data center",
-        "technical relevance: inference"
-      ],
-      "section": "business_policy",
-      "source_category": "industry",
-      "source_id": "techcrunch_ai",
-      "source_name": "TechCrunch AI",
-      "title": "Neuralwatt says it can double inference capacity without new power plants — here’s how",
-      "url": "https://techcrunch.com/2026/12/15/neuralwatt-says-it-can-double-inference-capacity-without-new-power-plants-heres-how"
     },
     {
       "also_covered_by": [],
@@ -624,37 +665,105 @@
       "url": "https://github.com/arden-hq/arden"
     },
     {
-      "also_covered_by": [],
-      "authors": [
-        "Julie Bort"
-      ],
-      "canonical_url": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model",
+      "authors": [],
+      "canonical_url": "https://simonwillison.net/2026/Dec/18/hang-xu",
       "cluster_sources": [
-        "TechCrunch AI"
+        "Simon Willison"
       ],
-      "description": "While much of the world is still pondering the Nvidia CEO's fall from grace, its employees remain working away, shipping products, including its first decision model.",
-      "event_cluster_id": "6946ee3607c0",
-      "fetched_at": "2026-12-16T00:39:42Z",
-      "id": "6946ee3607c0dbe6e8ab",
+      "description": "Unlike previous methods of building products from simple MVPs to big and complex products, Al design tools go broad and complex first, thus requiring the designer to actively scale it back down. [...] Instead of deciding what to build,...",
+      "event_cluster_id": "0a47a8499f4a",
+      "fetched_at": "2026-12-18T10:44:53Z",
+      "id": "0a47a8499f4a4b0cb15e",
+      "image_url": "https://static.simonwillison.net/static/2026-12-17/IMG_0670.webp",
+      "is_breaking": false,
+      "is_long_read": false,
+      "is_must_read": true,
+      "published_at": "2026-12-18T08:03:51Z",
+      "research_track": "",
+      "score": 16,
+      "score_reasons": [
+        "critical source",
+        "published within 6 hours",
+        "startup/product signal: product"
+      ],
+      "section": "ai_engineering",
+      "source_category": "engineering",
+      "source_id": "simon_willison",
+      "source_name": "Simon Willison",
+      "title": "Quoting Hang Xu",
+      "url": "https://simonwillison.net/2026/Dec/18/hang-xu"
+    },
+    {
+      "authors": [
+        "swyx .ai"
+      ],
+      "canonical_url": "https://latent.space/p/ainews-claude-conjectures",
+      "cluster_sources": [
+        "Latent Space"
+      ],
+      "description": "December 17, 2026 — Hundreds of research leads, four preliminary experimental results, and a glimpse of Anthropic’s unreleased Model 7.",
+      "event_cluster_id": "52b6042a70b3",
+      "fetched_at": "2026-12-18T10:44:53Z",
+      "id": "52b6042a70b356cbc288",
+      "image_url": "",
+      "is_breaking": false,
+      "is_long_read": true,
+      "is_must_read": true,
+      "published_at": "2026-12-18T03:39:31Z",
+      "research_track": "",
+      "score": 16,
+      "score_reasons": [
+        "high source",
+        "published within 24 hours",
+        "major-event keyword: release, released, model",
+        "long-read source"
+      ],
+      "section": "long_reads",
+      "source_category": "long-read",
+      "source_id": "latent_space",
+      "source_name": "Latent Space",
+      "title": "[AINews] Claude Conjectures — up to $100M to test hypotheses from 2.3 million AI-generated leads",
+      "url": "https://latent.space/p/ainews-claude-conjectures"
+    },
+    {
+      "authors": [
+        "Qingle Liu",
+        "Chunyu Liu",
+        "Wenyi Li",
+        "Deyao Hong",
+        "Yong Yan",
+        "Kaicheng Yang",
+        "Kaituo Feng",
+        "Mingju Gao"
+      ],
+      "canonical_url": "https://arxiv.org/abs/2612.29424v1",
+      "cluster_sources": [
+        "arXiv - Multimodal and Foundation Models"
+      ],
+      "description": "Real-world video production requires an agent to close the entire loop: comprehend raw multimodal footage, plan cuts, invoke code or editing tools, and render a finished video. Existing benchmarks, however, isolate visual subtasks,...",
+      "event_cluster_id": "a2eddf1235d3",
+      "fetched_at": "2026-12-18T10:44:53Z",
+      "id": "a2eddf1235d342b036f3",
       "image_url": "",
       "is_breaking": false,
       "is_long_read": false,
       "is_must_read": true,
-      "published_at": "2026-12-15T21:34:10Z",
-      "research_track": "",
-      "score": 17,
+      "published_at": "2026-12-17T18:58:00Z",
+      "research_track": "multimodal_foundation",
+      "score": 16,
       "score_reasons": [
-        "high source",
-        "published within 6 hours",
-        "major-event keyword: model",
+        "medium source",
+        "published within 24 hours",
+        "major-event keyword: benchmark",
+        "technical relevance: multimodal, agent",
         "startup/product signal: product"
       ],
-      "section": "business_policy",
-      "source_category": "industry",
-      "source_id": "techcrunch_ai",
-      "source_name": "TechCrunch AI",
-      "title": "Nvidia is latest to challenge Jev with its first open weight decision model",
-      "url": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model"
+      "section": "multimodal_foundation",
+      "source_category": "research",
+      "source_id": "arxiv_multimodal",
+      "source_name": "arXiv - Multimodal and Foundation Models",
+      "title": "FrontierCutBench: Benchmarking AI Agents for Professional Video Editing and Creation",
+      "url": "https://arxiv.org/abs/2612.29424v1"
     },
     {
       "also_covered_by": [],
@@ -696,80 +805,35 @@
       "url": "https://arxiv.org/abs/2612.27206v1"
     },
     {
-      "also_covered_by": [],
       "authors": [
-        "Alberto Dorizza",
-        "Giulia Marchiori Pietrosanti",
-        "Giulio Rossolini",
-        "Alessandro Biondi"
+        "James Temple"
       ],
-      "canonical_url": "https://arxiv.org/abs/2612.26938v1",
+      "canonical_url": "https://www.technologyreview.com/2026/12/18/1154010/the-shocking-methane-math-of-the-data-center-development-boom",
       "cluster_sources": [
-        "arXiv - Medical AI and Neuroimaging"
+        "MIT Technology Review - Artificial Intelligence"
       ],
-      "description": "Deep learning models for endoscopic image analysis must cope with degradations such as blur, noise and uneven illumination, which often affect only part of the frame. Robustness benchmarks in medical imaging, however, mostly corrupt the...",
-      "event_cluster_id": "2a5614ab332a",
-      "fetched_at": "2026-12-17T11:12:18Z",
-      "id": "2a5614ab332add4a04e8",
+      "description": "In the race to secure AI computing power, some of the biggest tech companies are counting on a type of engine that could substantially boost emissions of methane, a powerful greenhouse gas. Developers of large data centers that are or...",
+      "event_cluster_id": "0c2f70b222ec",
+      "fetched_at": "2026-12-18T10:44:53Z",
+      "id": "0c2f70b222ec04093604",
       "image_url": "",
       "is_breaking": false,
-      "is_long_read": false,
-      "is_must_read": true,
-      "published_at": "2026-12-16T16:48:35Z",
-      "research_track": "medical_neuroimaging",
-      "score": 16,
+      "is_long_read": true,
+      "is_must_read": false,
+      "published_at": "2026-12-18T10:00:00Z",
+      "research_track": "",
+      "score": 15,
       "score_reasons": [
-        "medium source",
-        "published within 24 hours",
-        "major-event keyword: model, benchmark",
-        "research relevance: medical imaging"
+        "high source",
+        "published within 6 hours",
+        "major-event keyword: data center"
       ],
-      "section": "medical_neuroimaging",
-      "source_category": "research",
-      "source_id": "arxiv_medical_neuro",
-      "source_name": "arXiv - Medical AI and Neuroimaging",
-      "title": "Feature-Level Robustness Analysis under Localized Corruptions in Endoscopic Imaging",
-      "url": "https://arxiv.org/abs/2612.26938v1"
-    },
-    {
-      "authors": [
-        "Tristan Gallent",
-        "Ching Fang",
-        "Vera Sorin",
-        "Maxwell Reynolds",
-        "Jack Wessell",
-        "Gian Marco Conte",
-        "Matthew Kowal",
-        "Jatin Nainani"
-      ],
-      "canonical_url": "https://arxiv.org/abs/2612.26318v1",
-      "cluster_sources": [
-        "arXiv - Multimodal and Foundation Models"
-      ],
-      "description": "Foundation models are entering radiology as general-purpose image encoders and vision-language report generators, yet they inherit confounding associations such as treating a chest tube as evidence of pneumothorax rather than pleural air...",
-      "event_cluster_id": "ba98a0649f89",
-      "fetched_at": "2026-12-17T03:29:06Z",
-      "id": "ba98a0649f8964bb02d6",
-      "image_url": "",
-      "is_breaking": false,
-      "is_long_read": false,
-      "is_must_read": true,
-      "published_at": "2026-12-16T10:36:11Z",
-      "research_track": "multimodal_foundation",
-      "score": 16,
-      "score_reasons": [
-        "medium source",
-        "published within 24 hours",
-        "major-event keyword: model",
-        "technical relevance: vision-language, foundation model",
-        "startup/product signal: API"
-      ],
-      "section": "multimodal_foundation",
-      "source_category": "research",
-      "source_id": "arxiv_multimodal",
-      "source_name": "arXiv - Multimodal and Foundation Models",
-      "title": "Controlling Feature Reliance in Radiology Foundation Models through Representation Shaping",
-      "url": "https://arxiv.org/abs/2612.26318v1"
+      "section": "business_policy",
+      "source_category": "analysis",
+      "source_id": "mit_tr_ai",
+      "source_name": "MIT Technology Review - Artificial Intelligence",
+      "title": "The shocking methane math of the data center development boom",
+      "url": "https://www.technologyreview.com/2026/12/18/1154010/the-shocking-methane-math-of-the-data-center-development-boom"
     },
     {
       "also_covered_by": [],
@@ -836,6 +900,7 @@
       "url": "https://tailscale.com/blog/vibe-coding-lm-studio-local-models"
     },
     {
+      "also_covered_by": [],
       "authors": [],
       "canonical_url": "https://pytorch.org/blog/pytorch-2-16-release-blog",
       "cluster_sources": [
@@ -843,7 +908,7 @@
       ],
       "description": "",
       "event_cluster_id": "6bc4813038f8",
-      "fetched_at": "2026-12-18T02:40:05Z",
+      "fetched_at": "2026-12-18T10:44:53Z",
       "id": "6bc4813038f880de872b",
       "image_url": "",
       "is_breaking": false,
@@ -930,70 +995,71 @@
       "url": "https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era"
     },
     {
-      "also_covered_by": [],
       "authors": [
-        "Mat Honan"
+        "yanis_t"
       ],
-      "canonical_url": "https://www.technologyreview.com/2026/12/16/1153290/introducing-ai-work",
-      "cluster_sources": [
-        "MIT Technology Review - Artificial Intelligence"
-      ],
-      "description": "For more than 125 years, we’ve been writing about the ways technology is changing the world. In recent years that has meant we have concentrated much of our attention on AI. Our journalism has dug into how the technology is being...",
-      "event_cluster_id": "f00b2799fda7",
-      "fetched_at": "2026-12-16T15:35:08Z",
-      "id": "f00b2799fda727fe131f",
-      "image_url": "",
-      "is_breaking": false,
-      "is_long_read": true,
-      "is_must_read": false,
-      "published_at": "2026-12-16T10:00:00Z",
-      "research_track": "",
-      "score": 15,
-      "score_reasons": [
-        "high source",
-        "published within 6 hours",
-        "major-event keyword: introducing"
-      ],
-      "section": "long_reads",
-      "source_category": "analysis",
-      "source_id": "mit_tr_ai",
-      "source_name": "MIT Technology Review - Artificial Intelligence",
-      "title": "Introducing AI @ Work",
-      "url": "https://www.technologyreview.com/2026/12/16/1153290/introducing-ai-work"
-    },
-    {
-      "authors": [
-        "hemanth2k"
-      ],
-      "canonical_url": "https://hemanth1999k.github.io/ai-code-review",
+      "canonical_url": "https://github.com/odosui/xteam",
       "cluster_sources": [
         "Hacker News"
       ],
       "description": "Hacker News discussion",
-      "event_cluster_id": "23b47fe9960e",
-      "fetched_at": "2026-12-18T02:40:05Z",
-      "id": "hn-50946214",
+      "event_cluster_id": "0554fe1ba0c2",
+      "fetched_at": "2026-12-18T10:44:53Z",
+      "id": "hn-50949621",
       "image_url": "",
       "is_breaking": false,
       "is_long_read": false,
       "is_must_read": false,
-      "published_at": "2026-12-18T02:37:38Z",
+      "published_at": "2026-12-18T10:44:32Z",
       "research_track": "",
       "score": 14,
       "score_reasons": [
         "medium source",
         "published within 6 hours",
-        "major-event keyword: open-source",
+        "technical relevance: agent",
         "startup/product signal: Show HN"
       ],
       "section": "startup_product",
       "source_category": "community",
       "source_id": "hacker_news",
       "source_name": "Hacker News",
-      "title": "Show HN: AI Code Review – open-source PR reviewer where a verifier argues back",
-      "url": "https://hemanth1999k.github.io/ai-code-review"
+      "title": "Show HN: XTeam – A task board where the devs are AI agents",
+      "url": "https://github.com/odosui/xteam"
     },
     {
+      "authors": [
+        "nkopylov"
+      ],
+      "canonical_url": "https://github.com/nkopylov/hindsight-go-port",
+      "cluster_sources": [
+        "Hacker News"
+      ],
+      "description": "Hacker News discussion",
+      "event_cluster_id": "b27d221ef567",
+      "fetched_at": "2026-12-18T10:44:53Z",
+      "id": "hn-50949571",
+      "image_url": "",
+      "is_breaking": false,
+      "is_long_read": false,
+      "is_must_read": false,
+      "published_at": "2026-12-18T10:38:57Z",
+      "research_track": "",
+      "score": 14,
+      "score_reasons": [
+        "medium source",
+        "published within 6 hours",
+        "technical relevance: agent",
+        "startup/product signal: Show HN"
+      ],
+      "section": "startup_product",
+      "source_category": "community",
+      "source_id": "hacker_news",
+      "source_name": "Hacker News",
+      "title": "Show HN: Long-term memory for AI agents in 70 MB of RAM (Go port of Hindsight)",
+      "url": "https://github.com/nkopylov/hindsight-go-port"
+    },
+    {
+      "also_covered_by": [],
       "authors": [],
       "canonical_url": "https://simonwillison.net/2026/Dec/18/gilad-edelman",
       "cluster_sources": [
@@ -1022,6 +1088,7 @@
       "url": "https://simonwillison.net/2026/Dec/18/gilad-edelman"
     },
     {
+      "also_covered_by": [],
       "authors": [],
       "canonical_url": "https://simonwillison.net/2026/Dec/17/datasette-paper",
       "cluster_sources": [
@@ -1050,6 +1117,7 @@
       "url": "https://simonwillison.net/2026/Dec/17/datasette-paper"
     },
     {
+      "also_covered_by": [],
       "authors": [],
       "canonical_url": "https://huggingface.co/blog/allenai/molmo3-vllm",
       "cluster_sources": [
@@ -1057,7 +1125,7 @@
       ],
       "description": "",
       "event_cluster_id": "26040c66e29c",
-      "fetched_at": "2026-12-18T02:40:05Z",
+      "fetched_at": "2026-12-18T10:44:53Z",
       "id": "26040c66e29ca444920f",
       "image_url": "",
       "is_breaking": false,
@@ -1079,6 +1147,155 @@
       "url": "https://huggingface.co/blog/allenai/molmo3-vllm"
     },
     {
+      "authors": [
+        "Ritesh Thawkar",
+        "Sara Ghaboura",
+        "Omkar Thawakar",
+        "Salman Khan",
+        "Fahad Shahbaz Khan",
+        "Jorma Laaksonen",
+        "Rao Muhammad Anwer"
+      ],
+      "canonical_url": "https://arxiv.org/abs/2612.29446v1",
+      "cluster_sources": [
+        "arXiv - Multimodal and Foundation Models"
+      ],
+      "description": "In the self-evolving paradigm of large multimodal models, a Proposer and a Solver derived from a shared backbone cooperate in a closed training loop: the Proposer generates questions from visual input, and the Solver's most frequent...",
+      "event_cluster_id": "cd416f384a17",
+      "fetched_at": "2026-12-18T10:44:53Z",
+      "id": "cd416f384a17a9419ab0",
+      "image_url": "",
+      "is_breaking": false,
+      "is_long_read": false,
+      "is_must_read": false,
+      "published_at": "2026-12-17T18:59:57Z",
+      "research_track": "multimodal_foundation",
+      "score": 14,
+      "score_reasons": [
+        "medium source",
+        "published within 24 hours",
+        "major-event keyword: model, training",
+        "technical relevance: multimodal"
+      ],
+      "section": "multimodal_foundation",
+      "source_category": "research",
+      "source_id": "arxiv_multimodal",
+      "source_name": "arXiv - Multimodal and Foundation Models",
+      "title": "What to Trust, What to Learn: A Grounded Learning Curriculum for Self-Evolving Large Multimodal Models",
+      "url": "https://arxiv.org/abs/2612.29446v1"
+    },
+    {
+      "authors": [
+        "Xin Zhou",
+        "Zongchuang Zhao",
+        "Zhibo Yang",
+        "Zhaohai Li",
+        "Dingkang Liang",
+        "Xiang Bai"
+      ],
+      "canonical_url": "https://arxiv.org/abs/2612.29442v1",
+      "cluster_sources": [
+        "arXiv - Multimodal and Foundation Models"
+      ],
+      "description": "Coding agents can build 3D scenes through executable programs, but their ability to construct dynamic driving scenes from visual and textual inputs has not been systematically evaluated. Unlike static objects or rooms, driving scenes...",
+      "event_cluster_id": "4527b08fcd9e",
+      "fetched_at": "2026-12-18T10:44:53Z",
+      "id": "4527b08fcd9ebe0036f1",
+      "image_url": "",
+      "is_breaking": false,
+      "is_long_read": false,
+      "is_must_read": false,
+      "published_at": "2026-12-17T18:59:50Z",
+      "research_track": "multimodal_foundation",
+      "score": 14,
+      "score_reasons": [
+        "medium source",
+        "published within 24 hours",
+        "major-event keyword: benchmark",
+        "technical relevance: agent"
+      ],
+      "section": "multimodal_foundation",
+      "source_category": "research",
+      "source_id": "arxiv_multimodal",
+      "source_name": "arXiv - Multimodal and Foundation Models",
+      "title": "DriveMirror: Benchmarking Executable Driving Scene Construction from Video and Language",
+      "url": "https://arxiv.org/abs/2612.29442v1"
+    },
+    {
+      "authors": [
+        "Shubham Patle",
+        "Muhammad Zaigham Zaheer",
+        "Salman Khan"
+      ],
+      "canonical_url": "https://arxiv.org/abs/2612.29418v1",
+      "cluster_sources": [
+        "arXiv - Multimodal and Foundation Models"
+      ],
+      "description": "Earth observation (EO) vision-language models have grown in popularity, yet two limitations remain. First, existing EO training data relies on short category labels or generic captions that describe a typical scene of a category and...",
+      "event_cluster_id": "bbb6ed4e9f54",
+      "fetched_at": "2026-12-18T10:44:53Z",
+      "id": "bbb6ed4e9f54ae6fa8e9",
+      "image_url": "",
+      "is_breaking": false,
+      "is_long_read": false,
+      "is_must_read": false,
+      "published_at": "2026-12-17T18:57:06Z",
+      "research_track": "multimodal_foundation",
+      "score": 14,
+      "score_reasons": [
+        "medium source",
+        "published within 24 hours",
+        "major-event keyword: model, training",
+        "technical relevance: vision-language"
+      ],
+      "section": "multimodal_foundation",
+      "source_category": "research",
+      "source_id": "arxiv_multimodal",
+      "source_name": "arXiv - Multimodal and Foundation Models",
+      "title": "HierGeo: Place-Aware Image-Text Retrieval for Earth Observation",
+      "url": "https://arxiv.org/abs/2612.29418v1"
+    },
+    {
+      "authors": [
+        "Hanoona Rasheed",
+        "Mohammed Irfan Kurpath",
+        "Mohamed Atef Abouelhadid",
+        "Ankan Deria",
+        "Diaa Addeen Abuhani",
+        "Mazen Hany",
+        "Jaseel Muhammad",
+        "Fadillah Adamsyah Maani"
+      ],
+      "canonical_url": "https://arxiv.org/abs/2612.29408v1",
+      "cluster_sources": [
+        "arXiv - Multimodal and Foundation Models"
+      ],
+      "description": "Frontier models show strong semantic understanding, yet direct visual inference remains unreliable on precision-demanding tasks and costly at scale. Instead of using them as predictors, we study autonomous computer vision engineering,...",
+      "event_cluster_id": "35d27468ee3e",
+      "fetched_at": "2026-12-18T10:44:53Z",
+      "id": "35d27468ee3ecb9d2e59",
+      "image_url": "",
+      "is_breaking": false,
+      "is_long_read": false,
+      "is_must_read": false,
+      "published_at": "2026-12-17T18:54:49Z",
+      "research_track": "multimodal_foundation",
+      "score": 14,
+      "score_reasons": [
+        "medium source",
+        "published within 24 hours",
+        "major-event keyword: model, inference",
+        "technical relevance: inference"
+      ],
+      "section": "multimodal_foundation",
+      "source_category": "research",
+      "source_id": "arxiv_multimodal",
+      "source_name": "arXiv - Multimodal and Foundation Models",
+      "title": "AutoCV-Bench: Can Frontier Models Autonomously Solve Computer Vision Problems?",
+      "url": "https://arxiv.org/abs/2612.29408v1"
+    },
+    {
+      "also_covered_by": [],
       "authors": [],
       "canonical_url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
       "cluster_sources": [
@@ -1086,7 +1303,7 @@
       ],
       "description": "",
       "event_cluster_id": "ee706ac25855",
-      "fetched_at": "2026-12-18T02:40:05Z",
+      "fetched_at": "2026-12-18T10:44:53Z",
       "id": "ee706ac258555a120e84",
       "image_url": "",
       "is_breaking": false,
@@ -1106,144 +1323,6 @@
       "source_name": "Hugging Face Blog",
       "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
       "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2"
-    },
-    {
-      "also_covered_by": [],
-      "authors": [
-        "ecballer17"
-      ],
-      "canonical_url": "https://www.impulselabs.ai",
-      "cluster_sources": [
-        "Hacker News"
-      ],
-      "description": "Hacker News discussion",
-      "event_cluster_id": "586936654117",
-      "fetched_at": "2026-12-17T16:53:15Z",
-      "id": "hn-50936869",
-      "image_url": "",
-      "is_breaking": false,
-      "is_long_read": false,
-      "is_must_read": false,
-      "published_at": "2026-12-17T15:08:05Z",
-      "research_track": "",
-      "score": 14,
-      "score_reasons": [
-        "medium source",
-        "published within 6 hours",
-        "technical relevance: agent",
-        "startup/product signal: Show HN"
-      ],
-      "section": "startup_product",
-      "source_category": "community",
-      "source_id": "hacker_news",
-      "source_name": "Hacker News",
-      "title": "Show HN: We built an ML engineer agent that topped OpenAI's MLE-bench",
-      "url": "https://www.impulselabs.ai"
-    },
-    {
-      "authors": [
-        "Eunji Chon",
-        "Inpyo Song",
-        "Jangwon Lee"
-      ],
-      "canonical_url": "https://arxiv.org/abs/2612.27824v1",
-      "cluster_sources": [
-        "arXiv - Multimodal and Foundation Models"
-      ],
-      "description": "Despite the strong generalizability of vision foundation models, they struggle to achieve comparable performance on panoramic images due to spatial distortion and horizontal boundary discontinuity. Existing methods attempt to mitigate...",
-      "event_cluster_id": "7f483f372b1c",
-      "fetched_at": "2026-12-18T02:40:05Z",
-      "id": "7f483f372b1ccbdde8e0",
-      "image_url": "",
-      "is_breaking": false,
-      "is_long_read": false,
-      "is_must_read": false,
-      "published_at": "2026-12-17T03:25:23Z",
-      "research_track": "multimodal_foundation",
-      "score": 14,
-      "score_reasons": [
-        "medium source",
-        "published within 24 hours",
-        "major-event keyword: model",
-        "technical relevance: foundation model"
-      ],
-      "section": "multimodal_foundation",
-      "source_category": "research",
-      "source_id": "arxiv_multimodal",
-      "source_name": "arXiv - Multimodal and Foundation Models",
-      "title": "PanoViT: Applying Spherical Geometry to Vision Transformers for Efficient 360° Panoramic Understanding",
-      "url": "https://arxiv.org/abs/2612.27824v1"
-    },
-    {
-      "authors": [
-        "William Lane"
-      ],
-      "canonical_url": "https://arxiv.org/abs/2612.27812v1",
-      "cluster_sources": [
-        "arXiv - Multimodal and Foundation Models"
-      ],
-      "description": "Weight-space model merging transfers reasoning from English into underrepresented languages without joint retraining, yet succeeds unevenly across languages and architectures. Across 30 languages spanning 15 families and 15 scripts,...",
-      "event_cluster_id": "397d09bcf32d",
-      "fetched_at": "2026-12-18T02:40:05Z",
-      "id": "397d09bcf32d460dcf3d",
-      "image_url": "",
-      "is_breaking": false,
-      "is_long_read": false,
-      "is_must_read": false,
-      "published_at": "2026-12-17T03:11:31Z",
-      "research_track": "multimodal_foundation",
-      "score": 14,
-      "score_reasons": [
-        "medium source",
-        "published within 24 hours",
-        "major-event keyword: model, training",
-        "technical relevance: reasoning"
-      ],
-      "section": "multimodal_foundation",
-      "source_category": "research",
-      "source_id": "arxiv_multimodal",
-      "source_name": "arXiv - Multimodal and Foundation Models",
-      "title": "How Language Structure Shapes Cross-Lingual Model Merging",
-      "url": "https://arxiv.org/abs/2612.27812v1"
-    },
-    {
-      "authors": [
-        "Shihao Weng",
-        "Jiongchi Yu",
-        "Yang Feng",
-        "Jinyang Liu",
-        "Zhihan Jiang",
-        "Xinfeng Li",
-        "Yang Liu",
-        "Michael R. Lyu"
-      ],
-      "canonical_url": "https://arxiv.org/abs/2612.27806v1",
-      "cluster_sources": [
-        "arXiv - Multimodal and Foundation Models"
-      ],
-      "description": "Cloud observability and AIOps pipelines are often evaluated on loud faults such as crashes, resource spikes, and packet drops. In agentic cloud systems, services can accept well-formed but unauthorized requests while containers stay...",
-      "event_cluster_id": "9fe3940aac45",
-      "fetched_at": "2026-12-18T02:40:05Z",
-      "id": "9fe3940aac453c7f7e06",
-      "image_url": "",
-      "is_breaking": false,
-      "is_long_read": false,
-      "is_must_read": false,
-      "published_at": "2026-12-17T03:07:24Z",
-      "research_track": "multimodal_foundation",
-      "score": 14,
-      "score_reasons": [
-        "medium source",
-        "published within 24 hours",
-        "major-event keyword: benchmark",
-        "technical relevance: agent"
-      ],
-      "section": "multimodal_foundation",
-      "source_category": "research",
-      "source_id": "arxiv_multimodal",
-      "source_name": "arXiv - Multimodal and Foundation Models",
-      "title": "Loghub-3.0: A Large-Scale SWE-Aligned Observability Benchmark for Agentic Cloud Systems",
-      "url": "https://arxiv.org/abs/2612.27806v1"
     },
     {
       "also_covered_by": [],
@@ -1335,105 +1414,32 @@
       "url": "https://simonwillison.net/2026/Dec/16/xkcd-3338-internet-friends"
     },
     {
-      "authors": [
-        "Mohammad Hosseini",
-        "Seyed Hossein Hosseini DolatAbadi",
-        "Ahmad Reza Naghsh-Nilchi"
-      ],
-      "canonical_url": "https://arxiv.org/abs/2612.27562v1",
+      "authors": [],
+      "canonical_url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
       "cluster_sources": [
-        "arXiv - Medical AI and Neuroimaging"
+        "Hugging Face Blog"
       ],
-      "description": "A key aspect of computer-aided diagnosis is the classification of brain tumors based on magnetic resonance imaging (MRI); however, the presence of noise in the images can cause deep learning models, despite their high accuracy, to...",
-      "event_cluster_id": "4434b4b0dca7",
-      "fetched_at": "2026-12-18T02:40:05Z",
-      "id": "4434b4b0dca7a64a37d6",
+      "description": "",
+      "event_cluster_id": "bfb1dfb3f52a",
+      "fetched_at": "2026-12-18T10:44:53Z",
+      "id": "bfb1dfb3f52ab1a91d7f",
       "image_url": "",
       "is_breaking": false,
       "is_long_read": false,
       "is_must_read": false,
-      "published_at": "2026-12-16T21:46:42Z",
-      "research_track": "medical_neuroimaging",
-      "score": 14,
-      "score_reasons": [
-        "medium source",
-        "published within 48 hours",
-        "major-event keyword: model",
-        "research relevance: MRI"
-      ],
-      "section": "medical_neuroimaging",
-      "source_category": "research",
-      "source_id": "arxiv_medical_neuro",
-      "source_name": "arXiv - Medical AI and Neuroimaging",
-      "title": "Noise Effects on CNN, Transformer, and MambaOut Architectures in Brain MRI Classification",
-      "url": "https://arxiv.org/abs/2612.27562v1"
-    },
-    {
-      "also_covered_by": [],
-      "authors": [
-        "swyx .ai"
-      ],
-      "canonical_url": "https://latent.space/p/ainews-template-substack-style-bd107cc9b44bc123",
-      "cluster_sources": [
-        "Latent Space"
-      ],
-      "description": "December 15, 2026 — Four documents in 20 minutes. What happens if you leave a few pieces out?",
-      "event_cluster_id": "f37ec12bed0b",
-      "fetched_at": "2026-12-16T10:16:48Z",
-      "id": "f37ec12bed0b7396a4da",
-      "image_url": "",
-      "is_breaking": false,
-      "is_long_read": true,
-      "is_must_read": false,
-      "published_at": "2026-12-16T05:10:37Z",
+      "published_at": "2026-12-18T05:00:13Z",
       "research_track": "",
-      "score": 14,
+      "score": 12,
       "score_reasons": [
         "high source",
-        "published within 6 hours",
-        "long-read source"
+        "published within 6 hours"
       ],
-      "section": "long_reads",
-      "source_category": "long-read",
-      "source_id": "latent_space",
-      "source_name": "Latent Space",
-      "title": "[AINews] GPT-6.3 Unshreds Paper and Shreds Minds",
-      "url": "https://latent.space/p/ainews-template-substack-style-bd107cc9b44bc123"
-    },
-    {
-      "also_covered_by": [],
-      "authors": [
-        "Michael Ferraro",
-        "Andrew Phair",
-        "James Grover",
-        "David E. J. Waddington"
-      ],
-      "canonical_url": "https://arxiv.org/abs/2612.26326v1",
-      "cluster_sources": [
-        "arXiv - Medical AI and Neuroimaging"
-      ],
-      "description": "Purpose: Radial MRI reconstruction typically relies on the nonuniform fast Fourier transform (NUFFT), at a computational cost that effectively does not decrease with spoke count. This matters most for the few-spoke imaging enabled by...",
-      "event_cluster_id": "49dc61e012c7",
-      "fetched_at": "2026-12-17T03:29:06Z",
-      "id": "49dc61e012c7c2dea671",
-      "image_url": "",
-      "is_breaking": false,
-      "is_long_read": false,
-      "is_must_read": false,
-      "published_at": "2026-12-16T10:40:47Z",
-      "research_track": "medical_neuroimaging",
-      "score": 13,
-      "score_reasons": [
-        "medium source",
-        "published within 24 hours",
-        "research relevance: MRI"
-      ],
-      "section": "medical_neuroimaging",
-      "source_category": "research",
-      "source_id": "arxiv_medical_neuro",
-      "source_name": "arXiv - Medical AI and Neuroimaging",
-      "title": "Projection-domain splatting for accelerating few-spoke radial MRI reconstruction",
-      "url": "https://arxiv.org/abs/2612.26326v1"
+      "section": "business_policy",
+      "source_category": "engineering",
+      "source_id": "huggingface_blog",
+      "source_name": "Hugging Face Blog",
+      "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
+      "url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts"
     },
     {
       "also_covered_by": [],
@@ -1529,43 +1535,15 @@
     {
       "also_covered_by": [],
       "authors": [],
-      "canonical_url": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
-      "cluster_sources": [
-        "Hugging Face Blog"
-      ],
-      "description": "",
-      "event_cluster_id": "b274f631b750",
-      "fetched_at": "2026-12-17T11:12:18Z",
-      "id": "b274f631b75044d1dbb7",
-      "image_url": "",
-      "is_breaking": false,
-      "is_long_read": false,
-      "is_must_read": false,
-      "published_at": "2026-12-16T12:20:44Z",
-      "research_track": "",
-      "score": 11,
-      "score_reasons": [
-        "high source",
-        "published within 24 hours"
-      ],
-      "section": "ai_engineering",
-      "source_category": "engineering",
-      "source_id": "huggingface_blog",
-      "source_name": "Hugging Face Blog",
-      "title": "Hugging Face Memo Series",
-      "url": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security"
-    },
-    {
-      "authors": [],
       "canonical_url": "https://mistral.ai/news/mistral-5",
       "cluster_sources": [
         "Mistral AI News"
       ],
       "description": "Research",
       "event_cluster_id": "12be5a024826",
-      "fetched_at": "2026-12-18T02:40:05Z",
+      "fetched_at": "2026-12-18T10:44:53Z",
       "id": "12be5a024826a8201fa2",
-      "image_url": "https://mistral.ai/_astro/Property%201_Portrait_sLIQ5.webp?dpl=6b2456e57eadbd7ed4e5ee07",
+      "image_url": "https://mistral.ai/_astro/Property%201_Portrait_sLIQ5.webp?dpl=6b250da9735ea3e9ae3dcaca",
       "is_breaking": false,
       "is_long_read": false,
       "is_must_read": false,
@@ -1585,13 +1563,13 @@
     }
   ],
   "date_label": "Friday, December 18, 2026",
-  "generated_at": "2026-12-18T02:40:05Z",
+  "generated_at": "2026-12-18T10:44:53Z",
   "summary": {
     "duplicates_removed": 0,
-    "failed_sources": 2,
-    "fetched_items": 191,
-    "retained_items": 48,
-    "successful_sources": 19
+    "failed_sources": 1,
+    "fetched_items": 206,
+    "retained_items": 47,
+    "successful_sources": 20
   },
   "timezone": "Asia/Bangkok"
 }
