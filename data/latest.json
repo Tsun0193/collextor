@@ -1,36 +1,70 @@
 {
   "articles": [
     {
-      "also_covered_by": [],
-      "authors": [],
-      "canonical_url": "https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent",
-      "cluster_sources": [
-        "Simon Willison"
+      "authors": [
+        "Jagmeet Singh"
       ],
-      "description": "Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15) Fly.io released Sprites 2.0 today - the upgraded version of their Sprites sandboxing product, which I first wrote about back in January . I've..",
-      "event_cluster_id": "846835537df5",
-      "fetched_at": "2026-12-16T04:50:43Z",
-      "id": "846835537df51a8025b3",
+      "canonical_url": "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident",
+      "cluster_sources": [
+        "TechCrunch AI"
+      ],
+      "description": "The Mercor CEO addressed allegations over the startup's China business after an anonymous account claiming to work for a competitor retracted its claims.",
+      "event_cluster_id": "1b4a1f6b47e4",
+      "fetched_at": "2026-12-18T02:40:05Z",
+      "id": "1b4a1f6b47e4e7e45925",
       "image_url": "",
       "is_breaking": true,
       "is_long_read": false,
       "is_must_read": true,
-      "published_at": "2026-12-15T23:54:07Z",
+      "published_at": "2026-12-17T20:58:38Z",
       "research_track": "",
       "score": 22,
       "score_reasons": [
-        "critical source",
+        "high source",
         "published within 6 hours",
-        "major-event keyword: release, released",
-        "technical relevance: agent",
-        "startup/product signal: product"
+        "major-event keyword: security",
+        "research relevance: PET",
+        "startup/product signal: startup"
       ],
-      "section": "ai_engineering",
-      "source_category": "engineering",
-      "source_id": "simon_willison",
-      "source_name": "Simon Willison",
-      "title": "Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15)",
-      "url": "https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent"
+      "section": "startup_product",
+      "source_category": "industry",
+      "source_id": "techcrunch_ai",
+      "source_name": "TechCrunch AI",
+      "title": "Mercor acknowledges customers paused projects after security incident",
+      "url": "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident"
+    },
+    {
+      "authors": [
+        "Rebecca Bellan"
+      ],
+      "canonical_url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models",
+      "cluster_sources": [
+        "TechCrunch AI"
+      ],
+      "description": "French AI startup Mistral has released two smaller, highly capable open-weight models that rival Chinese competitors on performance and efficiency, as it sets its sights on leading the AI frontier.",
+      "event_cluster_id": "fa4fe6f1d015",
+      "fetched_at": "2026-12-18T02:40:05Z",
+      "id": "fa4fe6f1d0157298c467",
+      "image_url": "",
+      "is_breaking": true,
+      "is_long_read": false,
+      "is_must_read": true,
+      "published_at": "2026-12-17T18:29:37Z",
+      "research_track": "",
+      "score": 21,
+      "score_reasons": [
+        "high source",
+        "published within 24 hours",
+        "major-event keyword: release, released, model",
+        "research relevance: PET",
+        "startup/product signal: startup"
+      ],
+      "section": "startup_product",
+      "source_category": "industry",
+      "source_id": "techcrunch_ai",
+      "source_name": "TechCrunch AI",
+      "title": "Mistral takes aim at China’s open AI dominance with two new models",
+      "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models"
     },
     {
       "also_covered_by": [],
@@ -132,6 +166,38 @@
       "source_name": "TechCrunch AI",
       "title": "Cognition acquires Zellic, its second cyber acquisition in as many months",
       "url": "https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months"
+    },
+    {
+      "authors": [
+        "Jagmeet Singh"
+      ],
+      "canonical_url": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite",
+      "cluster_sources": [
+        "TechCrunch AI"
+      ],
+      "description": "Copperhead's fundraising struggles come as the number of Indian deep tech startups securing their first investment fell 53% in 2026.",
+      "event_cluster_id": "019c9b4a2a8a",
+      "fetched_at": "2026-12-18T02:40:05Z",
+      "id": "019c9b4a2a8a02e5f79f",
+      "image_url": "",
+      "is_breaking": true,
+      "is_long_read": false,
+      "is_must_read": true,
+      "published_at": "2026-12-18T01:02:00Z",
+      "research_track": "",
+      "score": 19,
+      "score_reasons": [
+        "high source",
+        "published within 6 hours",
+        "research relevance: PET",
+        "startup/product signal: startup"
+      ],
+      "section": "startup_product",
+      "source_category": "industry",
+      "source_id": "techcrunch_ai",
+      "source_name": "TechCrunch AI",
+      "title": "India’s deep tech ambitions collide with its VCs’ risk appetite",
+      "url": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite"
     },
     {
       "also_covered_by": [],
@@ -259,35 +325,34 @@
       "url": "https://arxiv.org/abs/2612.26279v1"
     },
     {
-      "also_covered_by": [],
       "authors": [],
-      "canonical_url": "https://www.anthropic.com/news/model-hardware-standard-arm",
+      "canonical_url": "https://huggingface.co/blog/nvidia/nemotron-decide-handoff",
       "cluster_sources": [
-        "Anthropic News"
+        "Hugging Face Blog"
       ],
-      "description": "We’re working with Arm and HHMI Janelia to expand the range of physical devices AI agents can operate through the Model Hardware Standard.",
-      "event_cluster_id": "cf141fdc12f8",
-      "fetched_at": "2026-12-16T20:00:44Z",
-      "id": "cf141fdc12f8c7b19cbc",
+      "description": "",
+      "event_cluster_id": "2a314de7e867",
+      "fetched_at": "2026-12-18T02:40:05Z",
+      "id": "2a314de7e8671607f3d5",
       "image_url": "",
-      "is_breaking": false,
+      "is_breaking": true,
       "is_long_read": false,
       "is_must_read": true,
-      "published_at": "2026-12-16T00:00:00Z",
+      "published_at": "2026-12-17T22:51:03Z",
       "research_track": "",
-      "score": 19,
+      "score": 18,
       "score_reasons": [
-        "critical source",
-        "published within 24 hours",
+        "high source",
+        "published within 6 hours",
         "major-event keyword: model",
         "technical relevance: agent"
       ],
-      "section": "ai_engineering",
-      "source_category": "official-lab",
-      "source_id": "anthropic_news",
-      "source_name": "Anthropic News",
-      "title": "Advancing the Model Hardware Standard with Arm",
-      "url": "https://www.anthropic.com/news/model-hardware-standard-arm"
+      "section": "business_policy",
+      "source_category": "engineering",
+      "source_id": "huggingface_blog",
+      "source_name": "Hugging Face Blog",
+      "title": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
+      "url": "https://huggingface.co/blog/nvidia/nemotron-decide-handoff"
     },
     {
       "also_covered_by": [],
@@ -363,6 +428,7 @@
       "url": "https://techcrunch.com/2026/12/15/neuralwatt-says-it-can-double-inference-capacity-without-new-power-plants-heres-how"
     },
     {
+      "also_covered_by": [],
       "authors": [
         "Richard MacManus"
       ],
@@ -395,6 +461,7 @@
       "url": "https://latent.space/p/top-5-ai-dev-trends-2026"
     },
     {
+      "also_covered_by": [],
       "authors": [
         "Latent.Space"
       ],
@@ -559,113 +626,6 @@
     {
       "also_covered_by": [],
       "authors": [
-        "Lucas Ropek"
-      ],
-      "canonical_url": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model",
-      "cluster_sources": [
-        "TechCrunch AI"
-      ],
-      "description": "Google's first dedicated frontier cyber model boasts significant powers and was used to help researchers uncover zero-day vulnerabilities in critical systems, the company says.",
-      "event_cluster_id": "c4216e1eab12",
-      "fetched_at": "2026-12-17T03:29:06Z",
-      "id": "c4216e1eab126aa1a110",
-      "image_url": "",
-      "is_breaking": false,
-      "is_long_read": false,
-      "is_must_read": true,
-      "published_at": "2026-12-16T22:01:11Z",
-      "research_track": "",
-      "score": 17,
-      "score_reasons": [
-        "high source",
-        "published within 6 hours",
-        "major-event keyword: launch, model",
-        "startup/product signal: launches"
-      ],
-      "section": "startup_product",
-      "source_category": "industry",
-      "source_id": "techcrunch_ai",
-      "source_name": "TechCrunch AI",
-      "title": "Google launches Titanium, its first dedicated frontier cyber model",
-      "url": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model"
-    },
-    {
-      "also_covered_by": [],
-      "authors": [
-        "Latent.Space"
-      ],
-      "canonical_url": "https://latent.space/p/harbor",
-      "cluster_sources": [
-        "Latent Space"
-      ],
-      "description": "How did the team behind Terminal-Bench end up building the standard for AI agent evals? When we went to a Harbor meetup in February, it was standing room only. At NeurIPS, Xiangning Lin, a Har...",
-      "event_cluster_id": "cc41896e390f",
-      "fetched_at": "2026-12-16T00:39:42Z",
-      "id": "cc41896e390f7538be73",
-      "image_url": "https://i.ytimg.com/vi/RCHv_id4yJU/maxresdefault.jpg",
-      "is_breaking": false,
-      "is_long_read": true,
-      "is_must_read": true,
-      "published_at": "2026-12-15T21:51:03Z",
-      "research_track": "",
-      "score": 17,
-      "score_reasons": [
-        "high source",
-        "published within 6 hours",
-        "technical relevance: agent",
-        "long-read source"
-      ],
-      "section": "ai_engineering",
-      "source_category": "long-read",
-      "source_id": "latent_space",
-      "source_name": "Latent Space",
-      "title": "How Harbor Became the Standard for AI Agent Evals — Alex Shaw, Manifest",
-      "url": "https://latent.space/p/harbor"
-    },
-    {
-      "also_covered_by": [],
-      "authors": [
-        "Fuping Wu",
-        "Xi Jia",
-        "Rima Mustafa",
-        "Mateusz C. Florkow",
-        "Tobias H. Dovmark",
-        "Jiahua Li",
-        "David Preiss",
-        "Katherine R. Bull"
-      ],
-      "canonical_url": "https://arxiv.org/abs/2612.25528v1",
-      "cluster_sources": [
-        "arXiv - Medical AI and Neuroimaging"
-      ],
-      "description": "Vision foundation models (VFMs) pre-trained on large-scale natural image datasets have shown remarkable transferability across visual domains, yet their systematic evaluation for medical imaging remains limited. In this work, we...",
-      "event_cluster_id": "2de5073f5c61",
-      "fetched_at": "2026-12-17T16:53:15Z",
-      "id": "2de5073f5c61479ac7a6",
-      "image_url": "",
-      "is_breaking": false,
-      "is_long_read": false,
-      "is_must_read": true,
-      "published_at": "2026-12-15T21:43:13Z",
-      "research_track": "medical_neuroimaging",
-      "score": 17,
-      "score_reasons": [
-        "medium source",
-        "published within 48 hours",
-        "major-event keyword: model, benchmark",
-        "research relevance: medical imaging, medical image",
-        "technical relevance: foundation model, evaluation"
-      ],
-      "section": "medical_neuroimaging",
-      "source_category": "research",
-      "source_id": "arxiv_medical_neuro",
-      "source_name": "arXiv - Medical AI and Neuroimaging",
-      "title": "Benchmarking the Transferability of Vision Foundation Models to Medical Image Classification",
-      "url": "https://arxiv.org/abs/2612.25528v1"
-    },
-    {
-      "also_covered_by": [],
-      "authors": [
         "Julie Bort"
       ],
       "canonical_url": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model",
@@ -812,37 +772,6 @@
       "url": "https://arxiv.org/abs/2612.26318v1"
     },
     {
-      "authors": [
-        "Tim Fernholz"
-      ],
-      "canonical_url": "https://techcrunch.com/2026/12/17/frontier-labs-arent-opening-up-ai-chatbots-for-user-safety-testing",
-      "cluster_sources": [
-        "TechCrunch AI"
-      ],
-      "description": "AI safety researchers say they can't determine if chatbots are safe for users' mental health without more access from frontier labs.",
-      "event_cluster_id": "c0edce071873",
-      "fetched_at": "2026-12-17T16:53:15Z",
-      "id": "c0edce07187341a7c7d4",
-      "image_url": "",
-      "is_breaking": false,
-      "is_long_read": false,
-      "is_must_read": false,
-      "published_at": "2026-12-17T15:21:16Z",
-      "research_track": "",
-      "score": 15,
-      "score_reasons": [
-        "high source",
-        "published within 6 hours",
-        "major-event keyword: safety"
-      ],
-      "section": "ai_engineering",
-      "source_category": "industry",
-      "source_id": "techcrunch_ai",
-      "source_name": "TechCrunch AI",
-      "title": "Frontier labs aren’t opening up AI chatbots for user safety testing",
-      "url": "https://techcrunch.com/2026/12/17/frontier-labs-arent-opening-up-ai-chatbots-for-user-safety-testing"
-    },
-    {
       "also_covered_by": [],
       "authors": [
         "Michelle Kim"
@@ -905,6 +834,36 @@
       "source_name": "Hacker News",
       "title": "Secret Agent Men: How I vibe-coded \"Bankee Doodle\" on local models",
       "url": "https://tailscale.com/blog/vibe-coding-lm-studio-local-models"
+    },
+    {
+      "authors": [],
+      "canonical_url": "https://pytorch.org/blog/pytorch-2-16-release-blog",
+      "cluster_sources": [
+        "PyTorch Blog"
+      ],
+      "description": "",
+      "event_cluster_id": "6bc4813038f8",
+      "fetched_at": "2026-12-18T02:40:05Z",
+      "id": "6bc4813038f880de872b",
+      "image_url": "",
+      "is_breaking": false,
+      "is_long_read": false,
+      "is_must_read": false,
+      "published_at": "2026-12-17T00:00:00Z",
+      "research_track": "",
+      "score": 15,
+      "score_reasons": [
+        "high source",
+        "published within 48 hours",
+        "major-event keyword: release",
+        "technical relevance: PyTorch"
+      ],
+      "section": "ai_engineering",
+      "source_category": "engineering",
+      "source_id": "pytorch_blog",
+      "source_name": "PyTorch Blog",
+      "title": "PyTorch 2.16 Release Blog",
+      "url": "https://pytorch.org/blog/pytorch-2-16-release-blog"
     },
     {
       "also_covered_by": [],
@@ -1004,37 +963,152 @@
     },
     {
       "authors": [
-        "andsoitis"
+        "hemanth2k"
       ],
-      "canonical_url": "https://confer.to/blog/2026/01/private-inference",
+      "canonical_url": "https://hemanth1999k.github.io/ai-code-review",
       "cluster_sources": [
         "Hacker News"
       ],
       "description": "Hacker News discussion",
-      "event_cluster_id": "5d058c022873",
-      "fetched_at": "2026-12-16T00:39:42Z",
-      "id": "hn-50912752",
+      "event_cluster_id": "23b47fe9960e",
+      "fetched_at": "2026-12-18T02:40:05Z",
+      "id": "hn-50946214",
       "image_url": "",
       "is_breaking": false,
       "is_long_read": false,
       "is_must_read": false,
-      "published_at": "2026-12-16T00:04:46Z",
+      "published_at": "2026-12-18T02:37:38Z",
       "research_track": "",
-      "score": 15,
+      "score": 14,
       "score_reasons": [
         "medium source",
         "published within 6 hours",
-        "major-event keyword: inference",
-        "technical relevance: inference"
+        "major-event keyword: open-source",
+        "startup/product signal: Show HN"
       ],
-      "section": "ai_engineering",
+      "section": "startup_product",
       "source_category": "community",
       "source_id": "hacker_news",
       "source_name": "Hacker News",
-      "title": "Private Inference",
-      "url": "https://confer.to/blog/2026/01/private-inference"
+      "title": "Show HN: AI Code Review – open-source PR reviewer where a verifier argues back",
+      "url": "https://hemanth1999k.github.io/ai-code-review"
     },
     {
+      "authors": [],
+      "canonical_url": "https://simonwillison.net/2026/Dec/18/gilad-edelman",
+      "cluster_sources": [
+        "Simon Willison"
+      ],
+      "description": "The victims here are the writers who don’t cheat, the ones who choose their own words the old-fashioned way—which is to say, at excruciating emotional cost—and set them down, one after the other, until finally, maybe, they’ve got...",
+      "event_cluster_id": "3ca93efdfa3c",
+      "fetched_at": "2026-12-18T02:40:05Z",
+      "id": "3ca93efdfa3c5790a25c",
+      "image_url": "",
+      "is_breaking": false,
+      "is_long_read": false,
+      "is_must_read": false,
+      "published_at": "2026-12-18T00:27:27Z",
+      "research_track": "",
+      "score": 14,
+      "score_reasons": [
+        "critical source",
+        "published within 6 hours"
+      ],
+      "section": "ai_engineering",
+      "source_category": "engineering",
+      "source_id": "simon_willison",
+      "source_name": "Simon Willison",
+      "title": "Quoting Gilad Edelman",
+      "url": "https://simonwillison.net/2026/Dec/18/gilad-edelman"
+    },
+    {
+      "authors": [],
+      "canonical_url": "https://simonwillison.net/2026/Dec/17/datasette-paper",
+      "cluster_sources": [
+        "Simon Willison"
+      ],
+      "description": "Datasette Paper, collaborative markdown documents inside of Datasette (Datasette Advent Day 17) Today's Datasette Advent video is the first by a guest presenter: frequent collaborator Alex Garcia demonstrates his collaborative document...",
+      "event_cluster_id": "11f9faa2f1c4",
+      "fetched_at": "2026-12-18T02:40:05Z",
+      "id": "11f9faa2f1c43a76a3d7",
+      "image_url": "https://datasette.io/static/videos/day-17-datasette-paper/frame-390.jpg",
+      "is_breaking": false,
+      "is_long_read": false,
+      "is_must_read": false,
+      "published_at": "2026-12-17T21:14:21Z",
+      "research_track": "",
+      "score": 14,
+      "score_reasons": [
+        "critical source",
+        "published within 6 hours"
+      ],
+      "section": "ai_engineering",
+      "source_category": "engineering",
+      "source_id": "simon_willison",
+      "source_name": "Simon Willison",
+      "title": "Datasette Paper, collaborative markdown documents inside of Datasette (Datasette Advent Day 17)",
+      "url": "https://simonwillison.net/2026/Dec/17/datasette-paper"
+    },
+    {
+      "authors": [],
+      "canonical_url": "https://huggingface.co/blog/allenai/molmo3-vllm",
+      "cluster_sources": [
+        "Hugging Face Blog"
+      ],
+      "description": "",
+      "event_cluster_id": "26040c66e29c",
+      "fetched_at": "2026-12-18T02:40:05Z",
+      "id": "26040c66e29ca444920f",
+      "image_url": "",
+      "is_breaking": false,
+      "is_long_read": false,
+      "is_must_read": false,
+      "published_at": "2026-12-17T19:24:18Z",
+      "research_track": "",
+      "score": 14,
+      "score_reasons": [
+        "high source",
+        "published within 24 hours",
+        "technical relevance: vLLM"
+      ],
+      "section": "ai_engineering",
+      "source_category": "engineering",
+      "source_id": "huggingface_blog",
+      "source_name": "Hugging Face Blog",
+      "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
+      "url": "https://huggingface.co/blog/allenai/molmo3-vllm"
+    },
+    {
+      "authors": [],
+      "canonical_url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
+      "cluster_sources": [
+        "Hugging Face Blog"
+      ],
+      "description": "",
+      "event_cluster_id": "ee706ac25855",
+      "fetched_at": "2026-12-18T02:40:05Z",
+      "id": "ee706ac258555a120e84",
+      "image_url": "",
+      "is_breaking": false,
+      "is_long_read": false,
+      "is_must_read": false,
+      "published_at": "2026-12-17T17:52:43Z",
+      "research_track": "",
+      "score": 14,
+      "score_reasons": [
+        "high source",
+        "published within 24 hours",
+        "major-event keyword: model"
+      ],
+      "section": "ai_engineering",
+      "source_category": "engineering",
+      "source_id": "huggingface_blog",
+      "source_name": "Hugging Face Blog",
+      "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
+      "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2"
+    },
+    {
+      "also_covered_by": [],
       "authors": [
         "ecballer17"
       ],
@@ -1067,6 +1141,112 @@
       "url": "https://www.impulselabs.ai"
     },
     {
+      "authors": [
+        "Eunji Chon",
+        "Inpyo Song",
+        "Jangwon Lee"
+      ],
+      "canonical_url": "https://arxiv.org/abs/2612.27824v1",
+      "cluster_sources": [
+        "arXiv - Multimodal and Foundation Models"
+      ],
+      "description": "Despite the strong generalizability of vision foundation models, they struggle to achieve comparable performance on panoramic images due to spatial distortion and horizontal boundary discontinuity. Existing methods attempt to mitigate...",
+      "event_cluster_id": "7f483f372b1c",
+      "fetched_at": "2026-12-18T02:40:05Z",
+      "id": "7f483f372b1ccbdde8e0",
+      "image_url": "",
+      "is_breaking": false,
+      "is_long_read": false,
+      "is_must_read": false,
+      "published_at": "2026-12-17T03:25:23Z",
+      "research_track": "multimodal_foundation",
+      "score": 14,
+      "score_reasons": [
+        "medium source",
+        "published within 24 hours",
+        "major-event keyword: model",
+        "technical relevance: foundation model"
+      ],
+      "section": "multimodal_foundation",
+      "source_category": "research",
+      "source_id": "arxiv_multimodal",
+      "source_name": "arXiv - Multimodal and Foundation Models",
+      "title": "PanoViT: Applying Spherical Geometry to Vision Transformers for Efficient 360° Panoramic Understanding",
+      "url": "https://arxiv.org/abs/2612.27824v1"
+    },
+    {
+      "authors": [
+        "William Lane"
+      ],
+      "canonical_url": "https://arxiv.org/abs/2612.27812v1",
+      "cluster_sources": [
+        "arXiv - Multimodal and Foundation Models"
+      ],
+      "description": "Weight-space model merging transfers reasoning from English into underrepresented languages without joint retraining, yet succeeds unevenly across languages and architectures. Across 30 languages spanning 15 families and 15 scripts,...",
+      "event_cluster_id": "397d09bcf32d",
+      "fetched_at": "2026-12-18T02:40:05Z",
+      "id": "397d09bcf32d460dcf3d",
+      "image_url": "",
+      "is_breaking": false,
+      "is_long_read": false,
+      "is_must_read": false,
+      "published_at": "2026-12-17T03:11:31Z",
+      "research_track": "multimodal_foundation",
+      "score": 14,
+      "score_reasons": [
+        "medium source",
+        "published within 24 hours",
+        "major-event keyword: model, training",
+        "technical relevance: reasoning"
+      ],
+      "section": "multimodal_foundation",
+      "source_category": "research",
+      "source_id": "arxiv_multimodal",
+      "source_name": "arXiv - Multimodal and Foundation Models",
+      "title": "How Language Structure Shapes Cross-Lingual Model Merging",
+      "url": "https://arxiv.org/abs/2612.27812v1"
+    },
+    {
+      "authors": [
+        "Shihao Weng",
+        "Jiongchi Yu",
+        "Yang Feng",
+        "Jinyang Liu",
+        "Zhihan Jiang",
+        "Xinfeng Li",
+        "Yang Liu",
+        "Michael R. Lyu"
+      ],
+      "canonical_url": "https://arxiv.org/abs/2612.27806v1",
+      "cluster_sources": [
+        "arXiv - Multimodal and Foundation Models"
+      ],
+      "description": "Cloud observability and AIOps pipelines are often evaluated on loud faults such as crashes, resource spikes, and packet drops. In agentic cloud systems, services can accept well-formed but unauthorized requests while containers stay...",
+      "event_cluster_id": "9fe3940aac45",
+      "fetched_at": "2026-12-18T02:40:05Z",
+      "id": "9fe3940aac453c7f7e06",
+      "image_url": "",
+      "is_breaking": false,
+      "is_long_read": false,
+      "is_must_read": false,
+      "published_at": "2026-12-17T03:07:24Z",
+      "research_track": "multimodal_foundation",
+      "score": 14,
+      "score_reasons": [
+        "medium source",
+        "published within 24 hours",
+        "major-event keyword: benchmark",
+        "technical relevance: agent"
+      ],
+      "section": "multimodal_foundation",
+      "source_category": "research",
+      "source_id": "arxiv_multimodal",
+      "source_name": "arXiv - Multimodal and Foundation Models",
+      "title": "Loghub-3.0: A Large-Scale SWE-Aligned Observability Benchmark for Agentic Cloud Systems",
+      "url": "https://arxiv.org/abs/2612.27806v1"
+    },
+    {
+      "also_covered_by": [],
       "authors": [],
       "canonical_url": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
       "cluster_sources": [
@@ -1096,6 +1276,7 @@
       "url": "https://huggingface.co/blog/mapping-evaluation-ecosystem"
     },
     {
+      "also_covered_by": [],
       "authors": [],
       "canonical_url": "https://pytorch.org/blog/pytorch-foundation-ambassador-community-highlights-december-2026",
       "cluster_sources": [
@@ -1154,121 +1335,38 @@
       "url": "https://simonwillison.net/2026/Dec/16/xkcd-3338-internet-friends"
     },
     {
-      "also_covered_by": [],
       "authors": [
-        "Shilong Zhang",
-        "Shoufa Chen",
-        "Yatai Ji",
-        "Hui Ding",
-        "Wei Peng",
-        "Fanny Yang",
-        "Lu Guo",
-        "Mindi Yuan"
+        "Mohammad Hosseini",
+        "Seyed Hossein Hosseini DolatAbadi",
+        "Ahmad Reza Naghsh-Nilchi"
       ],
-      "canonical_url": "https://arxiv.org/abs/2612.27231v1",
+      "canonical_url": "https://arxiv.org/abs/2612.27562v1",
       "cluster_sources": [
-        "arXiv - Multimodal and Foundation Models"
+        "arXiv - Medical AI and Neuroimaging"
       ],
-      "description": "The variational autoencoder (VAE), a core component of latent diffusion models, is widely believed to suffer from a reconstruction-diffusability dilemma. Recent work has shown that aligning its clean latents with pretrained...",
-      "event_cluster_id": "76e4b629f787",
-      "fetched_at": "2026-12-17T16:53:15Z",
-      "id": "76e4b629f7877c993253",
+      "description": "A key aspect of computer-aided diagnosis is the classification of brain tumors based on magnetic resonance imaging (MRI); however, the presence of noise in the images can cause deep learning models, despite their high accuracy, to...",
+      "event_cluster_id": "4434b4b0dca7",
+      "fetched_at": "2026-12-18T02:40:05Z",
+      "id": "4434b4b0dca7a64a37d6",
       "image_url": "",
       "is_breaking": false,
       "is_long_read": false,
       "is_must_read": false,
-      "published_at": "2026-12-16T18:59:56Z",
-      "research_track": "multimodal_foundation",
+      "published_at": "2026-12-16T21:46:42Z",
+      "research_track": "medical_neuroimaging",
       "score": 14,
       "score_reasons": [
         "medium source",
-        "published within 24 hours",
+        "published within 48 hours",
         "major-event keyword: model",
-        "technical relevance: multimodal"
+        "research relevance: MRI"
       ],
-      "section": "multimodal_foundation",
+      "section": "medical_neuroimaging",
       "source_category": "research",
-      "source_id": "arxiv_multimodal",
-      "source_name": "arXiv - Multimodal and Foundation Models",
-      "title": "Noisy Latent Semantics Matter: Pushing the Reconstruction-Diffusability Frontier of VAEs for Multimodal Synthesis",
-      "url": "https://arxiv.org/abs/2612.27231v1"
-    },
-    {
-      "also_covered_by": [],
-      "authors": [
-        "Jiacheng Cui",
-        "Xinyue Bi",
-        "Jiacheng Liu",
-        "Xiaohan Zhao",
-        "Zhiqiang Shen"
-      ],
-      "canonical_url": "https://arxiv.org/abs/2612.27210v1",
-      "cluster_sources": [
-        "arXiv - Multimodal and Foundation Models"
-      ],
-      "description": "Modern image generation relies on implicit visual representations by GANs, diffusion or autoregressive models, which synthesize pixels without explicit objects, lights or camera, so their output cannot be verified or corrected except by...",
-      "event_cluster_id": "d0068020553d",
-      "fetched_at": "2026-12-17T16:53:15Z",
-      "id": "d0068020553d6ec22560",
-      "image_url": "",
-      "is_breaking": false,
-      "is_long_read": false,
-      "is_must_read": false,
-      "published_at": "2026-12-16T18:56:20Z",
-      "research_track": "multimodal_foundation",
-      "score": 14,
-      "score_reasons": [
-        "medium source",
-        "published within 24 hours",
-        "major-event keyword: model",
-        "technical relevance: agent"
-      ],
-      "section": "multimodal_foundation",
-      "source_category": "research",
-      "source_id": "arxiv_multimodal",
-      "source_name": "arXiv - Multimodal and Foundation Models",
-      "title": "Image to Code to Image: Bridging the Photorealism Gap with Coding Agent Harness",
-      "url": "https://arxiv.org/abs/2612.27210v1"
-    },
-    {
-      "also_covered_by": [],
-      "authors": [
-        "Jiaxing Wu",
-        "Wenqi Zhang",
-        "Yucheng Wang",
-        "Rui Lin",
-        "Guancheng Zhou",
-        "Junping Zhang",
-        "Min Zhang",
-        "Xipeng Qiu"
-      ],
-      "canonical_url": "https://arxiv.org/abs/2612.27167v1",
-      "cluster_sources": [
-        "arXiv - Multimodal and Foundation Models"
-      ],
-      "description": "Large language models increasingly interact with humans and other AI agents, raising concerns for multi-agent safety. Yet little is known about how they internally represent their social counterparts and how such representations shape...",
-      "event_cluster_id": "66bd0ef64a9f",
-      "fetched_at": "2026-12-17T16:53:15Z",
-      "id": "66bd0ef64a9fc0d48ff9",
-      "image_url": "",
-      "is_breaking": false,
-      "is_long_read": false,
-      "is_must_read": false,
-      "published_at": "2026-12-16T18:43:22Z",
-      "research_track": "multimodal_foundation",
-      "score": 14,
-      "score_reasons": [
-        "medium source",
-        "published within 24 hours",
-        "major-event keyword: model, safety",
-        "technical relevance: agent"
-      ],
-      "section": "multimodal_foundation",
-      "source_category": "research",
-      "source_id": "arxiv_multimodal",
-      "source_name": "arXiv - Multimodal and Foundation Models",
-      "title": "Object-side Representation Engineering: Social Representations and their Function in Large Language Models",
-      "url": "https://arxiv.org/abs/2612.27167v1"
+      "source_id": "arxiv_medical_neuro",
+      "source_name": "arXiv - Medical AI and Neuroimaging",
+      "title": "Noise Effects on CNN, Transformer, and MambaOut Architectures in Brain MRI Classification",
+      "url": "https://arxiv.org/abs/2612.27562v1"
     },
     {
       "also_covered_by": [],
@@ -1304,104 +1402,41 @@
     },
     {
       "also_covered_by": [],
-      "authors": [],
-      "canonical_url": "https://pytorch.org/blog/performant-profiling-mapping-cuda-graph-kernels-to-fully-qualified-pytorch-layer-names",
-      "cluster_sources": [
-        "PyTorch Blog"
-      ],
-      "description": "",
-      "event_cluster_id": "0073f7aba92d",
-      "fetched_at": "2026-12-16T20:00:44Z",
-      "id": "0073f7aba92d7e17a808",
-      "image_url": "",
-      "is_breaking": false,
-      "is_long_read": false,
-      "is_must_read": false,
-      "published_at": "2026-12-16T00:00:00Z",
-      "research_track": "",
-      "score": 14,
-      "score_reasons": [
-        "high source",
-        "published within 24 hours",
-        "technical relevance: CUDA, PyTorch"
-      ],
-      "section": "ai_engineering",
-      "source_category": "engineering",
-      "source_id": "pytorch_blog",
-      "source_name": "PyTorch Blog",
-      "title": "Performant Profiling: Mapping CUDA Graph Kernels to Fully Qualified PyTorch Layer Names",
-      "url": "https://pytorch.org/blog/performant-profiling-mapping-cuda-graph-kernels-to-fully-qualified-pytorch-layer-names"
-    },
-    {
       "authors": [
-        "Ozkan Cigdem",
-        "Silvia Zottin",
-        "David L. Barbee",
-        "Sravya Koduri",
-        "Sherif B. Elsherif",
-        "Michael J. Zelefsky",
-        "Valentina Mazzoli",
-        "Riccardo Lattanzi"
+        "Michael Ferraro",
+        "Andrew Phair",
+        "James Grover",
+        "David E. J. Waddington"
       ],
-      "canonical_url": "https://arxiv.org/abs/2612.25386v1",
+      "canonical_url": "https://arxiv.org/abs/2612.26326v1",
       "cluster_sources": [
         "arXiv - Medical AI and Neuroimaging"
       ],
-      "description": "Hydrogel rectal spacers used during prostate radiotherapy alter the appearance of the posterior prostate on magnetic resonance imaging (MRI), whereas available prostate segmentation models were trained on MRI without spacers. We...",
-      "event_cluster_id": "bfab1002d6c5",
+      "description": "Purpose: Radial MRI reconstruction typically relies on the nonuniform fast Fourier transform (NUFFT), at a computational cost that effectively does not decrease with spoke count. This matters most for the few-spoke imaging enabled by...",
+      "event_cluster_id": "49dc61e012c7",
       "fetched_at": "2026-12-17T03:29:06Z",
-      "id": "bfab1002d6c52508f228",
+      "id": "49dc61e012c7c2dea671",
       "image_url": "",
       "is_breaking": false,
       "is_long_read": false,
       "is_must_read": false,
-      "published_at": "2026-12-15T19:28:47Z",
+      "published_at": "2026-12-16T10:40:47Z",
       "research_track": "medical_neuroimaging",
-      "score": 14,
+      "score": 13,
       "score_reasons": [
         "medium source",
-        "published within 48 hours",
-        "major-event keyword: model",
+        "published within 24 hours",
         "research relevance: MRI"
       ],
       "section": "medical_neuroimaging",
       "source_category": "research",
       "source_id": "arxiv_medical_neuro",
       "source_name": "arXiv - Medical AI and Neuroimaging",
-      "title": "Automatic joint segmentation of the prostate and hydrogel rectal spacer on T2-weighted MRI for radiotherapy planning",
-      "url": "https://arxiv.org/abs/2612.25386v1"
+      "title": "Projection-domain splatting for accelerating few-spoke radial MRI reconstruction",
+      "url": "https://arxiv.org/abs/2612.26326v1"
     },
     {
       "also_covered_by": [],
-      "authors": [],
-      "canonical_url": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
-      "cluster_sources": [
-        "Hugging Face Blog"
-      ],
-      "description": "",
-      "event_cluster_id": "470c3da240f3",
-      "fetched_at": "2026-12-16T15:35:08Z",
-      "id": "470c3da240f30e89a189",
-      "image_url": "",
-      "is_breaking": false,
-      "is_long_read": false,
-      "is_must_read": false,
-      "published_at": "2026-12-15T18:00:53Z",
-      "research_track": "",
-      "score": 14,
-      "score_reasons": [
-        "high source",
-        "published within 24 hours",
-        "major-event keyword: model"
-      ],
-      "section": "business_policy",
-      "source_category": "engineering",
-      "source_id": "huggingface_blog",
-      "source_name": "Hugging Face Blog",
-      "title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
-      "url": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model"
-    },
-    {
       "authors": [
         "Thomas Macaulay"
       ],
@@ -1432,6 +1467,7 @@
       "url": "https://www.technologyreview.com/2026/12/17/1153824/the-download-ai-2026-charts-china-rare-earths"
     },
     {
+      "also_covered_by": [],
       "authors": [
         "Casey Crownhart"
       ],
@@ -1462,6 +1498,7 @@
       "url": "https://www.technologyreview.com/2026/12/17/1153529/rare-earth-metals-china"
     },
     {
+      "also_covered_by": [],
       "authors": [],
       "canonical_url": "https://huggingface.co/blog/smolswarm",
       "cluster_sources": [
@@ -1519,72 +1556,42 @@
       "url": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security"
     },
     {
-      "also_covered_by": [],
       "authors": [],
-      "canonical_url": "https://huggingface.co/blog/tokenizers-v1-release",
+      "canonical_url": "https://mistral.ai/news/mistral-5",
       "cluster_sources": [
-        "Hugging Face Blog"
+        "Mistral AI News"
       ],
-      "description": "",
-      "event_cluster_id": "21f8014500f7",
-      "fetched_at": "2026-12-16T20:00:44Z",
-      "id": "21f8014500f758da6189",
-      "image_url": "",
+      "description": "Research",
+      "event_cluster_id": "12be5a024826",
+      "fetched_at": "2026-12-18T02:40:05Z",
+      "id": "12be5a024826a8201fa2",
+      "image_url": "https://mistral.ai/_astro/Property%201_Portrait_sLIQ5.webp?dpl=6b2456e57eadbd7ed4e5ee07",
       "is_breaking": false,
       "is_long_read": false,
       "is_must_read": false,
-      "published_at": "2026-12-16T00:00:00Z",
+      "published_at": "2026-12-17T00:00:00Z",
       "research_track": "",
-      "score": 11,
+      "score": 9,
       "score_reasons": [
         "high source",
-        "published within 24 hours"
-      ],
-      "section": "ai_engineering",
-      "source_category": "engineering",
-      "source_id": "huggingface_blog",
-      "source_name": "Hugging Face Blog",
-      "title": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
-      "url": "https://huggingface.co/blog/tokenizers-v1-release"
-    },
-    {
-      "also_covered_by": [],
-      "authors": [],
-      "canonical_url": "https://research.google/blog/building-planetary-resilience-against-disease-outbreaks",
-      "cluster_sources": [
-        "Google Research Blog"
-      ],
-      "description": "December 16, 2026",
-      "event_cluster_id": "97468ff51b26",
-      "fetched_at": "2026-12-17T16:53:15Z",
-      "id": "97468ff51b265be9c1c9",
-      "image_url": "https://storage.googleapis.com/gweb-research2023-media/original_images/OutbreakResilienceFigure1-GoogleEarthAIHero.gif",
-      "is_breaking": false,
-      "is_long_read": false,
-      "is_must_read": false,
-      "published_at": "2026-12-16T00:00:00Z",
-      "research_track": "",
-      "score": 6,
-      "score_reasons": [
-        "medium source",
         "published within 48 hours"
       ],
       "section": "ai_engineering",
-      "source_category": "research-lab",
-      "source_id": "google_research",
-      "source_name": "Google Research Blog",
-      "title": "December 16, 2026 Building planetary resilience against disease outbreaks Earth AI · General Science · Machine Intelligence",
-      "url": "https://research.google/blog/building-planetary-resilience-against-disease-outbreaks"
+      "source_category": "official-lab",
+      "source_id": "mistral_news",
+      "source_name": "Mistral AI News",
+      "title": "Research Mistral 5. Nano and Flash December 17, 2026 By Mistral",
+      "url": "https://mistral.ai/news/mistral-5"
     }
   ],
-  "date_label": "Thursday, December 17, 2026",
-  "generated_at": "2026-12-17T16:53:15Z",
+  "date_label": "Friday, December 18, 2026",
+  "generated_at": "2026-12-18T02:40:05Z",
   "summary": {
     "duplicates_removed": 0,
-    "failed_sources": 1,
-    "fetched_items": 200,
-    "retained_items": 47,
-    "successful_sources": 20
+    "failed_sources": 2,
+    "fetched_items": 191,
+    "retained_items": 48,
+    "successful_sources": 19
   },
   "timezone": "Asia/Bangkok"
 }
