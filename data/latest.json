@@ -45,7 +45,7 @@
       ],
       "description": "French AI startup Mistral has released two smaller, highly capable open-weight models that rival Chinese competitors on performance and efficiency, as it sets its sights on leading the AI frontier.",
       "event_cluster_id": "fa4fe6f1d015",
-      "fetched_at": "2026-12-18T10:44:53Z",
+      "fetched_at": "2026-12-18T16:28:50Z",
       "id": "fa4fe6f1d0157298c467",
       "image_url": "",
       "is_breaking": false,
@@ -203,6 +203,7 @@
       "url": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite"
     },
     {
+      "also_covered_by": [],
       "authors": [
         "Tirthajit Baruah",
         "Punit Rathore"
@@ -213,7 +214,7 @@
       ],
       "description": "Self-supervised pretraining for medical images often restores patches damaged by multiple corruptions simultaneously, such as masking, noise, and rotation, on the assumption that each corruption teaches something useful. In our initial...",
       "event_cluster_id": "c0a6a8e62fcd",
-      "fetched_at": "2026-12-18T10:44:53Z",
+      "fetched_at": "2026-12-18T16:28:50Z",
       "id": "c0a6a8e62fcd0dac9cc9",
       "image_url": "",
       "is_breaking": false,
@@ -237,6 +238,7 @@
       "url": "https://arxiv.org/abs/2612.29120v1"
     },
     {
+      "also_covered_by": [],
       "authors": [
         "Vivien van Veldhuizen",
         "Tim Veenboer",
@@ -253,7 +255,7 @@
       ],
       "description": "Breast MRI is a multi-sequence, volumetric modality for breast cancer screening, diagnosis and treatment monitoring, yet deep learning models in this domain remain limited by scarce expert annotations and single-task specialization....",
       "event_cluster_id": "a4f25ab0264f",
-      "fetched_at": "2026-12-18T10:44:53Z",
+      "fetched_at": "2026-12-18T16:28:50Z",
       "id": "a4f25ab0264ff1d984ba",
       "image_url": "",
       "is_breaking": false,
@@ -277,6 +279,7 @@
       "url": "https://arxiv.org/abs/2612.29117v1"
     },
     {
+      "also_covered_by": [],
       "authors": [
         "Weiwei Cao",
         "Jianqin Liu",
@@ -356,47 +359,6 @@
       "source_name": "arXiv - Medical AI and Neuroimaging",
       "title": "BrainTRACE v2: Benchmarking Vision-Language Models and Tool-Using Agents on Multi-Disease, Longitudinal Brain MRI",
       "url": "https://arxiv.org/abs/2612.27086v1"
-    },
-    {
-      "also_covered_by": [],
-      "authors": [
-        "Xiaofan Zhang",
-        "Hongsheng Li",
-        "Qi Dou",
-        "Xiangde Luo",
-        "Jingsheng Lin",
-        "Xiaolong Qi",
-        "Kang Li",
-        "Jiahong Dong"
-      ],
-      "canonical_url": "https://arxiv.org/abs/2612.26808v1",
-      "cluster_sources": [
-        "arXiv - Medical AI and Neuroimaging"
-      ],
-      "description": "Artificial intelligence (AI) systems can now interpret medical images, take a patient history through dialogue and, increasingly, act as agents. To learn from the consequences of their actions, these agents need an environment that can...",
-      "event_cluster_id": "a88892eb8db6",
-      "fetched_at": "2026-12-17T11:12:18Z",
-      "id": "a88892eb8db65b88f565",
-      "image_url": "",
-      "is_breaking": false,
-      "is_long_read": false,
-      "is_must_read": true,
-      "published_at": "2026-12-16T15:33:16Z",
-      "research_track": "medical_neuroimaging",
-      "score": 19,
-      "score_reasons": [
-        "medium source",
-        "published within 24 hours",
-        "major-event keyword: model",
-        "research relevance: medical image",
-        "technical relevance: agent"
-      ],
-      "section": "medical_neuroimaging",
-      "source_category": "research",
-      "source_id": "arxiv_medical_neuro",
-      "source_name": "arXiv - Medical AI and Neuroimaging",
-      "title": "Towards a medical world model: architecture, roadmap and endgame",
-      "url": "https://arxiv.org/abs/2612.26808v1"
     },
     {
       "authors": [],
@@ -537,6 +499,47 @@
     {
       "also_covered_by": [],
       "authors": [
+        "Kaouther Mouheb",
+        "Gennady V. Roshchupkin",
+        "Racha Badreddine",
+        "Myrthe F. van Haaften",
+        "Wenjie Kang",
+        "Stefan Klein",
+        "Esther E. Bron",
+        "for the Alzheimer's Disease Neuroimaging Initiative"
+      ],
+      "canonical_url": "https://arxiv.org/abs/2612.28298v1",
+      "cluster_sources": [
+        "arXiv - Medical AI and Neuroimaging"
+      ],
+      "description": "Foundation models (FMs) are trained to learn generalizable features that can be adapted to downstream tasks with limited labeled data. However, their features may encode cohort-specific information that could bias downstream classifiers...",
+      "event_cluster_id": "2020811b23d0",
+      "fetched_at": "2026-12-18T16:28:50Z",
+      "id": "2020811b23d0e42e8ad8",
+      "image_url": "",
+      "is_breaking": false,
+      "is_long_read": false,
+      "is_must_read": true,
+      "published_at": "2026-12-17T09:57:25Z",
+      "research_track": "medical_neuroimaging",
+      "score": 17,
+      "score_reasons": [
+        "medium source",
+        "published within 48 hours",
+        "major-event keyword: model",
+        "research relevance: Alzheimer, Alzheimer's disease, neuroimaging",
+        "technical relevance: foundation model"
+      ],
+      "section": "medical_neuroimaging",
+      "source_category": "research",
+      "source_id": "arxiv_medical_neuro",
+      "source_name": "arXiv - Medical AI and Neuroimaging",
+      "title": "Assessing Cross-Cohort Generalization of Medical Foundation Models for MRI-based Alzheimer's Disease Classification",
+      "url": "https://arxiv.org/abs/2612.28298v1"
+    },
+    {
+      "also_covered_by": [],
+      "authors": [
         "swyx .ai"
       ],
       "canonical_url": "https://latent.space/p/ainews-gemini-titanium-frontier-blue-red-team-cybersecurity",
@@ -665,6 +668,7 @@
       "url": "https://github.com/arden-hq/arden"
     },
     {
+      "also_covered_by": [],
       "authors": [],
       "canonical_url": "https://simonwillison.net/2026/Dec/18/hang-xu",
       "cluster_sources": [
@@ -694,6 +698,7 @@
       "url": "https://simonwillison.net/2026/Dec/18/hang-xu"
     },
     {
+      "also_covered_by": [],
       "authors": [
         "swyx .ai"
       ],
@@ -703,7 +708,7 @@
       ],
       "description": "December 17, 2026 — Hundreds of research leads, four preliminary experimental results, and a glimpse of Anthropic’s unreleased Model 7.",
       "event_cluster_id": "52b6042a70b3",
-      "fetched_at": "2026-12-18T10:44:53Z",
+      "fetched_at": "2026-12-18T16:28:50Z",
       "id": "52b6042a70b356cbc288",
       "image_url": "",
       "is_breaking": false,
@@ -726,6 +731,7 @@
       "url": "https://latent.space/p/ainews-claude-conjectures"
     },
     {
+      "also_covered_by": [],
       "authors": [
         "Qingle Liu",
         "Chunyu Liu",
@@ -742,7 +748,7 @@
       ],
       "description": "Real-world video production requires an agent to close the entire loop: comprehend raw multimodal footage, plan cuts, invoke code or editing tools, and render a finished video. Existing benchmarks, however, isolate visual subtasks,...",
       "event_cluster_id": "a2eddf1235d3",
-      "fetched_at": "2026-12-18T10:44:53Z",
+      "fetched_at": "2026-12-18T16:28:50Z",
       "id": "a2eddf1235d342b036f3",
       "image_url": "",
       "is_breaking": false,
@@ -805,6 +811,39 @@
       "url": "https://arxiv.org/abs/2612.27206v1"
     },
     {
+      "authors": [
+        "antononcube"
+      ],
+      "canonical_url": "https://community.wolfram.com/t/using-apples-foundation-models-in-wolfram-language-sessions/28659",
+      "cluster_sources": [
+        "Hacker News"
+      ],
+      "description": "Hacker News discussion",
+      "event_cluster_id": "d705ad8e5639",
+      "fetched_at": "2026-12-18T16:28:50Z",
+      "id": "hn-50951473",
+      "image_url": "",
+      "is_breaking": false,
+      "is_long_read": false,
+      "is_must_read": false,
+      "published_at": "2026-12-18T13:52:56Z",
+      "research_track": "",
+      "score": 15,
+      "score_reasons": [
+        "medium source",
+        "published within 6 hours",
+        "major-event keyword: model",
+        "technical relevance: foundation model"
+      ],
+      "section": "ai_engineering",
+      "source_category": "community",
+      "source_id": "hacker_news",
+      "source_name": "Hacker News",
+      "title": "Using Apple's foundation models in Wolfram Language sessions",
+      "url": "https://community.wolfram.com/t/using-apples-foundation-models-in-wolfram-language-sessions/28659"
+    },
+    {
+      "also_covered_by": [],
       "authors": [
         "James Temple"
       ],
@@ -908,7 +947,7 @@
       ],
       "description": "",
       "event_cluster_id": "6bc4813038f8",
-      "fetched_at": "2026-12-18T10:44:53Z",
+      "fetched_at": "2026-12-18T16:28:50Z",
       "id": "6bc4813038f880de872b",
       "image_url": "",
       "is_breaking": false,
@@ -931,86 +970,22 @@
       "url": "https://pytorch.org/blog/pytorch-2-16-release-blog"
     },
     {
-      "also_covered_by": [],
       "authors": [
-        "Thomas Macaulay"
+        "theta_organism"
       ],
-      "canonical_url": "https://www.technologyreview.com/2026/12/16/1148243/the-download-internet-bot-takeover-ai-at-work",
-      "cluster_sources": [
-        "MIT Technology Review - Artificial Intelligence"
-      ],
-      "description": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. Bots have taken over the internet. The data confirms it. The internet has never been busier, but at...",
-      "event_cluster_id": "e1b99d7fc461",
-      "fetched_at": "2026-12-16T20:00:44Z",
-      "id": "e1b99d7fc46129524875",
-      "image_url": "",
-      "is_breaking": false,
-      "is_long_read": true,
-      "is_must_read": false,
-      "published_at": "2026-12-16T14:10:00Z",
-      "research_track": "",
-      "score": 15,
-      "score_reasons": [
-        "high source",
-        "published within 6 hours",
-        "major-event keyword: introducing"
-      ],
-      "section": "long_reads",
-      "source_category": "analysis",
-      "source_id": "mit_tr_ai",
-      "source_name": "MIT Technology Review - Artificial Intelligence",
-      "title": "The Download: The internet’s bot takeover and introducing AI @ Work",
-      "url": "https://www.technologyreview.com/2026/12/16/1148243/the-download-internet-bot-takeover-ai-at-work"
-    },
-    {
-      "also_covered_by": [],
-      "authors": [
-        "MIT Technology Review Insights"
-      ],
-      "canonical_url": "https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era",
-      "cluster_sources": [
-        "MIT Technology Review - Artificial Intelligence"
-      ],
-      "description": "From accelerating analytics to training more capable models, artificial intelligence promises to help enterprises extract new value from their data. But as organizations look to expand their use of AI alongside looming post-quantum...",
-      "event_cluster_id": "a89db8f6c16f",
-      "fetched_at": "2026-12-16T15:35:08Z",
-      "id": "a89db8f6c16f0d6afa84",
-      "image_url": "",
-      "is_breaking": false,
-      "is_long_read": true,
-      "is_must_read": false,
-      "published_at": "2026-12-16T13:00:00Z",
-      "research_track": "",
-      "score": 15,
-      "score_reasons": [
-        "high source",
-        "published within 6 hours",
-        "major-event keyword: model, security, training"
-      ],
-      "section": "long_reads",
-      "source_category": "analysis",
-      "source_id": "mit_tr_ai",
-      "source_name": "MIT Technology Review - Artificial Intelligence",
-      "title": "Making data security an advantage in the AI era",
-      "url": "https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era"
-    },
-    {
-      "authors": [
-        "yanis_t"
-      ],
-      "canonical_url": "https://github.com/odosui/xteam",
+      "canonical_url": "https://github.com/mmmcreativemarketingsolutions-hue/theta-organism",
       "cluster_sources": [
         "Hacker News"
       ],
       "description": "Hacker News discussion",
-      "event_cluster_id": "0554fe1ba0c2",
-      "fetched_at": "2026-12-18T10:44:53Z",
-      "id": "hn-50949621",
+      "event_cluster_id": "e81cc7129559",
+      "fetched_at": "2026-12-18T16:28:50Z",
+      "id": "hn-50953507",
       "image_url": "",
       "is_breaking": false,
       "is_long_read": false,
       "is_must_read": false,
-      "published_at": "2026-12-18T10:44:32Z",
+      "published_at": "2026-12-18T16:27:39Z",
       "research_track": "",
       "score": 14,
       "score_reasons": [
@@ -1023,40 +998,39 @@
       "source_category": "community",
       "source_id": "hacker_news",
       "source_name": "Hacker News",
-      "title": "Show HN: XTeam – A task board where the devs are AI agents",
-      "url": "https://github.com/odosui/xteam"
+      "title": "Show HN: Theta Organism – registry and Ed25519 signed messaging for AI agents",
+      "url": "https://github.com/mmmcreativemarketingsolutions-hue/theta-organism"
     },
     {
       "authors": [
-        "nkopylov"
+        "Latent.Space"
       ],
-      "canonical_url": "https://github.com/nkopylov/hindsight-go-port",
+      "canonical_url": "https://latent.space/p/atlassian",
       "cluster_sources": [
-        "Hacker News"
+        "Latent Space"
       ],
-      "description": "Hacker News discussion",
-      "event_cluster_id": "b27d221ef567",
-      "fetched_at": "2026-12-18T10:44:53Z",
-      "id": "hn-50949571",
-      "image_url": "",
+      "description": "Watch the annotated episode on YouTube: 📺 When swyx wrote his bull case for $TEAM at the time of the 2015 IPO, Atlassian was doing roughly $300M in revenue...",
+      "event_cluster_id": "51686469a15d",
+      "fetched_at": "2026-12-18T16:28:50Z",
+      "id": "51686469a15d35b54e5d",
+      "image_url": "https://i.ytimg.com/vi/5AC_gIAjrtg/maxresdefault.jpg",
       "is_breaking": false,
-      "is_long_read": false,
+      "is_long_read": true,
       "is_must_read": false,
-      "published_at": "2026-12-18T10:38:57Z",
+      "published_at": "2026-12-18T15:00:00Z",
       "research_track": "",
       "score": 14,
       "score_reasons": [
-        "medium source",
+        "high source",
         "published within 6 hours",
-        "technical relevance: agent",
-        "startup/product signal: Show HN"
+        "long-read source"
       ],
-      "section": "startup_product",
-      "source_category": "community",
-      "source_id": "hacker_news",
-      "source_name": "Hacker News",
-      "title": "Show HN: Long-term memory for AI agents in 70 MB of RAM (Go port of Hindsight)",
-      "url": "https://github.com/nkopylov/hindsight-go-port"
+      "section": "long_reads",
+      "source_category": "long-read",
+      "source_id": "latent_space",
+      "source_name": "Latent Space",
+      "title": "Dark Factories Are Total Bullshit — Atlassian CEO Mike Cannon-Brookes",
+      "url": "https://latent.space/p/atlassian"
     },
     {
       "also_covered_by": [],
@@ -1086,6 +1060,35 @@
       "source_name": "Simon Willison",
       "title": "Quoting Gilad Edelman",
       "url": "https://simonwillison.net/2026/Dec/18/gilad-edelman"
+    },
+    {
+      "authors": [],
+      "canonical_url": "https://huggingface.co/blog/qwen4-harness-adapters",
+      "cluster_sources": [
+        "Hugging Face Blog"
+      ],
+      "description": "",
+      "event_cluster_id": "69748ed58227",
+      "fetched_at": "2026-12-18T16:28:50Z",
+      "id": "69748ed582278ac19b50",
+      "image_url": "",
+      "is_breaking": false,
+      "is_long_read": false,
+      "is_must_read": false,
+      "published_at": "2026-12-18T00:00:00Z",
+      "research_track": "",
+      "score": 14,
+      "score_reasons": [
+        "high source",
+        "published within 24 hours",
+        "technical relevance: agent, reasoning"
+      ],
+      "section": "ai_engineering",
+      "source_category": "engineering",
+      "source_id": "huggingface_blog",
+      "source_name": "Hugging Face Blog",
+      "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+      "url": "https://huggingface.co/blog/qwen4-harness-adapters"
     },
     {
       "also_covered_by": [],
@@ -1125,7 +1128,7 @@
       ],
       "description": "",
       "event_cluster_id": "26040c66e29c",
-      "fetched_at": "2026-12-18T10:44:53Z",
+      "fetched_at": "2026-12-18T16:28:50Z",
       "id": "26040c66e29ca444920f",
       "image_url": "",
       "is_breaking": false,
@@ -1147,6 +1150,7 @@
       "url": "https://huggingface.co/blog/allenai/molmo3-vllm"
     },
     {
+      "also_covered_by": [],
       "authors": [
         "Ritesh Thawkar",
         "Sara Ghaboura",
@@ -1162,7 +1166,7 @@
       ],
       "description": "In the self-evolving paradigm of large multimodal models, a Proposer and a Solver derived from a shared backbone cooperate in a closed training loop: the Proposer generates questions from visual input, and the Solver's most frequent...",
       "event_cluster_id": "cd416f384a17",
-      "fetched_at": "2026-12-18T10:44:53Z",
+      "fetched_at": "2026-12-18T16:28:50Z",
       "id": "cd416f384a17a9419ab0",
       "image_url": "",
       "is_breaking": false,
@@ -1185,6 +1189,7 @@
       "url": "https://arxiv.org/abs/2612.29446v1"
     },
     {
+      "also_covered_by": [],
       "authors": [
         "Xin Zhou",
         "Zongchuang Zhao",
@@ -1199,7 +1204,7 @@
       ],
       "description": "Coding agents can build 3D scenes through executable programs, but their ability to construct dynamic driving scenes from visual and textual inputs has not been systematically evaluated. Unlike static objects or rooms, driving scenes...",
       "event_cluster_id": "4527b08fcd9e",
-      "fetched_at": "2026-12-18T10:44:53Z",
+      "fetched_at": "2026-12-18T16:28:50Z",
       "id": "4527b08fcd9ebe0036f1",
       "image_url": "",
       "is_breaking": false,
@@ -1222,6 +1227,7 @@
       "url": "https://arxiv.org/abs/2612.29442v1"
     },
     {
+      "also_covered_by": [],
       "authors": [
         "Shubham Patle",
         "Muhammad Zaigham Zaheer",
@@ -1233,7 +1239,7 @@
       ],
       "description": "Earth observation (EO) vision-language models have grown in popularity, yet two limitations remain. First, existing EO training data relies on short category labels or generic captions that describe a typical scene of a category and...",
       "event_cluster_id": "bbb6ed4e9f54",
-      "fetched_at": "2026-12-18T10:44:53Z",
+      "fetched_at": "2026-12-18T16:28:50Z",
       "id": "bbb6ed4e9f54ae6fa8e9",
       "image_url": "",
       "is_breaking": false,
@@ -1256,6 +1262,7 @@
       "url": "https://arxiv.org/abs/2612.29418v1"
     },
     {
+      "also_covered_by": [],
       "authors": [
         "Hanoona Rasheed",
         "Mohammed Irfan Kurpath",
@@ -1272,7 +1279,7 @@
       ],
       "description": "Frontier models show strong semantic understanding, yet direct visual inference remains unreliable on precision-demanding tasks and costly at scale. Instead of using them as predictors, we study autonomous computer vision engineering,...",
       "event_cluster_id": "35d27468ee3e",
-      "fetched_at": "2026-12-18T10:44:53Z",
+      "fetched_at": "2026-12-18T16:28:50Z",
       "id": "35d27468ee3ecb9d2e59",
       "image_url": "",
       "is_breaking": false,
@@ -1303,7 +1310,7 @@
       ],
       "description": "",
       "event_cluster_id": "ee706ac25855",
-      "fetched_at": "2026-12-18T10:44:53Z",
+      "fetched_at": "2026-12-18T16:28:50Z",
       "id": "ee706ac258555a120e84",
       "image_url": "",
       "is_breaking": false,
@@ -1414,6 +1421,7 @@
       "url": "https://simonwillison.net/2026/Dec/16/xkcd-3338-internet-friends"
     },
     {
+      "also_covered_by": [],
       "authors": [],
       "canonical_url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
       "cluster_sources": [
@@ -1506,44 +1514,15 @@
     {
       "also_covered_by": [],
       "authors": [],
-      "canonical_url": "https://huggingface.co/blog/smolswarm",
-      "cluster_sources": [
-        "Hugging Face Blog"
-      ],
-      "description": "",
-      "event_cluster_id": "41ca1e71c1d1",
-      "fetched_at": "2026-12-17T16:53:15Z",
-      "id": "41ca1e71c1d1023b9e2c",
-      "image_url": "",
-      "is_breaking": false,
-      "is_long_read": false,
-      "is_must_read": false,
-      "published_at": "2026-12-17T00:00:00Z",
-      "research_track": "",
-      "score": 11,
-      "score_reasons": [
-        "high source",
-        "published within 24 hours"
-      ],
-      "section": "ai_engineering",
-      "source_category": "engineering",
-      "source_id": "huggingface_blog",
-      "source_name": "Hugging Face Blog",
-      "title": "SmolSwarm: learning to collaborate through self-distillation",
-      "url": "https://huggingface.co/blog/smolswarm"
-    },
-    {
-      "also_covered_by": [],
-      "authors": [],
       "canonical_url": "https://mistral.ai/news/mistral-5",
       "cluster_sources": [
         "Mistral AI News"
       ],
       "description": "Research",
       "event_cluster_id": "12be5a024826",
-      "fetched_at": "2026-12-18T10:44:53Z",
+      "fetched_at": "2026-12-18T16:28:50Z",
       "id": "12be5a024826a8201fa2",
-      "image_url": "https://mistral.ai/_astro/Property%201_Portrait_sLIQ5.webp?dpl=6b250da9735ea3e9ae3dcaca",
+      "image_url": "https://mistral.ai/_astro/Property%201_Portrait_sLIQ5.webp?dpl=6b254b53de2735e07b0a5624",
       "is_breaking": false,
       "is_long_read": false,
       "is_must_read": false,
@@ -1563,13 +1542,13 @@
     }
   ],
   "date_label": "Friday, December 18, 2026",
-  "generated_at": "2026-12-18T10:44:53Z",
+  "generated_at": "2026-12-18T16:28:50Z",
   "summary": {
     "duplicates_removed": 0,
-    "failed_sources": 1,
-    "fetched_items": 206,
-    "retained_items": 47,
-    "successful_sources": 20
+    "failed_sources": 0,
+    "fetched_items": 208,
+    "retained_items": 46,
+    "successful_sources": 21
   },
   "timezone": "Asia/Bangkok"
 }
