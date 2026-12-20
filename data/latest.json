@@ -69,6 +69,38 @@
       "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models"
     },
     {
+      "authors": [
+        "Anthony Ha"
+      ],
+      "canonical_url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors",
+      "cluster_sources": [
+        "TechCrunch AI"
+      ],
+      "description": "Anthropic said, \"We expect this approach to be unpopular.\"",
+      "event_cluster_id": "0a7cb7050698",
+      "fetched_at": "2026-12-20T02:17:58Z",
+      "id": "0a7cb7050698551fd426",
+      "image_url": "",
+      "is_breaking": true,
+      "is_long_read": false,
+      "is_must_read": true,
+      "published_at": "2026-12-19T20:05:57Z",
+      "research_track": "",
+      "score": 19,
+      "score_reasons": [
+        "high source",
+        "published within 24 hours",
+        "major-event keyword: safety",
+        "research relevance: PET"
+      ],
+      "section": "ai_engineering",
+      "source_category": "industry",
+      "source_id": "techcrunch_ai",
+      "source_name": "TechCrunch AI",
+      "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
+      "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors"
+    },
+    {
       "also_covered_by": [],
       "authors": [
         "Richard MacManus"
@@ -101,39 +133,6 @@
       "source_name": "Latent Space",
       "title": "The Battle for the Context Layer: Why Databricks Open-Sourced Unity Ontology",
       "url": "https://latent.space/p/databricks-unity-ontology"
-    },
-    {
-      "also_covered_by": [],
-      "authors": [
-        "Jagmeet Singh"
-      ],
-      "canonical_url": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite",
-      "cluster_sources": [
-        "TechCrunch AI"
-      ],
-      "description": "Copperhead's fundraising struggles come as the number of Indian deep tech startups securing their first investment fell 53% in 2026.",
-      "event_cluster_id": "019c9b4a2a8a",
-      "fetched_at": "2026-12-18T02:40:05Z",
-      "id": "019c9b4a2a8a02e5f79f",
-      "image_url": "",
-      "is_breaking": true,
-      "is_long_read": false,
-      "is_must_read": true,
-      "published_at": "2026-12-18T01:02:00Z",
-      "research_track": "",
-      "score": 19,
-      "score_reasons": [
-        "high source",
-        "published within 6 hours",
-        "research relevance: PET",
-        "startup/product signal: startup"
-      ],
-      "section": "startup_product",
-      "source_category": "industry",
-      "source_id": "techcrunch_ai",
-      "source_name": "TechCrunch AI",
-      "title": "India’s deep tech ambitions collide with its VCs’ risk appetite",
-      "url": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite"
     },
     {
       "also_covered_by": [],
@@ -210,6 +209,130 @@
       "source_name": "arXiv - Medical AI and Neuroimaging",
       "title": "Juno: a Volumetric Foundation Model for Breast MRI",
       "url": "https://arxiv.org/abs/2612.29117v1"
+    },
+    {
+      "also_covered_by": [],
+      "authors": [
+        "Weiwei Cao",
+        "Jianqin Liu",
+        "Shiyuan Ma",
+        "Wanxing Chang",
+        "Ruifeng Yuan",
+        "Bowen Shi",
+        "Ling Zhang",
+        "Jianpeng Zhang"
+      ],
+      "canonical_url": "https://arxiv.org/abs/2612.28370v1",
+      "cluster_sources": [
+        "arXiv - Medical AI and Neuroimaging"
+      ],
+      "description": "Reasoning multimodal large language models (MLLMs) excel in general domains, but extending this success to 3D medical imaging remains challenging. Most existing medical MLLMs typically following a forward reasoning paradigm that...",
+      "event_cluster_id": "fe8971a27826",
+      "fetched_at": "2026-12-18T10:44:53Z",
+      "id": "fe8971a27826de5e83ce",
+      "image_url": "",
+      "is_breaking": false,
+      "is_long_read": false,
+      "is_must_read": true,
+      "published_at": "2026-12-17T10:45:02Z",
+      "research_track": "medical_neuroimaging",
+      "score": 19,
+      "score_reasons": [
+        "medium source",
+        "published within 24 hours",
+        "major-event keyword: model",
+        "research relevance: medical imaging, 3D medical imaging",
+        "technical relevance: multimodal, reasoning"
+      ],
+      "section": "medical_neuroimaging",
+      "source_category": "research",
+      "source_id": "arxiv_medical_neuro",
+      "source_name": "arXiv - Medical AI and Neuroimaging",
+      "title": "Enhancing 3D Medical MLLM via Reverse Chain-of-Thought Reasoning",
+      "url": "https://arxiv.org/abs/2612.28370v1"
+    },
+    {
+      "also_covered_by": [
+        "arXiv - Medical AI and Neuroimaging"
+      ],
+      "authors": [
+        "Hanyi Zhang",
+        "Zsófia Somogyiné Nagy",
+        "Weilu Chai",
+        "Johannes Haubold",
+        "Christoph M. Friedrich",
+        "Börge Schmidt",
+        "Fabian Bamberg",
+        "Christopher L. Schlett"
+      ],
+      "canonical_url": "https://arxiv.org/abs/2612.26279v1",
+      "cluster_sources": [
+        "arXiv - Multimodal and Foundation Models"
+      ],
+      "description": "Pancreatic cancer is one of the most lethal malignancies and is usually diagnosed at an advanced stage. Pancreatic cystic lesions (PCLs), some of which can progress to pancreatic cancer, and changes of the ductal system are important...",
+      "event_cluster_id": "3dd6db3be617",
+      "fetched_at": "2026-12-17T03:29:06Z",
+      "id": "3dd6db3be617f1006c1d",
+      "image_url": "",
+      "is_breaking": false,
+      "is_long_read": false,
+      "is_must_read": true,
+      "published_at": "2026-12-16T10:08:07Z",
+      "research_track": "multimodal_foundation",
+      "score": 19,
+      "score_reasons": [
+        "medium source",
+        "published within 24 hours",
+        "research relevance: MRI",
+        "technical relevance: vision-language, agent, reasoning",
+        "covered by multiple configured sources"
+      ],
+      "section": "multimodal_foundation",
+      "source_category": "research",
+      "source_id": "arxiv_multimodal",
+      "source_name": "arXiv - Multimodal and Foundation Models",
+      "title": "Anatomy in the Loop: Prior-Guided Multi-Agent Vision-Language Reasoning for Complex Pancreas and Incidental Cyst Assessment on MRI",
+      "url": "https://arxiv.org/abs/2612.26279v1"
+    },
+    {
+      "also_covered_by": [],
+      "authors": [
+        "Nengneng Yu",
+        "Peiqing Chen",
+        "Yuchen You",
+        "Sixian Xiong",
+        "Yibo Zhao",
+        "Lin Yang",
+        "Zaoxing Liu"
+      ],
+      "canonical_url": "https://arxiv.org/abs/2612.22935v1",
+      "cluster_sources": [
+        "arXiv - Multimodal and Foundation Models"
+      ],
+      "description": "Self-hosted mixture-of-experts (MoE) models on consumer GPUs increasingly serve concurrent users and parallel agents. Because their weights exceed GPU memory, local engines keep only an expert cache on the GPU, where it competes with...",
+      "event_cluster_id": "06bafbdbe3a9",
+      "fetched_at": "2026-12-15T16:59:33Z",
+      "id": "06bafbdbe3a953531bef",
+      "image_url": "",
+      "is_breaking": false,
+      "is_long_read": false,
+      "is_must_read": true,
+      "published_at": "2026-12-14T18:57:31Z",
+      "research_track": "multimodal_foundation",
+      "score": 19,
+      "score_reasons": [
+        "medium source",
+        "published within 24 hours",
+        "major-event keyword: model, GPU",
+        "research relevance: PET",
+        "technical relevance: agent, serving"
+      ],
+      "section": "multimodal_foundation",
+      "source_category": "research",
+      "source_id": "arxiv_multimodal",
+      "source_name": "arXiv - Multimodal and Foundation Models",
+      "title": "BigRabbit: Concurrent Local MoE Serving with Dynamic Right-Sized Batching",
+      "url": "https://arxiv.org/abs/2612.22935v1"
     },
     {
       "authors": [],
@@ -306,105 +429,6 @@
       "source_name": "TechCrunch AI",
       "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
       "url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension"
-    },
-    {
-      "also_covered_by": [],
-      "authors": [
-        "Connie Loizos"
-      ],
-      "canonical_url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it",
-      "cluster_sources": [
-        "TechCrunch AI"
-      ],
-      "description": "After a bumpy year, Murati's Thinking Machines delivered a small but real win -- the real-time AI model it said was coming.",
-      "event_cluster_id": "2a479877d2b0",
-      "fetched_at": "2026-12-18T02:40:05Z",
-      "id": "2a479877d2b07d12b6a9",
-      "image_url": "",
-      "is_breaking": false,
-      "is_long_read": false,
-      "is_must_read": true,
-      "published_at": "2026-12-18T01:32:25Z",
-      "research_track": "",
-      "score": 17,
-      "score_reasons": [
-        "high source",
-        "published within 6 hours",
-        "major-event keyword: launch, model",
-        "startup/product signal: launches"
-      ],
-      "section": "startup_product",
-      "source_category": "industry",
-      "source_id": "techcrunch_ai",
-      "source_name": "TechCrunch AI",
-      "title": "Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it",
-      "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it"
-    },
-    {
-      "authors": [
-        "Chi IJ, Lin YY, Zhu JD, Yang AC."
-      ],
-      "canonical_url": "https://doi.org/10.2196/104412",
-      "cluster_sources": [
-        "Europe PMC - Medical AI and Neuroimaging"
-      ],
-      "description": "",
-      "event_cluster_id": "3ac0f60b1b59",
-      "fetched_at": "2026-12-19T15:34:50Z",
-      "id": "epmc-43211184",
-      "image_url": "",
-      "is_breaking": false,
-      "is_long_read": false,
-      "is_must_read": true,
-      "published_at": "2026-12-18T00:00:00Z",
-      "research_track": "medical_neuroimaging",
-      "score": 17,
-      "score_reasons": [
-        "medium source",
-        "published within 48 hours",
-        "major-event keyword: model",
-        "research relevance: Alzheimer, mild cognitive impairment, MRI",
-        "technical relevance: multimodal"
-      ],
-      "section": "medical_neuroimaging",
-      "source_category": "research",
-      "source_id": "europe_pmc",
-      "source_name": "Europe PMC - Medical AI and Neuroimaging",
-      "title": "Spatiotemporal Heterogeneity of Brain Aging in Mild Cognitive Impairment and Probable Alzheimer Disease: Longitudinal Study Integrating Multimodal MRI and Region-Specific Brain Age Modeling.",
-      "url": "https://doi.org/10.2196/104412"
-    },
-    {
-      "also_covered_by": [],
-      "authors": [
-        "Ivan Mehta"
-      ],
-      "canonical_url": "https://techcrunch.com/2026/12/17/pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-an-agent-for-work-automation",
-      "cluster_sources": [
-        "TechCrunch AI"
-      ],
-      "description": "Pocket currently has annualized, run-rate revenue of $200 million, up from $100 million earlier this year, and software counts for 30% to 40% of its revenue.",
-      "event_cluster_id": "5ec085498076",
-      "fetched_at": "2026-12-18T16:28:50Z",
-      "id": "5ec085498076502e8abd",
-      "image_url": "",
-      "is_breaking": false,
-      "is_long_read": false,
-      "is_must_read": true,
-      "published_at": "2026-12-17T17:00:00Z",
-      "research_track": "",
-      "score": 17,
-      "score_reasons": [
-        "high source",
-        "published within 24 hours",
-        "major-event keyword: launch",
-        "technical relevance: agent"
-      ],
-      "section": "ai_engineering",
-      "source_category": "industry",
-      "source_id": "techcrunch_ai",
-      "source_name": "TechCrunch AI",
-      "title": "Pocket says it has sold 600K devices as it preps to launch an agent for work automation",
-      "url": "https://techcrunch.com/2026/12/17/pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-an-agent-for-work-automation"
     },
     {
       "also_covered_by": [],
@@ -575,6 +599,102 @@
       "url": "https://twitter.com/bndrw88/status/2134160684900602063"
     },
     {
+      "also_covered_by": [],
+      "authors": [
+        "Julie Bort"
+      ],
+      "canonical_url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse",
+      "cluster_sources": [
+        "TechCrunch AI"
+      ],
+      "description": "Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI (and he has his list), cybersecurity doesn't scare him.",
+      "event_cluster_id": "ea2adad4b04c",
+      "fetched_at": "2026-12-19T02:34:12Z",
+      "id": "ea2adad4b04c46929953",
+      "image_url": "",
+      "is_breaking": false,
+      "is_long_read": false,
+      "is_must_read": false,
+      "published_at": "2026-12-18T23:43:27Z",
+      "research_track": "",
+      "score": 15,
+      "score_reasons": [
+        "high source",
+        "published within 6 hours",
+        "major-event keyword: security"
+      ],
+      "section": "ai_engineering",
+      "source_category": "industry",
+      "source_id": "techcrunch_ai",
+      "source_name": "TechCrunch AI",
+      "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
+      "url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse"
+    },
+    {
+      "also_covered_by": [],
+      "authors": [
+        "Rebecca Bellan"
+      ],
+      "canonical_url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration",
+      "cluster_sources": [
+        "TechCrunch AI"
+      ],
+      "description": "Wall Street projects trillion-dollar revenues for Anthropic, even as the AI company, safety researchers, and lawmakers push for restrictions on the pace of development of increasingly powerful AI models.",
+      "event_cluster_id": "fa60cc525b01",
+      "fetched_at": "2026-12-19T02:34:12Z",
+      "id": "fa60cc525b0186adad5b",
+      "image_url": "",
+      "is_breaking": false,
+      "is_long_read": false,
+      "is_must_read": false,
+      "published_at": "2026-12-18T20:48:26Z",
+      "research_track": "",
+      "score": 15,
+      "score_reasons": [
+        "high source",
+        "published within 6 hours",
+        "major-event keyword: model, safety"
+      ],
+      "section": "ai_engineering",
+      "source_category": "industry",
+      "source_id": "techcrunch_ai",
+      "source_name": "TechCrunch AI",
+      "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
+      "url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration"
+    },
+    {
+      "also_covered_by": [],
+      "authors": [
+        "Ivan Mehta"
+      ],
+      "canonical_url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt",
+      "cluster_sources": [
+        "TechCrunch AI"
+      ],
+      "description": "The feature is powered by a new model called GPT-Live-1.2",
+      "event_cluster_id": "536ab1248283",
+      "fetched_at": "2026-12-18T16:28:50Z",
+      "id": "536ab1248283decb8eb5",
+      "image_url": "",
+      "is_breaking": false,
+      "is_long_read": false,
+      "is_must_read": false,
+      "published_at": "2026-12-18T16:00:00Z",
+      "research_track": "",
+      "score": 15,
+      "score_reasons": [
+        "high source",
+        "published within 6 hours",
+        "major-event keyword: model"
+      ],
+      "section": "ai_engineering",
+      "source_category": "industry",
+      "source_id": "techcrunch_ai",
+      "source_name": "TechCrunch AI",
+      "title": "OpenAI adds live video chat to ChatGPT",
+      "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt"
+    },
+    {
       "authors": [
         "antononcube"
       ],
@@ -639,6 +759,63 @@
       "url": "https://www.technologyreview.com/2026/12/18/1154010/the-shocking-methane-math-of-the-data-center-development-boom"
     },
     {
+      "authors": [],
+      "canonical_url": "https://simonwillison.net/2026/Dec/19/datasette-io",
+      "cluster_sources": [
+        "Simon Willison"
+      ],
+      "description": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19) I behind-the-scenes look at how datasette.io runs on top of Datasette, how the new Advent calendar works, and how the video transcript...",
+      "event_cluster_id": "5602dab25467",
+      "fetched_at": "2026-12-20T02:17:58Z",
+      "id": "5602dab254674f2cd187",
+      "image_url": "",
+      "is_breaking": false,
+      "is_long_read": false,
+      "is_must_read": false,
+      "published_at": "2026-12-19T23:56:01Z",
+      "research_track": "",
+      "score": 14,
+      "score_reasons": [
+        "critical source",
+        "published within 6 hours"
+      ],
+      "section": "ai_engineering",
+      "source_category": "engineering",
+      "source_id": "simon_willison",
+      "source_name": "Simon Willison",
+      "title": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19)",
+      "url": "https://simonwillison.net/2026/Dec/19/datasette-io"
+    },
+    {
+      "authors": [],
+      "canonical_url": "https://simonwillison.net/2026/Dec/19/maciej-ceglowski",
+      "cluster_sources": [
+        "Simon Willison"
+      ],
+      "description": "There was a sharp divide between participants who used AI coding assistants in their work, and those who had only interacted with them in text. Anyone who wrote code or massaged data with AI help was completely persuaded that AI was a...",
+      "event_cluster_id": "8033923ccfba",
+      "fetched_at": "2026-12-20T02:17:58Z",
+      "id": "8033923ccfbafa08423c",
+      "image_url": "",
+      "is_breaking": false,
+      "is_long_read": false,
+      "is_must_read": false,
+      "published_at": "2026-12-19T21:53:24Z",
+      "research_track": "",
+      "score": 14,
+      "score_reasons": [
+        "critical source",
+        "published within 6 hours"
+      ],
+      "section": "ai_engineering",
+      "source_category": "engineering",
+      "source_id": "simon_willison",
+      "source_name": "Simon Willison",
+      "title": "Quoting Maciej Cegłowski",
+      "url": "https://simonwillison.net/2026/Dec/19/maciej-ceglowski"
+    },
+    {
+      "also_covered_by": [],
       "authors": [
         "bazzouka"
       ],
@@ -732,340 +909,34 @@
       "url": "https://latent.space/p/atlassian"
     },
     {
-      "also_covered_by": [],
-      "authors": [],
-      "canonical_url": "https://simonwillison.net/2026/Dec/18/gilad-edelman",
-      "cluster_sources": [
-        "Simon Willison"
+      "authors": [
+        "Anthony Ha"
       ],
-      "description": "The victims here are the writers who don’t cheat, the ones who choose their own words the old-fashioned way—which is to say, at excruciating emotional cost—and set them down, one after the other, until finally, maybe, they’ve got...",
-      "event_cluster_id": "3ca93efdfa3c",
-      "fetched_at": "2026-12-18T02:40:05Z",
-      "id": "3ca93efdfa3c5790a25c",
+      "canonical_url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated",
+      "cluster_sources": [
+        "TechCrunch AI"
+      ],
+      "description": "An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his colleagues “confused and frustrated.”",
+      "event_cluster_id": "ab0fb5c294ff",
+      "fetched_at": "2026-12-20T02:17:58Z",
+      "id": "ab0fb5c294ff6c6542bd",
       "image_url": "",
       "is_breaking": false,
       "is_long_read": false,
       "is_must_read": false,
-      "published_at": "2026-12-18T00:27:27Z",
+      "published_at": "2026-12-19T20:43:28Z",
       "research_track": "",
-      "score": 14,
+      "score": 12,
       "score_reasons": [
-        "critical source",
+        "high source",
         "published within 6 hours"
       ],
       "section": "ai_engineering",
-      "source_category": "engineering",
-      "source_id": "simon_willison",
-      "source_name": "Simon Willison",
-      "title": "Quoting Gilad Edelman",
-      "url": "https://simonwillison.net/2026/Dec/18/gilad-edelman"
-    },
-    {
-      "also_covered_by": [],
-      "authors": [],
-      "canonical_url": "https://huggingface.co/blog/qwen4-harness-adapters",
-      "cluster_sources": [
-        "Hugging Face Blog"
-      ],
-      "description": "",
-      "event_cluster_id": "69748ed58227",
-      "fetched_at": "2026-12-18T16:28:50Z",
-      "id": "69748ed582278ac19b50",
-      "image_url": "",
-      "is_breaking": false,
-      "is_long_read": false,
-      "is_must_read": false,
-      "published_at": "2026-12-18T00:00:00Z",
-      "research_track": "",
-      "score": 14,
-      "score_reasons": [
-        "high source",
-        "published within 24 hours",
-        "technical relevance: agent, reasoning"
-      ],
-      "section": "ai_engineering",
-      "source_category": "engineering",
-      "source_id": "huggingface_blog",
-      "source_name": "Hugging Face Blog",
-      "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
-      "url": "https://huggingface.co/blog/qwen4-harness-adapters"
-    },
-    {
-      "also_covered_by": [],
-      "authors": [],
-      "canonical_url": "https://simonwillison.net/2026/Dec/17/datasette-paper",
-      "cluster_sources": [
-        "Simon Willison"
-      ],
-      "description": "Datasette Paper, collaborative markdown documents inside of Datasette (Datasette Advent Day 17) Today's Datasette Advent video is the first by a guest presenter: frequent collaborator Alex Garcia demonstrates his collaborative document...",
-      "event_cluster_id": "11f9faa2f1c4",
-      "fetched_at": "2026-12-18T02:40:05Z",
-      "id": "11f9faa2f1c43a76a3d7",
-      "image_url": "https://datasette.io/static/videos/day-17-datasette-paper/frame-390.jpg",
-      "is_breaking": false,
-      "is_long_read": false,
-      "is_must_read": false,
-      "published_at": "2026-12-17T21:14:21Z",
-      "research_track": "",
-      "score": 14,
-      "score_reasons": [
-        "critical source",
-        "published within 6 hours"
-      ],
-      "section": "ai_engineering",
-      "source_category": "engineering",
-      "source_id": "simon_willison",
-      "source_name": "Simon Willison",
-      "title": "Datasette Paper, collaborative markdown documents inside of Datasette (Datasette Advent Day 17)",
-      "url": "https://simonwillison.net/2026/Dec/17/datasette-paper"
-    },
-    {
-      "also_covered_by": [],
-      "authors": [],
-      "canonical_url": "https://huggingface.co/blog/allenai/molmo3-vllm",
-      "cluster_sources": [
-        "Hugging Face Blog"
-      ],
-      "description": "",
-      "event_cluster_id": "26040c66e29c",
-      "fetched_at": "2026-12-18T16:28:50Z",
-      "id": "26040c66e29ca444920f",
-      "image_url": "",
-      "is_breaking": false,
-      "is_long_read": false,
-      "is_must_read": false,
-      "published_at": "2026-12-17T19:24:18Z",
-      "research_track": "",
-      "score": 14,
-      "score_reasons": [
-        "high source",
-        "published within 24 hours",
-        "technical relevance: vLLM"
-      ],
-      "section": "ai_engineering",
-      "source_category": "engineering",
-      "source_id": "huggingface_blog",
-      "source_name": "Hugging Face Blog",
-      "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
-      "url": "https://huggingface.co/blog/allenai/molmo3-vllm"
-    },
-    {
-      "also_covered_by": [],
-      "authors": [
-        "Ritesh Thawkar",
-        "Sara Ghaboura",
-        "Omkar Thawakar",
-        "Salman Khan",
-        "Fahad Shahbaz Khan",
-        "Jorma Laaksonen",
-        "Rao Muhammad Anwer"
-      ],
-      "canonical_url": "https://arxiv.org/abs/2612.29446v1",
-      "cluster_sources": [
-        "arXiv - Multimodal and Foundation Models"
-      ],
-      "description": "In the self-evolving paradigm of large multimodal models, a Proposer and a Solver derived from a shared backbone cooperate in a closed training loop: the Proposer generates questions from visual input, and the Solver's most frequent...",
-      "event_cluster_id": "cd416f384a17",
-      "fetched_at": "2026-12-18T16:28:50Z",
-      "id": "cd416f384a17a9419ab0",
-      "image_url": "",
-      "is_breaking": false,
-      "is_long_read": false,
-      "is_must_read": false,
-      "published_at": "2026-12-17T18:59:57Z",
-      "research_track": "multimodal_foundation",
-      "score": 14,
-      "score_reasons": [
-        "medium source",
-        "published within 24 hours",
-        "major-event keyword: model, training",
-        "technical relevance: multimodal"
-      ],
-      "section": "multimodal_foundation",
-      "source_category": "research",
-      "source_id": "arxiv_multimodal",
-      "source_name": "arXiv - Multimodal and Foundation Models",
-      "title": "What to Trust, What to Learn: A Grounded Learning Curriculum for Self-Evolving Large Multimodal Models",
-      "url": "https://arxiv.org/abs/2612.29446v1"
-    },
-    {
-      "also_covered_by": [],
-      "authors": [
-        "Xin Zhou",
-        "Zongchuang Zhao",
-        "Zhibo Yang",
-        "Zhaohai Li",
-        "Dingkang Liang",
-        "Xiang Bai"
-      ],
-      "canonical_url": "https://arxiv.org/abs/2612.29442v1",
-      "cluster_sources": [
-        "arXiv - Multimodal and Foundation Models"
-      ],
-      "description": "Coding agents can build 3D scenes through executable programs, but their ability to construct dynamic driving scenes from visual and textual inputs has not been systematically evaluated. Unlike static objects or rooms, driving scenes...",
-      "event_cluster_id": "4527b08fcd9e",
-      "fetched_at": "2026-12-18T16:28:50Z",
-      "id": "4527b08fcd9ebe0036f1",
-      "image_url": "",
-      "is_breaking": false,
-      "is_long_read": false,
-      "is_must_read": false,
-      "published_at": "2026-12-17T18:59:50Z",
-      "research_track": "multimodal_foundation",
-      "score": 14,
-      "score_reasons": [
-        "medium source",
-        "published within 24 hours",
-        "major-event keyword: benchmark",
-        "technical relevance: agent"
-      ],
-      "section": "multimodal_foundation",
-      "source_category": "research",
-      "source_id": "arxiv_multimodal",
-      "source_name": "arXiv - Multimodal and Foundation Models",
-      "title": "DriveMirror: Benchmarking Executable Driving Scene Construction from Video and Language",
-      "url": "https://arxiv.org/abs/2612.29442v1"
-    },
-    {
-      "also_covered_by": [],
-      "authors": [
-        "Shubham Patle",
-        "Muhammad Zaigham Zaheer",
-        "Salman Khan"
-      ],
-      "canonical_url": "https://arxiv.org/abs/2612.29418v1",
-      "cluster_sources": [
-        "arXiv - Multimodal and Foundation Models"
-      ],
-      "description": "Earth observation (EO) vision-language models have grown in popularity, yet two limitations remain. First, existing EO training data relies on short category labels or generic captions that describe a typical scene of a category and...",
-      "event_cluster_id": "bbb6ed4e9f54",
-      "fetched_at": "2026-12-18T16:28:50Z",
-      "id": "bbb6ed4e9f54ae6fa8e9",
-      "image_url": "",
-      "is_breaking": false,
-      "is_long_read": false,
-      "is_must_read": false,
-      "published_at": "2026-12-17T18:57:06Z",
-      "research_track": "multimodal_foundation",
-      "score": 14,
-      "score_reasons": [
-        "medium source",
-        "published within 24 hours",
-        "major-event keyword: model, training",
-        "technical relevance: vision-language"
-      ],
-      "section": "multimodal_foundation",
-      "source_category": "research",
-      "source_id": "arxiv_multimodal",
-      "source_name": "arXiv - Multimodal and Foundation Models",
-      "title": "HierGeo: Place-Aware Image-Text Retrieval for Earth Observation",
-      "url": "https://arxiv.org/abs/2612.29418v1"
-    },
-    {
-      "also_covered_by": [],
-      "authors": [
-        "Hanoona Rasheed",
-        "Mohammed Irfan Kurpath",
-        "Mohamed Atef Abouelhadid",
-        "Ankan Deria",
-        "Diaa Addeen Abuhani",
-        "Mazen Hany",
-        "Jaseel Muhammad",
-        "Fadillah Adamsyah Maani"
-      ],
-      "canonical_url": "https://arxiv.org/abs/2612.29408v1",
-      "cluster_sources": [
-        "arXiv - Multimodal and Foundation Models"
-      ],
-      "description": "Frontier models show strong semantic understanding, yet direct visual inference remains unreliable on precision-demanding tasks and costly at scale. Instead of using them as predictors, we study autonomous computer vision engineering,...",
-      "event_cluster_id": "35d27468ee3e",
-      "fetched_at": "2026-12-18T16:28:50Z",
-      "id": "35d27468ee3ecb9d2e59",
-      "image_url": "",
-      "is_breaking": false,
-      "is_long_read": false,
-      "is_must_read": false,
-      "published_at": "2026-12-17T18:54:49Z",
-      "research_track": "multimodal_foundation",
-      "score": 14,
-      "score_reasons": [
-        "medium source",
-        "published within 24 hours",
-        "major-event keyword: model, inference",
-        "technical relevance: inference"
-      ],
-      "section": "multimodal_foundation",
-      "source_category": "research",
-      "source_id": "arxiv_multimodal",
-      "source_name": "arXiv - Multimodal and Foundation Models",
-      "title": "AutoCV-Bench: Can Frontier Models Autonomously Solve Computer Vision Problems?",
-      "url": "https://arxiv.org/abs/2612.29408v1"
-    },
-    {
-      "also_covered_by": [],
-      "authors": [
-        "Subrata Ashe",
-        "Thomas Rochman",
-        "Naren Nallapareddy",
-        "Adhithya Ravichandran"
-      ],
-      "canonical_url": "https://arxiv.org/abs/2612.29403v1",
-      "cluster_sources": [
-        "arXiv - Multimodal and Foundation Models"
-      ],
-      "description": "Process reward models are often evaluated with step-level AUROC, computed per corpus or averaged over corpora. Under the absorbing-label convention, which marks the first incorrect step and every later step as incorrect, this number can...",
-      "event_cluster_id": "ba819bf1d48b",
-      "fetched_at": "2026-12-18T16:28:50Z",
-      "id": "ba819bf1d48bc29d3b3c",
-      "image_url": "",
-      "is_breaking": false,
-      "is_long_read": false,
-      "is_must_read": false,
-      "published_at": "2026-12-17T18:53:52Z",
-      "research_track": "multimodal_foundation",
-      "score": 14,
-      "score_reasons": [
-        "medium source",
-        "published within 24 hours",
-        "major-event keyword: model",
-        "technical relevance: RAG"
-      ],
-      "section": "multimodal_foundation",
-      "source_category": "research",
-      "source_id": "arxiv_multimodal",
-      "source_name": "arXiv - Multimodal and Foundation Models",
-      "title": "Curse of Corpus: Do Models Reason Beyond Counting and Composition?",
-      "url": "https://arxiv.org/abs/2612.29403v1"
-    },
-    {
-      "also_covered_by": [],
-      "authors": [],
-      "canonical_url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
-      "cluster_sources": [
-        "Hugging Face Blog"
-      ],
-      "description": "",
-      "event_cluster_id": "ee706ac25855",
-      "fetched_at": "2026-12-18T16:28:50Z",
-      "id": "ee706ac258555a120e84",
-      "image_url": "",
-      "is_breaking": false,
-      "is_long_read": false,
-      "is_must_read": false,
-      "published_at": "2026-12-17T17:52:43Z",
-      "research_track": "",
-      "score": 14,
-      "score_reasons": [
-        "high source",
-        "published within 24 hours",
-        "major-event keyword: model"
-      ],
-      "section": "ai_engineering",
-      "source_category": "engineering",
-      "source_id": "huggingface_blog",
-      "source_name": "Hugging Face Blog",
-      "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
-      "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2"
+      "source_category": "industry",
+      "source_id": "techcrunch_ai",
+      "source_name": "TechCrunch AI",
+      "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
+      "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated"
     },
     {
       "also_covered_by": [],
@@ -1095,203 +966,15 @@
       "source_name": "Hugging Face Blog",
       "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
       "url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts"
-    },
-    {
-      "also_covered_by": [],
-      "authors": [],
-      "canonical_url": "https://pytorch.org/blog/capturing-a-diffusion-trajectory-in-a-cuda-graph-inside-a-running-speech-service",
-      "cluster_sources": [
-        "PyTorch Blog"
-      ],
-      "description": "",
-      "event_cluster_id": "194963e06a4e",
-      "fetched_at": "2026-12-19T15:34:50Z",
-      "id": "194963e06a4e8d970c60",
-      "image_url": "",
-      "is_breaking": false,
-      "is_long_read": false,
-      "is_must_read": false,
-      "published_at": "2026-12-18T00:00:00Z",
-      "research_track": "",
-      "score": 12,
-      "score_reasons": [
-        "high source",
-        "published within 48 hours",
-        "technical relevance: CUDA"
-      ],
-      "section": "ai_engineering",
-      "source_category": "engineering",
-      "source_id": "pytorch_blog",
-      "source_name": "PyTorch Blog",
-      "title": "Capturing a Diffusion Trajectory in a CUDA Graph Inside a Running Speech Service",
-      "url": "https://pytorch.org/blog/capturing-a-diffusion-trajectory-in-a-cuda-graph-inside-a-running-speech-service"
-    },
-    {
-      "also_covered_by": [],
-      "authors": [],
-      "canonical_url": "https://pytorch.org/blog/pytorch-and-vllm-partner-with-hugging-face-on-xet-optimized-container-images",
-      "cluster_sources": [
-        "PyTorch Blog"
-      ],
-      "description": "",
-      "event_cluster_id": "bc43792af66d",
-      "fetched_at": "2026-12-19T15:34:50Z",
-      "id": "bc43792af66dc6e04fd4",
-      "image_url": "",
-      "is_breaking": false,
-      "is_long_read": false,
-      "is_must_read": false,
-      "published_at": "2026-12-18T00:00:00Z",
-      "research_track": "",
-      "score": 12,
-      "score_reasons": [
-        "high source",
-        "published within 48 hours",
-        "technical relevance: vLLM, PyTorch"
-      ],
-      "section": "ai_engineering",
-      "source_category": "engineering",
-      "source_id": "pytorch_blog",
-      "source_name": "PyTorch Blog",
-      "title": "PyTorch and vLLM partner with Hugging Face on Xet-optimized container images",
-      "url": "https://pytorch.org/blog/pytorch-and-vllm-partner-with-hugging-face-on-xet-optimized-container-images"
-    },
-    {
-      "also_covered_by": [],
-      "authors": [],
-      "canonical_url": "https://research.google/blog/beyond-the-bottleneck-rapid-ai-prototyping-with-model-specializer",
-      "cluster_sources": [
-        "Google Research Blog"
-      ],
-      "description": "December 18, 2026",
-      "event_cluster_id": "ea2f6250042c",
-      "fetched_at": "2026-12-19T15:34:50Z",
-      "id": "ea2f6250042c9b3606ba",
-      "image_url": "https://storage.googleapis.com/gweb-research2023-media/original_images/ModelSpecializer1-PrototypeWalkthrough.gif",
-      "is_breaking": false,
-      "is_long_read": false,
-      "is_must_read": false,
-      "published_at": "2026-12-18T00:00:00Z",
-      "research_track": "",
-      "score": 11,
-      "score_reasons": [
-        "medium source",
-        "published within 48 hours",
-        "major-event keyword: model",
-        "startup/product signal: API"
-      ],
-      "section": "ai_engineering",
-      "source_category": "research-lab",
-      "source_id": "google_research",
-      "source_name": "Google Research Blog",
-      "title": "December 18, 2026 Beyond the bottleneck: Rapid AI prototyping with Model Specializer Health & Bioscience · Machine Intelligence · Natural Language Processing",
-      "url": "https://research.google/blog/beyond-the-bottleneck-rapid-ai-prototyping-with-model-specializer"
-    },
-    {
-      "also_covered_by": [],
-      "authors": [],
-      "canonical_url": "https://research.google/blog/why-europes-search-data-sharing-mandate-puts-users-privacy-at-risk",
-      "cluster_sources": [
-        "Google Research Blog"
-      ],
-      "description": "December 18, 2026",
-      "event_cluster_id": "908cfff2df0c",
-      "fetched_at": "2026-12-19T15:34:50Z",
-      "id": "908cfff2df0caa013bda",
-      "image_url": "https://storage.googleapis.com/gweb-research2023-media/original_images/Open_Graph.jpg",
-      "is_breaking": false,
-      "is_long_read": false,
-      "is_must_read": false,
-      "published_at": "2026-12-18T00:00:00Z",
-      "research_track": "",
-      "score": 9,
-      "score_reasons": [
-        "medium source",
-        "published within 48 hours",
-        "major-event keyword: security"
-      ],
-      "section": "ai_engineering",
-      "source_category": "research-lab",
-      "source_id": "google_research",
-      "source_name": "Google Research Blog",
-      "title": "December 18, 2026 Why Europe’s search data sharing mandate puts users’ privacy at risk Machine Intelligence · Security, Privacy and Abuse Prevention",
-      "url": "https://research.google/blog/why-europes-search-data-sharing-mandate-puts-users-privacy-at-risk"
-    },
-    {
-      "also_covered_by": [],
-      "authors": [
-        "Xavier A Velez",
-        "Audrey Weigle",
-        "Qichen Li",
-        "Zuzana Koscova",
-        "Haoqi Sun",
-        "Shenghan Wen",
-        "Umakanth Katwa",
-        "Robert Thomas"
-      ],
-      "canonical_url": "https://arxiv.org/abs/2612.29308v1",
-      "cluster_sources": [
-        "arXiv - Medical AI and Neuroimaging"
-      ],
-      "description": "Sleep disturbances are associated with early neurodegeneration, and polysomnography (PSG) captures electrocortical, motor, autonomic, and respiratory physiology that may contain biomarkers of cognitive decline. The George B. Moody...",
-      "event_cluster_id": "d08c7208c70e",
-      "fetched_at": "2026-12-18T16:28:50Z",
-      "id": "d08c7208c70e36775e7d",
-      "image_url": "",
-      "is_breaking": false,
-      "is_long_read": false,
-      "is_must_read": false,
-      "published_at": "2026-12-17T18:15:51Z",
-      "research_track": "medical_neuroimaging",
-      "score": 8,
-      "score_reasons": [
-        "medium source",
-        "published within 24 hours"
-      ],
-      "section": "medical_neuroimaging",
-      "source_category": "research",
-      "source_id": "arxiv_medical_neuro",
-      "source_name": "arXiv - Medical AI and Neuroimaging",
-      "title": "Comparing approaches to screening for cognitive impairment during sleep studies in the George B. Moody PhysioNet Challenge 2026",
-      "url": "https://arxiv.org/abs/2612.29308v1"
-    },
-    {
-      "also_covered_by": [],
-      "authors": [],
-      "canonical_url": "https://research.google/blog/mathematical-proof-discovery-with-gemini",
-      "cluster_sources": [
-        "Google Research Blog"
-      ],
-      "description": "December 18, 2026",
-      "event_cluster_id": "907da1cd2972",
-      "fetched_at": "2026-12-19T15:34:50Z",
-      "id": "907da1cd29727012a420",
-      "image_url": "https://storage.googleapis.com/gweb-research2023-media/original_images/Open_Graph.jpg",
-      "is_breaking": false,
-      "is_long_read": false,
-      "is_must_read": false,
-      "published_at": "2026-12-18T00:00:00Z",
-      "research_track": "",
-      "score": 6,
-      "score_reasons": [
-        "medium source",
-        "published within 48 hours"
-      ],
-      "section": "ai_engineering",
-      "source_category": "research-lab",
-      "source_id": "google_research",
-      "source_name": "Google Research Blog",
-      "title": "December 18, 2026 Mathematical proof discovery with Gemini Algorithms & Theory · Machine Intelligence",
-      "url": "https://research.google/blog/mathematical-proof-discovery-with-gemini"
     }
   ],
-  "date_label": "Saturday, December 19, 2026",
-  "generated_at": "2026-12-19T15:34:50Z",
+  "date_label": "Sunday, December 20, 2026",
+  "generated_at": "2026-12-20T02:17:58Z",
   "summary": {
     "duplicates_removed": 0,
     "failed_sources": 1,
-    "fetched_items": 200,
-    "retained_items": 39,
+    "fetched_items": 199,
+    "retained_items": 29,
     "successful_sources": 20
   },
   "timezone": "Asia/Bangkok"
