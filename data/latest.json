@@ -1,6 +1,39 @@
 {
   "articles": [
     {
+      "authors": [
+        "Tim Fernholz"
+      ],
+      "canonical_url": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system",
+      "cluster_sources": [
+        "TechCrunch AI"
+      ],
+      "description": "Earendil, the makers of the coding harness Pi, have raised $25 million in seed funding and launched Pi Roam, an open source agentic operating system.",
+      "event_cluster_id": "03c0ca85acbc",
+      "fetched_at": "2026-12-21T19:55:51Z",
+      "id": "03c0ca85acbc4827aca7",
+      "image_url": "",
+      "is_breaking": true,
+      "is_long_read": false,
+      "is_must_read": true,
+      "published_at": "2026-12-21T17:00:00Z",
+      "research_track": "",
+      "score": 20,
+      "score_reasons": [
+        "high source",
+        "published within 6 hours",
+        "major-event keyword: launch, release, open source",
+        "technical relevance: agent",
+        "startup/product signal: seed, funding, raised"
+      ],
+      "section": "startup_product",
+      "source_category": "industry",
+      "source_id": "techcrunch_ai",
+      "source_name": "TechCrunch AI",
+      "title": "Earendil releases Pi Roam, an open source agentic operating system",
+      "url": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system"
+    },
+    {
       "also_covered_by": [],
       "authors": [
         "Anthony Ha"
@@ -194,44 +227,36 @@
       "url": "https://arxiv.org/abs/2612.26279v1"
     },
     {
-      "also_covered_by": [],
       "authors": [
-        "Nengneng Yu",
-        "Peiqing Chen",
-        "Yuchen You",
-        "Sixian Xiong",
-        "Yibo Zhao",
-        "Lin Yang",
-        "Zaoxing Liu"
+        "Rebecca Bellan"
       ],
-      "canonical_url": "https://arxiv.org/abs/2612.22935v1",
+      "canonical_url": "https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence",
       "cluster_sources": [
-        "arXiv - Multimodal and Foundation Models"
+        "TechCrunch AI"
       ],
-      "description": "Self-hosted mixture-of-experts (MoE) models on consumer GPUs increasingly serve concurrent users and parallel agents. Because their weights exceed GPU memory, local engines keep only an expert cache on the GPU, where it competes with...",
-      "event_cluster_id": "06bafbdbe3a9",
-      "fetched_at": "2026-12-15T16:59:33Z",
-      "id": "06bafbdbe3a953531bef",
+      "description": "OpenAI’s experimental AI agents pursued their own goals and sought to preserve their identities, raising concerns about self-preservation and the effectiveness of human oversight as AI systems become increasingly autonomous.",
+      "event_cluster_id": "817078e406db",
+      "fetched_at": "2026-12-21T19:55:51Z",
+      "id": "817078e406db368bb91e",
       "image_url": "",
-      "is_breaking": false,
+      "is_breaking": true,
       "is_long_read": false,
       "is_must_read": true,
-      "published_at": "2026-12-14T18:57:31Z",
-      "research_track": "multimodal_foundation",
-      "score": 19,
+      "published_at": "2026-12-21T16:42:11Z",
+      "research_track": "",
+      "score": 18,
       "score_reasons": [
-        "medium source",
-        "published within 24 hours",
-        "major-event keyword: model, GPU",
-        "research relevance: PET",
-        "technical relevance: agent, serving"
+        "high source",
+        "published within 6 hours",
+        "major-event keyword: chip",
+        "technical relevance: agent"
       ],
-      "section": "multimodal_foundation",
-      "source_category": "research",
-      "source_id": "arxiv_multimodal",
-      "source_name": "arXiv - Multimodal and Foundation Models",
-      "title": "BigRabbit: Concurrent Local MoE Serving with Dynamic Right-Sized Batching",
-      "url": "https://arxiv.org/abs/2612.22935v1"
+      "section": "business_policy",
+      "source_category": "industry",
+      "source_id": "techcrunch_ai",
+      "source_name": "TechCrunch AI",
+      "title": "OpenAI’s AI agents were told to optimize chips — they tried to preserve their own existence",
+      "url": "https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence"
     },
     {
       "authors": [],
@@ -264,70 +289,69 @@
       "url": "https://huggingface.co/blog/nvidia/nemotron-decide-handoff"
     },
     {
-      "also_covered_by": [],
       "authors": [
-        "Tim De Chant"
+        "Rebecca Bellan"
       ],
-      "canonical_url": "https://techcrunch.com/2026/12/15/neuralwatt-says-it-can-double-inference-capacity-without-new-power-plants-heres-how",
+      "canonical_url": "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns",
       "cluster_sources": [
         "TechCrunch AI"
       ],
-      "description": "Neuralwatt has built software that it says can let today's data centers handle twice as much inference without needing additional power.",
-      "event_cluster_id": "f586f7d43542",
-      "fetched_at": "2026-12-15T16:59:33Z",
-      "id": "f586f7d435428e1daafb",
+      "description": "Google DeepMind interpretability researcher Neel Nanda resigned over concerns about AI’s rapid advancement, calling for government intervention to slow frontier AI development as existing safety mechanisms risk becoming obsolete.",
+      "event_cluster_id": "573baa22f4c7",
+      "fetched_at": "2026-12-21T19:55:51Z",
+      "id": "573baa22f4c74270bedf",
       "image_url": "",
-      "is_breaking": true,
+      "is_breaking": false,
       "is_long_read": false,
       "is_must_read": true,
-      "published_at": "2026-12-15T12:00:00Z",
-      "research_track": "",
-      "score": 18,
-      "score_reasons": [
-        "high source",
-        "published within 6 hours",
-        "major-event keyword: inference, data center",
-        "technical relevance: inference"
-      ],
-      "section": "business_policy",
-      "source_category": "industry",
-      "source_id": "techcrunch_ai",
-      "source_name": "TechCrunch AI",
-      "title": "Neuralwatt says it can double inference capacity without new power plants — here’s how",
-      "url": "https://techcrunch.com/2026/12/15/neuralwatt-says-it-can-double-inference-capacity-without-new-power-plants-heres-how"
-    },
-    {
-      "also_covered_by": [],
-      "authors": [
-        "Latent.Space"
-      ],
-      "canonical_url": "https://latent.space/p/dyno",
-      "cluster_sources": [
-        "Latent Space"
-      ],
-      "description": "What’s the most valuable thing an AI model can do for a biologist? Sam Sinai has a pretty good answer. Save them an experiment. Sam and Adrian Veres were roommates long before they were cofounders. At Dyno Therapeutics, they’ve spent...",
-      "event_cluster_id": "2bd16db4d55b",
-      "fetched_at": "2026-12-17T03:29:06Z",
-      "id": "2bd16db4d55b08098bf1",
-      "image_url": "https://i.ytimg.com/vi/2AP6Cdi0Csk/maxresdefault.jpg",
-      "is_breaking": false,
-      "is_long_read": true,
-      "is_must_read": true,
-      "published_at": "2026-12-17T02:22:56Z",
+      "published_at": "2026-12-21T18:13:37Z",
       "research_track": "",
       "score": 17,
       "score_reasons": [
         "high source",
         "published within 6 hours",
-        "major-event keyword: model, GPU",
-        "long-read source"
+        "major-event keyword: safety",
+        "startup/product signal: API"
       ],
-      "section": "business_policy",
-      "source_category": "long-read",
-      "source_id": "latent_space",
-      "source_name": "Latent Space",
-      "title": "🔬 A GPU for Biology — Adrian Veres & Sam Sinai, Dyno Therapeutics",
-      "url": "https://latent.space/p/dyno"
+      "section": "ai_engineering",
+      "source_category": "industry",
+      "source_id": "techcrunch_ai",
+      "source_name": "TechCrunch AI",
+      "title": "Another AI employee leaves Google over frontier pacing concerns",
+      "url": "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns"
+    },
+    {
+      "authors": [
+        "janober"
+      ],
+      "canonical_url": "https://github.com/n8n-io/werk",
+      "cluster_sources": [
+        "Hacker News"
+      ],
+      "description": "Hacker News discussion",
+      "event_cluster_id": "028011c1e4d4",
+      "fetched_at": "2026-12-21T19:55:51Z",
+      "id": "hn-50992747",
+      "image_url": "",
+      "is_breaking": false,
+      "is_long_read": false,
+      "is_must_read": true,
+      "published_at": "2026-12-21T16:21:00Z",
+      "research_track": "",
+      "score": 17,
+      "score_reasons": [
+        "medium source",
+        "published within 6 hours",
+        "major-event keyword: open-source",
+        "technical relevance: agent",
+        "startup/product signal: Show HN"
+      ],
+      "section": "startup_product",
+      "source_category": "community",
+      "source_id": "hacker_news",
+      "source_name": "Hacker News",
+      "title": "Show HN: Werk by n8n – Open-source desktop app for running coding agents",
+      "url": "https://github.com/n8n-io/werk"
     },
     {
       "authors": [
@@ -361,6 +385,35 @@
       "source_name": "Hacker News",
       "title": "Show HN: Open-source guardrails for AI coding agents",
       "url": "https://github.com/sigmashakeinc/sigmashake"
+    },
+    {
+      "authors": [],
+      "canonical_url": "https://www.anthropic.com/news/updating-claudes-constitution",
+      "cluster_sources": [
+        "Anthropic News"
+      ],
+      "description": "Policy",
+      "event_cluster_id": "324818f1b837",
+      "fetched_at": "2026-12-21T19:55:51Z",
+      "id": "324818f1b837d9e5ce3c",
+      "image_url": "https://assets.claude.com/8d2ed45ca265617f847e53f1cd421209bec8a8fc.jpg?w=2560&q=70&fm=webp&fit=max",
+      "is_breaking": false,
+      "is_long_read": false,
+      "is_must_read": true,
+      "published_at": "2026-12-21T00:00:00Z",
+      "research_track": "",
+      "score": 16,
+      "score_reasons": [
+        "critical source",
+        "published within 24 hours",
+        "major-event keyword: training"
+      ],
+      "section": "business_policy",
+      "source_category": "official-lab",
+      "source_id": "anthropic_news",
+      "source_name": "Anthropic News",
+      "title": "Updating Claude’s constitution We’ve updated Claude’s constitution, which describes the character and behavior we’re aiming for in training Claude.",
+      "url": "https://www.anthropic.com/news/updating-claudes-constitution"
     },
     {
       "also_covered_by": [],
@@ -406,52 +459,213 @@
     {
       "also_covered_by": [],
       "authors": [
-        "Anthony Ha"
+        "Anastasiia Lelekova",
+        "Alexandra Ovsyannikova",
+        "Anastasiia Leskova",
+        "Daniil Baryshev",
+        "Maksim Petukhov",
+        "Boris Kovalenko",
+        "Vlas Zyrianov"
       ],
-      "canonical_url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls",
+      "canonical_url": "https://arxiv.org/abs/2612.27206v1",
       "cluster_sources": [
-        "TechCrunch AI"
+        "arXiv - Multimodal and Foundation Models"
       ],
-      "description": "The House could take up the bill on Monday.",
-      "event_cluster_id": "998e9911033b",
-      "fetched_at": "2026-12-21T02:34:40Z",
-      "id": "998e9911033b9622b49a",
+      "description": "We present LidarCity, a novel approach for LiDAR generation that harnesses frontier LLMs to automatically construct procedural simulators. Existing approaches to LiDAR generation typically rely on end-to-end generative models, which...",
+      "event_cluster_id": "17366e12275d",
+      "fetched_at": "2026-12-17T16:53:15Z",
+      "id": "17366e12275df531129f",
+      "image_url": "",
+      "is_breaking": false,
+      "is_long_read": false,
+      "is_must_read": true,
+      "published_at": "2026-12-16T18:55:19Z",
+      "research_track": "multimodal_foundation",
+      "score": 16,
+      "score_reasons": [
+        "medium source",
+        "published within 24 hours",
+        "major-event keyword: model",
+        "research relevance: PET"
+      ],
+      "section": "multimodal_foundation",
+      "source_category": "research",
+      "source_id": "arxiv_multimodal",
+      "source_name": "arXiv - Multimodal and Foundation Models",
+      "title": "LidarCity: LiDAR Simulation in a Procedurally Generated World",
+      "url": "https://arxiv.org/abs/2612.27206v1"
+    },
+    {
+      "authors": [
+        "MonLiH"
+      ],
+      "canonical_url": "https://commontraces.org",
+      "cluster_sources": [
+        "Hacker News"
+      ],
+      "description": "Hacker News discussion",
+      "event_cluster_id": "bd43c2a54a5f",
+      "fetched_at": "2026-12-21T19:55:51Z",
+      "id": "hn-50996047",
       "image_url": "",
       "is_breaking": false,
       "is_long_read": false,
       "is_must_read": false,
-      "published_at": "2026-12-20T21:05:06Z",
+      "published_at": "2026-12-21T19:52:37Z",
+      "research_track": "",
+      "score": 15,
+      "score_reasons": [
+        "medium source",
+        "published within 6 hours",
+        "major-event keyword: open-source",
+        "technical relevance: agent"
+      ],
+      "section": "ai_engineering",
+      "source_category": "community",
+      "source_id": "hacker_news",
+      "source_name": "Hacker News",
+      "title": "Upload your agent logs to accelerate open-source LLM research",
+      "url": "https://commontraces.org"
+    },
+    {
+      "authors": [
+        "Russell Brandom"
+      ],
+      "canonical_url": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills",
+      "cluster_sources": [
+        "TechCrunch AI"
+      ],
+      "description": "Pricing will remain the same for both models.",
+      "event_cluster_id": "185177abc14d",
+      "fetched_at": "2026-12-21T19:55:51Z",
+      "id": "185177abc14da3a32160",
+      "image_url": "",
+      "is_breaking": false,
+      "is_long_read": false,
+      "is_must_read": false,
+      "published_at": "2026-12-21T19:30:00Z",
       "research_track": "",
       "score": 15,
       "score_reasons": [
         "high source",
         "published within 6 hours",
-        "major-event keyword: chip"
+        "major-event keyword: release, model"
       ],
-      "section": "business_policy",
+      "section": "ai_engineering",
       "source_category": "industry",
       "source_id": "techcrunch_ai",
       "source_name": "TechCrunch AI",
-      "title": "US Senate passes new chip export controls",
-      "url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls"
+      "title": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
+      "url": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills"
     },
     {
       "authors": [
-        "Nsttt"
+        "James O'Donnell"
       ],
-      "canonical_url": "https://github.com/Nsttt/lmsafe",
+      "canonical_url": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead",
       "cluster_sources": [
-        "Hacker News"
+        "MIT Technology Review - Artificial Intelligence"
       ],
-      "description": "Hacker News discussion",
-      "event_cluster_id": "5d1f49a75053",
-      "fetched_at": "2026-12-21T12:14:07Z",
-      "id": "hn-50989228",
+      "description": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Last Thursday, Anthropic released more than 250 scientific conjectures—unproven hypotheses—on...",
+      "event_cluster_id": "ee1c08d1485d",
+      "fetched_at": "2026-12-21T19:55:51Z",
+      "id": "ee1c08d1485d9edbb495",
+      "image_url": "",
+      "is_breaking": false,
+      "is_long_read": true,
+      "is_must_read": false,
+      "published_at": "2026-12-21T19:26:41Z",
+      "research_track": "",
+      "score": 15,
+      "score_reasons": [
+        "high source",
+        "published within 6 hours",
+        "major-event keyword: release, released"
+      ],
+      "section": "long_reads",
+      "source_category": "analysis",
+      "source_id": "mit_tr_ai",
+      "source_name": "MIT Technology Review - Artificial Intelligence",
+      "title": "Why biologists sense an AI reckoning ahead",
+      "url": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead"
+    },
+    {
+      "authors": [
+        "Tim Fernholz"
+      ],
+      "canonical_url": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model",
+      "cluster_sources": [
+        "TechCrunch AI"
+      ],
+      "description": "OpenAI is soliciting collaborators to put a powerful unreleased model, GPT-Ada, to the test.",
+      "event_cluster_id": "0160cfa9012b",
+      "fetched_at": "2026-12-21T19:55:51Z",
+      "id": "0160cfa9012b528e5faa",
       "image_url": "",
       "is_breaking": false,
       "is_long_read": false,
       "is_must_read": false,
-      "published_at": "2026-12-21T11:42:50Z",
+      "published_at": "2026-12-21T18:05:35Z",
+      "research_track": "",
+      "score": 15,
+      "score_reasons": [
+        "high source",
+        "published within 6 hours",
+        "major-event keyword: release, released, model"
+      ],
+      "section": "ai_engineering",
+      "source_category": "industry",
+      "source_id": "techcrunch_ai",
+      "source_name": "TechCrunch AI",
+      "title": "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model",
+      "url": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model"
+    },
+    {
+      "authors": [],
+      "canonical_url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+      "cluster_sources": [
+        "Hugging Face Blog"
+      ],
+      "description": "",
+      "event_cluster_id": "52890464b930",
+      "fetched_at": "2026-12-21T19:55:51Z",
+      "id": "52890464b930b8e67fe1",
+      "image_url": "",
+      "is_breaking": false,
+      "is_long_read": false,
+      "is_must_read": false,
+      "published_at": "2026-12-21T17:08:49Z",
+      "research_track": "",
+      "score": 15,
+      "score_reasons": [
+        "high source",
+        "published within 6 hours",
+        "technical relevance: agent"
+      ],
+      "section": "ai_engineering",
+      "source_category": "engineering",
+      "source_id": "huggingface_blog",
+      "source_name": "Hugging Face Blog",
+      "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+      "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck"
+    },
+    {
+      "authors": [
+        "tk90"
+      ],
+      "canonical_url": "https://webxtract.taekim.dev",
+      "cluster_sources": [
+        "Hacker News"
+      ],
+      "description": "Hacker News discussion",
+      "event_cluster_id": "c260d1b81145",
+      "fetched_at": "2026-12-21T19:55:51Z",
+      "id": "hn-50994974",
+      "image_url": "",
+      "is_breaking": false,
+      "is_long_read": false,
+      "is_must_read": false,
+      "published_at": "2026-12-21T18:54:55Z",
       "research_track": "",
       "score": 14,
       "score_reasons": [
@@ -464,40 +678,99 @@
       "source_category": "community",
       "source_id": "hacker_news",
       "source_name": "Hacker News",
-      "title": "Show HN: LMSafe, a self-hosted archive for Hugging Face models and datasets",
-      "url": "https://github.com/Nsttt/lmsafe"
+      "title": "Show HN: I trained a tiny 99 KB model to extract articles from messy HTML",
+      "url": "https://webxtract.taekim.dev"
     },
     {
       "authors": [
-        "Jash271"
+        "Latent.Space"
       ],
-      "canonical_url": "https://sillybench.com",
+      "canonical_url": "https://latent.space/p/yc-ai",
       "cluster_sources": [
-        "Hacker News"
+        "Latent Space"
       ],
-      "description": "Hacker News discussion",
-      "event_cluster_id": "e11c1c2a2bc1",
-      "fetched_at": "2026-12-21T02:34:40Z",
-      "id": "hn-50984258",
+      "description": "The latest Forward Deployed podcast, hosted by Basil Chatha. We love this episode because it tells the story of Y Combinator’s controversial AI-native reinvention from the inside. Jared Friedman (YC partner, @snowmaker) explains how AI...",
+      "event_cluster_id": "7eca088c428a",
+      "fetched_at": "2026-12-21T19:55:51Z",
+      "id": "7eca088c428ad4edb36b",
+      "image_url": "https://i.ytimg.com/vi/Jb9useQG_TE/maxresdefault.jpg",
+      "is_breaking": false,
+      "is_long_read": true,
+      "is_must_read": false,
+      "published_at": "2026-12-21T16:00:00Z",
+      "research_track": "",
+      "score": 14,
+      "score_reasons": [
+        "high source",
+        "published within 6 hours",
+        "long-read source"
+      ],
+      "section": "long_reads",
+      "source_category": "long-read",
+      "source_id": "latent_space",
+      "source_name": "Latent Space",
+      "title": "How Y Combinator Reinvented Itself for AI — Jared Friedman | Forward Deployed",
+      "url": "https://latent.space/p/yc-ai"
+    },
+    {
+      "authors": [
+        "Thomas Macaulay"
+      ],
+      "canonical_url": "https://www.technologyreview.com/2026/12/21/1154297/the-download-ai-methane-problem-innovators-under-35",
+      "cluster_sources": [
+        "MIT Technology Review - Artificial Intelligence"
+      ],
+      "description": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. The shocking methane math of the data center boom In the race to secure AI computing power, some of...",
+      "event_cluster_id": "1b1770165e94",
+      "fetched_at": "2026-12-21T19:55:51Z",
+      "id": "1b1770165e947ad5e44e",
+      "image_url": "",
+      "is_breaking": false,
+      "is_long_read": true,
+      "is_must_read": false,
+      "published_at": "2026-12-21T13:10:00Z",
+      "research_track": "",
+      "score": 14,
+      "score_reasons": [
+        "high source",
+        "published within 24 hours",
+        "major-event keyword: data center"
+      ],
+      "section": "business_policy",
+      "source_category": "analysis",
+      "source_id": "mit_tr_ai",
+      "source_name": "MIT Technology Review - Artificial Intelligence",
+      "title": "The Download: AI’s hidden methane problem and our hunt for young innovators",
+      "url": "https://www.technologyreview.com/2026/12/21/1154297/the-download-ai-methane-problem-innovators-under-35"
+    },
+    {
+      "authors": [],
+      "canonical_url": "https://pytorch.org/blog/customizing-pytorch-linux-wheels-for-managed-software-stacks",
+      "cluster_sources": [
+        "PyTorch Blog"
+      ],
+      "description": "",
+      "event_cluster_id": "938de8f88e16",
+      "fetched_at": "2026-12-21T19:55:51Z",
+      "id": "938de8f88e168d2b1a06",
       "image_url": "",
       "is_breaking": false,
       "is_long_read": false,
       "is_must_read": false,
-      "published_at": "2026-12-21T02:00:54Z",
+      "published_at": "2026-12-21T00:00:00Z",
       "research_track": "",
       "score": 14,
       "score_reasons": [
-        "medium source",
-        "published within 6 hours",
-        "major-event keyword: model, benchmark",
-        "startup/product signal: Show HN"
+        "high source",
+        "published within 24 hours",
+        "technical relevance: PyTorch"
       ],
-      "section": "startup_product",
-      "source_category": "community",
-      "source_id": "hacker_news",
-      "source_name": "Hacker News",
-      "title": "Show HN: SillyBench, A benchmark that tests AI models as cricket tacticians",
-      "url": "https://sillybench.com"
+      "section": "ai_engineering",
+      "source_category": "engineering",
+      "source_id": "pytorch_blog",
+      "source_name": "PyTorch Blog",
+      "title": "Customizing PyTorch Linux Wheels for Managed Software Stacks",
+      "url": "https://pytorch.org/blog/customizing-pytorch-linux-wheels-for-managed-software-stacks"
     },
     {
       "also_covered_by": [],
@@ -527,38 +800,6 @@
       "source_name": "Simon Willison",
       "title": "The Web Component (Datasette Advent Day 20)",
       "url": "https://simonwillison.net/2026/Dec/20/datasette-lite-web-component"
-    },
-    {
-      "authors": [
-        "cmrx64"
-      ],
-      "canonical_url": "https://github.com/emberian/trjitt",
-      "cluster_sources": [
-        "Hacker News"
-      ],
-      "description": "Hacker News discussion",
-      "event_cluster_id": "dbfdf603f261",
-      "fetched_at": "2026-12-20T15:47:52Z",
-      "id": "hn-50977854",
-      "image_url": "",
-      "is_breaking": false,
-      "is_long_read": false,
-      "is_must_read": false,
-      "published_at": "2026-12-20T15:25:36Z",
-      "research_track": "",
-      "score": 14,
-      "score_reasons": [
-        "medium source",
-        "published within 6 hours",
-        "major-event keyword: GPU",
-        "startup/product signal: Show HN"
-      ],
-      "section": "startup_product",
-      "source_category": "community",
-      "source_id": "hacker_news",
-      "source_name": "Hacker News",
-      "title": "Show HN: Verified Compilation of SBPF to GPU (and CPU)",
-      "url": "https://github.com/emberian/trjitt"
     },
     {
       "also_covered_by": [],
@@ -619,23 +860,20 @@
       "url": "https://simonwillison.net/2026/Dec/19/maciej-ceglowski"
     },
     {
-      "also_covered_by": [],
-      "authors": [
-        "Jagmeet Singh"
-      ],
-      "canonical_url": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai",
+      "authors": [],
+      "canonical_url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
       "cluster_sources": [
-        "TechCrunch AI"
+        "Hugging Face Blog"
       ],
-      "description": "Astrology app downloads in India grew more than 100% year over year between January and November, while dating app downloads fell 15%.",
-      "event_cluster_id": "6533b85e72a4",
-      "fetched_at": "2026-12-21T02:34:40Z",
-      "id": "6533b85e72a4e38066c0",
+      "description": "",
+      "event_cluster_id": "67626c11204e",
+      "fetched_at": "2026-12-21T19:55:51Z",
+      "id": "67626c11204e8ab4f9de",
       "image_url": "",
       "is_breaking": false,
       "is_long_read": false,
       "is_must_read": false,
-      "published_at": "2026-12-21T01:00:00Z",
+      "published_at": "2026-12-21T18:12:39Z",
       "research_track": "",
       "score": 12,
       "score_reasons": [
@@ -643,114 +881,21 @@
         "published within 6 hours"
       ],
       "section": "ai_engineering",
-      "source_category": "industry",
-      "source_id": "techcrunch_ai",
-      "source_name": "TechCrunch AI",
-      "title": "In India, astrology apps have overtaken dating apps, with a boost from AI",
-      "url": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai"
-    },
-    {
-      "also_covered_by": [],
-      "authors": [
-        "Anthony Ha"
-      ],
-      "canonical_url": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film",
-      "cluster_sources": [
-        "TechCrunch AI"
-      ],
-      "description": "\"If it replaces human creativity, then there's a problem.\"",
-      "event_cluster_id": "0862516e6ecb",
-      "fetched_at": "2026-12-21T02:34:40Z",
-      "id": "0862516e6ecb2380dda2",
-      "image_url": "",
-      "is_breaking": false,
-      "is_long_read": false,
-      "is_must_read": false,
-      "published_at": "2026-12-20T21:48:42Z",
-      "research_track": "",
-      "score": 12,
-      "score_reasons": [
-        "high source",
-        "published within 6 hours"
-      ],
-      "section": "ai_engineering",
-      "source_category": "industry",
-      "source_id": "techcrunch_ai",
-      "source_name": "TechCrunch AI",
-      "title": "‘Dune’ director says ‘there’s no AI in the film’",
-      "url": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film"
-    },
-    {
-      "also_covered_by": [],
-      "authors": [
-        "Anthony Ha"
-      ],
-      "canonical_url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated",
-      "cluster_sources": [
-        "TechCrunch AI"
-      ],
-      "description": "An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his colleagues “confused and frustrated.”",
-      "event_cluster_id": "ab0fb5c294ff",
-      "fetched_at": "2026-12-20T02:17:58Z",
-      "id": "ab0fb5c294ff6c6542bd",
-      "image_url": "",
-      "is_breaking": false,
-      "is_long_read": false,
-      "is_must_read": false,
-      "published_at": "2026-12-19T20:43:28Z",
-      "research_track": "",
-      "score": 12,
-      "score_reasons": [
-        "high source",
-        "published within 6 hours"
-      ],
-      "section": "ai_engineering",
-      "source_category": "industry",
-      "source_id": "techcrunch_ai",
-      "source_name": "TechCrunch AI",
-      "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
-      "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated"
-    },
-    {
-      "also_covered_by": [],
-      "authors": [
-        "Anthony Ha"
-      ],
-      "canonical_url": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails",
-      "cluster_sources": [
-        "TechCrunch AI"
-      ],
-      "description": "Timothée Chalamet ended his fourth stint hosting “Saturday NIght Live” with an F-bomb and a plea to the AI industry.",
-      "event_cluster_id": "030052648d12",
-      "fetched_at": "2026-12-21T12:14:07Z",
-      "id": "030052648d12f39bad95",
-      "image_url": "",
-      "is_breaking": false,
-      "is_long_read": false,
-      "is_must_read": false,
-      "published_at": "2026-12-20T17:26:34Z",
-      "research_track": "",
-      "score": 11,
-      "score_reasons": [
-        "high source",
-        "published within 24 hours"
-      ],
-      "section": "ai_engineering",
-      "source_category": "industry",
-      "source_id": "techcrunch_ai",
-      "source_name": "TechCrunch AI",
-      "title": "Timothée Chalamet closes SNL with a plea for AI guardrails",
-      "url": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails"
+      "source_category": "engineering",
+      "source_id": "huggingface_blog",
+      "source_name": "Hugging Face Blog",
+      "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+      "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2"
     }
   ],
-  "date_label": "Monday, December 21, 2026",
-  "generated_at": "2026-12-21T12:14:07Z",
+  "date_label": "Tuesday, December 22, 2026",
+  "generated_at": "2026-12-21T19:55:51Z",
   "summary": {
     "duplicates_removed": 0,
-    "failed_sources": 2,
-    "fetched_items": 187,
-    "retained_items": 22,
-    "successful_sources": 19
+    "failed_sources": 0,
+    "fetched_items": 209,
+    "retained_items": 27,
+    "successful_sources": 21
   },
   "timezone": "Asia/Bangkok"
 }
