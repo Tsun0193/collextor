@@ -1,6 +1,7 @@
 {
   "articles": [
     {
+      "also_covered_by": [],
       "authors": [
         "Tim Fernholz"
       ],
@@ -32,39 +33,6 @@
       "source_name": "TechCrunch AI",
       "title": "Earendil releases Pi Roam, an open source agentic operating system",
       "url": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system"
-    },
-    {
-      "also_covered_by": [],
-      "authors": [
-        "Anthony Ha"
-      ],
-      "canonical_url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors",
-      "cluster_sources": [
-        "TechCrunch AI"
-      ],
-      "description": "Anthropic said, \"We expect this approach to be unpopular.\"",
-      "event_cluster_id": "0a7cb7050698",
-      "fetched_at": "2026-12-20T15:47:52Z",
-      "id": "0a7cb7050698551fd426",
-      "image_url": "",
-      "is_breaking": false,
-      "is_long_read": false,
-      "is_must_read": true,
-      "published_at": "2026-12-19T20:05:57Z",
-      "research_track": "",
-      "score": 19,
-      "score_reasons": [
-        "high source",
-        "published within 24 hours",
-        "major-event keyword: safety",
-        "research relevance: PET"
-      ],
-      "section": "ai_engineering",
-      "source_category": "industry",
-      "source_id": "techcrunch_ai",
-      "source_name": "TechCrunch AI",
-      "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
-      "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors"
     },
     {
       "also_covered_by": [],
@@ -145,89 +113,6 @@
     {
       "also_covered_by": [],
       "authors": [
-        "Weiwei Cao",
-        "Jianqin Liu",
-        "Shiyuan Ma",
-        "Wanxing Chang",
-        "Ruifeng Yuan",
-        "Bowen Shi",
-        "Ling Zhang",
-        "Jianpeng Zhang"
-      ],
-      "canonical_url": "https://arxiv.org/abs/2612.28370v1",
-      "cluster_sources": [
-        "arXiv - Medical AI and Neuroimaging"
-      ],
-      "description": "Reasoning multimodal large language models (MLLMs) excel in general domains, but extending this success to 3D medical imaging remains challenging. Most existing medical MLLMs typically following a forward reasoning paradigm that...",
-      "event_cluster_id": "fe8971a27826",
-      "fetched_at": "2026-12-18T10:44:53Z",
-      "id": "fe8971a27826de5e83ce",
-      "image_url": "",
-      "is_breaking": false,
-      "is_long_read": false,
-      "is_must_read": true,
-      "published_at": "2026-12-17T10:45:02Z",
-      "research_track": "medical_neuroimaging",
-      "score": 19,
-      "score_reasons": [
-        "medium source",
-        "published within 24 hours",
-        "major-event keyword: model",
-        "research relevance: medical imaging, 3D medical imaging",
-        "technical relevance: multimodal, reasoning"
-      ],
-      "section": "medical_neuroimaging",
-      "source_category": "research",
-      "source_id": "arxiv_medical_neuro",
-      "source_name": "arXiv - Medical AI and Neuroimaging",
-      "title": "Enhancing 3D Medical MLLM via Reverse Chain-of-Thought Reasoning",
-      "url": "https://arxiv.org/abs/2612.28370v1"
-    },
-    {
-      "also_covered_by": [
-        "arXiv - Medical AI and Neuroimaging"
-      ],
-      "authors": [
-        "Hanyi Zhang",
-        "Zsófia Somogyiné Nagy",
-        "Weilu Chai",
-        "Johannes Haubold",
-        "Christoph M. Friedrich",
-        "Börge Schmidt",
-        "Fabian Bamberg",
-        "Christopher L. Schlett"
-      ],
-      "canonical_url": "https://arxiv.org/abs/2612.26279v1",
-      "cluster_sources": [
-        "arXiv - Multimodal and Foundation Models"
-      ],
-      "description": "Pancreatic cancer is one of the most lethal malignancies and is usually diagnosed at an advanced stage. Pancreatic cystic lesions (PCLs), some of which can progress to pancreatic cancer, and changes of the ductal system are important...",
-      "event_cluster_id": "3dd6db3be617",
-      "fetched_at": "2026-12-17T03:29:06Z",
-      "id": "3dd6db3be617f1006c1d",
-      "image_url": "",
-      "is_breaking": false,
-      "is_long_read": false,
-      "is_must_read": true,
-      "published_at": "2026-12-16T10:08:07Z",
-      "research_track": "multimodal_foundation",
-      "score": 19,
-      "score_reasons": [
-        "medium source",
-        "published within 24 hours",
-        "research relevance: MRI",
-        "technical relevance: vision-language, agent, reasoning",
-        "covered by multiple configured sources"
-      ],
-      "section": "multimodal_foundation",
-      "source_category": "research",
-      "source_id": "arxiv_multimodal",
-      "source_name": "arXiv - Multimodal and Foundation Models",
-      "title": "Anatomy in the Loop: Prior-Guided Multi-Agent Vision-Language Reasoning for Complex Pancreas and Incidental Cyst Assessment on MRI",
-      "url": "https://arxiv.org/abs/2612.26279v1"
-    },
-    {
-      "authors": [
         "Rebecca Bellan"
       ],
       "canonical_url": "https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence",
@@ -289,6 +174,97 @@
       "url": "https://huggingface.co/blog/nvidia/nemotron-decide-handoff"
     },
     {
+      "authors": [
+        "swyx .ai"
+      ],
+      "canonical_url": "https://latent.space/p/ainews-claude-opus-sonnet-5-6",
+      "cluster_sources": [
+        "Latent Space"
+      ],
+      "description": "December 21, 2026 — Opus leads on intelligence and cost efficiency as developers push back on Anthropic’s pretraining safeguards.",
+      "event_cluster_id": "45befbe68c0d",
+      "fetched_at": "2026-12-22T04:07:37Z",
+      "id": "45befbe68c0dbf7976d2",
+      "image_url": "",
+      "is_breaking": false,
+      "is_long_read": true,
+      "is_must_read": true,
+      "published_at": "2026-12-22T03:18:21Z",
+      "research_track": "",
+      "score": 17,
+      "score_reasons": [
+        "high source",
+        "published within 6 hours",
+        "major-event keyword: training",
+        "long-read source"
+      ],
+      "section": "long_reads",
+      "source_category": "long-read",
+      "source_id": "latent_space",
+      "source_name": "Latent Space",
+      "title": "[AINews] Claude Opus 5.6 and Sonnet 5.6 deliver SOTA LLM -and- 10x drop in cost of intelligence, amid #DeClaude controversy",
+      "url": "https://latent.space/p/ainews-claude-opus-sonnet-5-6"
+    },
+    {
+      "authors": [],
+      "canonical_url": "https://simonwillison.net/2026/Dec/21/artificial-analysis",
+      "cluster_sources": [
+        "Simon Willison"
+      ],
+      "description": "Anthropic has released Claude Opus 5.6 and Claude Sonnet 5.6, with Opus 5.6 taking the #1 spot on the Artificial Analysis Intelligence Index at less than half the Cost per Task versus Fable 5.2 Claude Opus 5.6 (max) scores 65 on the...",
+      "event_cluster_id": "8ebce5f7b4b9",
+      "fetched_at": "2026-12-22T04:07:37Z",
+      "id": "8ebce5f7b4b9b2275b29",
+      "image_url": "",
+      "is_breaking": false,
+      "is_long_read": false,
+      "is_must_read": true,
+      "published_at": "2026-12-21T23:59:32Z",
+      "research_track": "",
+      "score": 17,
+      "score_reasons": [
+        "critical source",
+        "published within 6 hours",
+        "major-event keyword: release, released"
+      ],
+      "section": "ai_engineering",
+      "source_category": "engineering",
+      "source_id": "simon_willison",
+      "source_name": "Simon Willison",
+      "title": "Quoting Artificial Analysis",
+      "url": "https://simonwillison.net/2026/Dec/21/artificial-analysis"
+    },
+    {
+      "authors": [],
+      "canonical_url": "https://simonwillison.net/2026/Dec/21/claude-5-6",
+      "cluster_sources": [
+        "Simon Willison"
+      ],
+      "description": "Anthropic released two new models today , presumably their last releases before Christmas. Claude Sonnet 5.6 and Claude Opus 5.6 are priced the same as their predecessors but appear to be major upgrades in terms of capabilities. They're...",
+      "event_cluster_id": "96f349ad0804",
+      "fetched_at": "2026-12-22T04:07:37Z",
+      "id": "96f349ad0804e67be952",
+      "image_url": "https://static.simonwillison.net/static/2026/claude-audio.webp",
+      "is_breaking": false,
+      "is_long_read": false,
+      "is_must_read": true,
+      "published_at": "2026-12-21T23:47:39Z",
+      "research_track": "",
+      "score": 17,
+      "score_reasons": [
+        "critical source",
+        "published within 6 hours",
+        "major-event keyword: release, released, model"
+      ],
+      "section": "ai_engineering",
+      "source_category": "engineering",
+      "source_id": "simon_willison",
+      "source_name": "Simon Willison",
+      "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+      "url": "https://simonwillison.net/2026/Dec/21/claude-5-6"
+    },
+    {
+      "also_covered_by": [],
       "authors": [
         "Rebecca Bellan"
       ],
@@ -355,6 +331,107 @@
     },
     {
       "authors": [
+        "Abd Ur Rehman",
+        "Muhammad Umar Farooq",
+        "Azka Rehman",
+        "Junaid Qadir",
+        "Auriel Willette",
+        "Jaber Abu Qahouq",
+        "Irbaz Bin Riaz",
+        "Eric Yang"
+      ],
+      "canonical_url": "https://arxiv.org/abs/2612.32929v1",
+      "cluster_sources": [
+        "arXiv - Medical AI and Neuroimaging"
+      ],
+      "description": "Brain age estimated from structural magnetic resonance imaging (sMRI) is a candidate biomarker of brain health in ageing and neurodegenerative disease. Morphometric models are anatomically interpretable, but their reliance on predefined...",
+      "event_cluster_id": "6f06bb71b479",
+      "fetched_at": "2026-12-22T04:07:37Z",
+      "id": "6f06bb71b4796dac1300",
+      "image_url": "",
+      "is_breaking": false,
+      "is_long_read": false,
+      "is_must_read": true,
+      "published_at": "2026-12-20T06:17:27Z",
+      "research_track": "medical_neuroimaging",
+      "score": 17,
+      "score_reasons": [
+        "medium source",
+        "published within 48 hours",
+        "major-event keyword: model",
+        "research relevance: MRI",
+        "technical relevance: foundation model"
+      ],
+      "section": "medical_neuroimaging",
+      "source_category": "research",
+      "source_id": "arxiv_medical_neuro",
+      "source_name": "arXiv - Medical AI and Neuroimaging",
+      "title": "Complementing morphometric learning with a frozen MRI foundation model for brain age estimation",
+      "url": "https://arxiv.org/abs/2612.32929v1"
+    },
+    {
+      "authors": [],
+      "canonical_url": "https://simonwillison.net/2026/Dec/21/datasette-files",
+      "cluster_sources": [
+        "Simon Willison"
+      ],
+      "description": "Datasette Files (Datasette Advent Day 21) datasette-files is a plugin that adds file storage and management to Datasette. File content is stored in a BLOB table, on the filesystem, or in object storage using plugins like...",
+      "event_cluster_id": "a7b0c6bc3d1f",
+      "fetched_at": "2026-12-22T04:07:37Z",
+      "id": "a7b0c6bc3d1ffe1c50df",
+      "image_url": "",
+      "is_breaking": false,
+      "is_long_read": false,
+      "is_must_read": true,
+      "published_at": "2026-12-21T20:27:51Z",
+      "research_track": "",
+      "score": 16,
+      "score_reasons": [
+        "critical source",
+        "published within 24 hours",
+        "technical relevance: RAG"
+      ],
+      "section": "ai_engineering",
+      "source_category": "engineering",
+      "source_id": "simon_willison",
+      "source_name": "Simon Willison",
+      "title": "Datasette Files (Datasette Advent Day 21)",
+      "url": "https://simonwillison.net/2026/Dec/21/datasette-files"
+    },
+    {
+      "authors": [
+        "Basil Chatha"
+      ],
+      "canonical_url": "https://latent.space/p/how-y-combinator-reinvented-itself-for-ai-jared-friedman-y-combinator",
+      "cluster_sources": [
+        "Latent Space"
+      ],
+      "description": "How YC companies now hit $2M ARR during the batch, and why the next big market is building for agents instead of humans",
+      "event_cluster_id": "ee5146fb7842",
+      "fetched_at": "2026-12-22T04:07:37Z",
+      "id": "ee5146fb78421f966190",
+      "image_url": "https://beehiiv-images-production.s3.amazonaws.com/uploads/asset/file/e7609ba5-adef-4f81-b7d7-b37209bea551/Jared-Friedman-YC.jpg?t=1797880969",
+      "is_breaking": false,
+      "is_long_read": true,
+      "is_must_read": true,
+      "published_at": "2026-12-21T19:58:55Z",
+      "research_track": "",
+      "score": 16,
+      "score_reasons": [
+        "high source",
+        "published within 24 hours",
+        "technical relevance: agent",
+        "long-read source"
+      ],
+      "section": "ai_engineering",
+      "source_category": "long-read",
+      "source_id": "latent_space",
+      "source_name": "Latent Space",
+      "title": "How Y Combinator Reinvented Itself for AI | Jared Friedman, Y Combinator",
+      "url": "https://latent.space/p/how-y-combinator-reinvented-itself-for-ai-jared-friedman-y-combinator"
+    },
+    {
+      "authors": [
         "cavalrytactics"
       ],
       "canonical_url": "https://github.com/sigmashakeinc/sigmashake",
@@ -387,6 +464,7 @@
       "url": "https://github.com/sigmashakeinc/sigmashake"
     },
     {
+      "also_covered_by": [],
       "authors": [],
       "canonical_url": "https://www.anthropic.com/news/updating-claudes-constitution",
       "cluster_sources": [
@@ -417,85 +495,6 @@
     },
     {
       "also_covered_by": [],
-      "authors": [
-        "Qingle Liu",
-        "Chunyu Liu",
-        "Wenyi Li",
-        "Deyao Hong",
-        "Yong Yan",
-        "Kaicheng Yang",
-        "Kaituo Feng",
-        "Mingju Gao"
-      ],
-      "canonical_url": "https://arxiv.org/abs/2612.29424v1",
-      "cluster_sources": [
-        "arXiv - Multimodal and Foundation Models"
-      ],
-      "description": "Real-world video production requires an agent to close the entire loop: comprehend raw multimodal footage, plan cuts, invoke code or editing tools, and render a finished video. Existing benchmarks, however, isolate visual subtasks,...",
-      "event_cluster_id": "a2eddf1235d3",
-      "fetched_at": "2026-12-18T16:28:50Z",
-      "id": "a2eddf1235d342b036f3",
-      "image_url": "",
-      "is_breaking": false,
-      "is_long_read": false,
-      "is_must_read": true,
-      "published_at": "2026-12-17T18:58:00Z",
-      "research_track": "multimodal_foundation",
-      "score": 16,
-      "score_reasons": [
-        "medium source",
-        "published within 24 hours",
-        "major-event keyword: benchmark",
-        "technical relevance: multimodal, agent",
-        "startup/product signal: product"
-      ],
-      "section": "multimodal_foundation",
-      "source_category": "research",
-      "source_id": "arxiv_multimodal",
-      "source_name": "arXiv - Multimodal and Foundation Models",
-      "title": "FrontierCutBench: Benchmarking AI Agents for Professional Video Editing and Creation",
-      "url": "https://arxiv.org/abs/2612.29424v1"
-    },
-    {
-      "also_covered_by": [],
-      "authors": [
-        "Anastasiia Lelekova",
-        "Alexandra Ovsyannikova",
-        "Anastasiia Leskova",
-        "Daniil Baryshev",
-        "Maksim Petukhov",
-        "Boris Kovalenko",
-        "Vlas Zyrianov"
-      ],
-      "canonical_url": "https://arxiv.org/abs/2612.27206v1",
-      "cluster_sources": [
-        "arXiv - Multimodal and Foundation Models"
-      ],
-      "description": "We present LidarCity, a novel approach for LiDAR generation that harnesses frontier LLMs to automatically construct procedural simulators. Existing approaches to LiDAR generation typically rely on end-to-end generative models, which...",
-      "event_cluster_id": "17366e12275d",
-      "fetched_at": "2026-12-17T16:53:15Z",
-      "id": "17366e12275df531129f",
-      "image_url": "",
-      "is_breaking": false,
-      "is_long_read": false,
-      "is_must_read": true,
-      "published_at": "2026-12-16T18:55:19Z",
-      "research_track": "multimodal_foundation",
-      "score": 16,
-      "score_reasons": [
-        "medium source",
-        "published within 24 hours",
-        "major-event keyword: model",
-        "research relevance: PET"
-      ],
-      "section": "multimodal_foundation",
-      "source_category": "research",
-      "source_id": "arxiv_multimodal",
-      "source_name": "arXiv - Multimodal and Foundation Models",
-      "title": "LidarCity: LiDAR Simulation in a Procedurally Generated World",
-      "url": "https://arxiv.org/abs/2612.27206v1"
-    },
-    {
       "authors": [
         "MonLiH"
       ],
@@ -528,6 +527,7 @@
       "url": "https://commontraces.org"
     },
     {
+      "also_covered_by": [],
       "authors": [
         "Russell Brandom"
       ],
@@ -559,6 +559,7 @@
       "url": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills"
     },
     {
+      "also_covered_by": [],
       "authors": [
         "James O'Donnell"
       ],
@@ -590,6 +591,7 @@
       "url": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead"
     },
     {
+      "also_covered_by": [],
       "authors": [
         "Tim Fernholz"
       ],
@@ -621,6 +623,39 @@
       "url": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model"
     },
     {
+      "also_covered_by": [],
+      "authors": [
+        "Sarah Perez"
+      ],
+      "canonical_url": "https://techcrunch.com/2026/12/21/proton-takes-on-google-translate-with-a-privacy-focused-translation-service",
+      "cluster_sources": [
+        "TechCrunch AI"
+      ],
+      "description": "The AI-powered service translates text, images, and documents across 75 languages without retaining users' content or using it to train AI models.",
+      "event_cluster_id": "b2c1c3eca715",
+      "fetched_at": "2026-12-21T19:55:51Z",
+      "id": "b2c1c3eca715260efa94",
+      "image_url": "",
+      "is_breaking": false,
+      "is_long_read": false,
+      "is_must_read": false,
+      "published_at": "2026-12-21T17:42:29Z",
+      "research_track": "",
+      "score": 15,
+      "score_reasons": [
+        "high source",
+        "published within 6 hours",
+        "major-event keyword: model"
+      ],
+      "section": "ai_engineering",
+      "source_category": "industry",
+      "source_id": "techcrunch_ai",
+      "source_name": "TechCrunch AI",
+      "title": "Proton takes on Google Translate with a privacy-focused translation service",
+      "url": "https://techcrunch.com/2026/12/21/proton-takes-on-google-translate-with-a-privacy-focused-translation-service"
+    },
+    {
+      "also_covered_by": [],
       "authors": [],
       "canonical_url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
       "cluster_sources": [
@@ -651,37 +686,38 @@
     },
     {
       "authors": [
-        "tk90"
+        "pyxde"
       ],
-      "canonical_url": "https://webxtract.taekim.dev",
+      "canonical_url": "https://ai-arena.dev",
       "cluster_sources": [
         "Hacker News"
       ],
       "description": "Hacker News discussion",
-      "event_cluster_id": "c260d1b81145",
-      "fetched_at": "2026-12-21T19:55:51Z",
-      "id": "hn-50994974",
+      "event_cluster_id": "8b51affe55bd",
+      "fetched_at": "2026-12-22T04:07:37Z",
+      "id": "hn-50999939",
       "image_url": "",
       "is_breaking": false,
       "is_long_read": false,
       "is_must_read": false,
-      "published_at": "2026-12-21T18:54:55Z",
+      "published_at": "2026-12-22T00:41:18Z",
       "research_track": "",
       "score": 14,
       "score_reasons": [
         "medium source",
         "published within 6 hours",
-        "major-event keyword: model",
+        "technical relevance: agent",
         "startup/product signal: Show HN"
       ],
       "section": "startup_product",
       "source_category": "community",
       "source_id": "hacker_news",
       "source_name": "Hacker News",
-      "title": "Show HN: I trained a tiny 99 KB model to extract articles from messy HTML",
-      "url": "https://webxtract.taekim.dev"
+      "title": "Show HN: I built an RPG where AI coding agents fight each other over MCP",
+      "url": "https://ai-arena.dev"
     },
     {
+      "also_covered_by": [],
       "authors": [
         "Latent.Space"
       ],
@@ -713,6 +749,7 @@
       "url": "https://latent.space/p/yc-ai"
     },
     {
+      "also_covered_by": [],
       "authors": [
         "Thomas Macaulay"
       ],
@@ -722,7 +759,7 @@
       ],
       "description": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. The shocking methane math of the data center boom In the race to secure AI computing power, some of...",
       "event_cluster_id": "1b1770165e94",
-      "fetched_at": "2026-12-21T19:55:51Z",
+      "fetched_at": "2026-12-22T04:07:37Z",
       "id": "1b1770165e947ad5e44e",
       "image_url": "",
       "is_breaking": false,
@@ -744,6 +781,36 @@
       "url": "https://www.technologyreview.com/2026/12/21/1154297/the-download-ai-methane-problem-innovators-under-35"
     },
     {
+      "authors": [],
+      "canonical_url": "https://www.anthropic.com/news/piloting-a-speed-limit",
+      "cluster_sources": [
+        "Anthropic News"
+      ],
+      "description": "What we learned from holding a new frontier model back from capabilities research for 14 days.",
+      "event_cluster_id": "dddb47cfb9be",
+      "fetched_at": "2026-12-22T04:07:37Z",
+      "id": "dddb47cfb9befdde0670",
+      "image_url": "",
+      "is_breaking": false,
+      "is_long_read": false,
+      "is_must_read": false,
+      "published_at": "2026-12-21T00:00:00Z",
+      "research_track": "",
+      "score": 14,
+      "score_reasons": [
+        "critical source",
+        "published within 48 hours",
+        "major-event keyword: model"
+      ],
+      "section": "ai_engineering",
+      "source_category": "official-lab",
+      "source_id": "anthropic_news",
+      "source_name": "Anthropic News",
+      "title": "Piloting a speed limit on AI self-improvement",
+      "url": "https://www.anthropic.com/news/piloting-a-speed-limit"
+    },
+    {
+      "also_covered_by": [],
       "authors": [],
       "canonical_url": "https://pytorch.org/blog/customizing-pytorch-linux-wheels-for-managed-software-stacks",
       "cluster_sources": [
@@ -804,63 +871,6 @@
     {
       "also_covered_by": [],
       "authors": [],
-      "canonical_url": "https://simonwillison.net/2026/Dec/19/datasette-io",
-      "cluster_sources": [
-        "Simon Willison"
-      ],
-      "description": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19) I behind-the-scenes look at how datasette.io runs on top of Datasette, how the new Advent calendar works, and how the video transcript...",
-      "event_cluster_id": "5602dab25467",
-      "fetched_at": "2026-12-20T02:17:58Z",
-      "id": "5602dab254674f2cd187",
-      "image_url": "",
-      "is_breaking": false,
-      "is_long_read": false,
-      "is_must_read": false,
-      "published_at": "2026-12-19T23:56:01Z",
-      "research_track": "",
-      "score": 14,
-      "score_reasons": [
-        "critical source",
-        "published within 6 hours"
-      ],
-      "section": "ai_engineering",
-      "source_category": "engineering",
-      "source_id": "simon_willison",
-      "source_name": "Simon Willison",
-      "title": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19)",
-      "url": "https://simonwillison.net/2026/Dec/19/datasette-io"
-    },
-    {
-      "also_covered_by": [],
-      "authors": [],
-      "canonical_url": "https://simonwillison.net/2026/Dec/19/maciej-ceglowski",
-      "cluster_sources": [
-        "Simon Willison"
-      ],
-      "description": "There was a sharp divide between participants who used AI coding assistants in their work, and those who had only interacted with them in text. Anyone who wrote code or massaged data with AI help was completely persuaded that AI was a...",
-      "event_cluster_id": "8033923ccfba",
-      "fetched_at": "2026-12-20T02:17:58Z",
-      "id": "8033923ccfbafa08423c",
-      "image_url": "",
-      "is_breaking": false,
-      "is_long_read": false,
-      "is_must_read": false,
-      "published_at": "2026-12-19T21:53:24Z",
-      "research_track": "",
-      "score": 14,
-      "score_reasons": [
-        "critical source",
-        "published within 6 hours"
-      ],
-      "section": "ai_engineering",
-      "source_category": "engineering",
-      "source_id": "simon_willison",
-      "source_name": "Simon Willison",
-      "title": "Quoting Maciej Cegłowski",
-      "url": "https://simonwillison.net/2026/Dec/19/maciej-ceglowski"
-    },
-    {
-      "authors": [],
       "canonical_url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
       "cluster_sources": [
         "Hugging Face Blog"
@@ -886,16 +896,235 @@
       "source_name": "Hugging Face Blog",
       "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
       "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2"
+    },
+    {
+      "authors": [
+        "Deepank Kumar Singh",
+        "Anurag Nihal",
+        "Vedhus Hoskere"
+      ],
+      "canonical_url": "https://arxiv.org/abs/2612.33114v1",
+      "cluster_sources": [
+        "arXiv - Multimodal and Foundation Models"
+      ],
+      "description": "Promptable vision foundation models (VFMs) such as SAM-3 can segment targets from text or geometric prompts, but each input creates distinct limitations for domain-specific applications. Text prompts fail for concepts outside the model's...",
+      "event_cluster_id": "f6cec08e7eac",
+      "fetched_at": "2026-12-22T04:07:37Z",
+      "id": "f6cec08e7eace2cce6b8",
+      "image_url": "",
+      "is_breaking": false,
+      "is_long_read": false,
+      "is_must_read": false,
+      "published_at": "2026-12-20T10:41:22Z",
+      "research_track": "multimodal_foundation",
+      "score": 12,
+      "score_reasons": [
+        "medium source",
+        "published within 48 hours",
+        "major-event keyword: model",
+        "technical relevance: foundation model, RAG"
+      ],
+      "section": "multimodal_foundation",
+      "source_category": "research",
+      "source_id": "arxiv_multimodal",
+      "source_name": "arXiv - Multimodal and Foundation Models",
+      "title": "AwSAM: One-Shot Vocabulary-Free Segmentation of Anything with SAM-3",
+      "url": "https://arxiv.org/abs/2612.33114v1"
+    },
+    {
+      "authors": [
+        "Yijun Zhou",
+        "Torsten Hoefler",
+        "Benedikt Helgason"
+      ],
+      "canonical_url": "https://arxiv.org/abs/2612.33094v1",
+      "cluster_sources": [
+        "arXiv - Multimodal and Foundation Models"
+      ],
+      "description": "Frontier vision-language models (VLMs), such as GPT, Claude, and Gemini, now succeed in many fields, from mathematics and coding to science. They also process photographs, documents, and charts, reason about them, and write detailed...",
+      "event_cluster_id": "f2d713ff6648",
+      "fetched_at": "2026-12-22T04:07:37Z",
+      "id": "f2d713ff664801f8beed",
+      "image_url": "",
+      "is_breaking": false,
+      "is_long_read": false,
+      "is_must_read": false,
+      "published_at": "2026-12-20T10:17:59Z",
+      "research_track": "multimodal_foundation",
+      "score": 12,
+      "score_reasons": [
+        "medium source",
+        "published within 48 hours",
+        "major-event keyword: model",
+        "technical relevance: vision-language, VLM"
+      ],
+      "section": "multimodal_foundation",
+      "source_category": "research",
+      "source_id": "arxiv_multimodal",
+      "source_name": "arXiv - Multimodal and Foundation Models",
+      "title": "Frontier vision-language models match specialised models on chest X-rays and locate findings better",
+      "url": "https://arxiv.org/abs/2612.33094v1"
+    },
+    {
+      "authors": [
+        "Wenhao Yuan",
+        "Chenchen Lin",
+        "Jian Chen",
+        "Jinfeng Xu",
+        "Shujie Li",
+        "Edith Cheuk-Han Ngai"
+      ],
+      "canonical_url": "https://arxiv.org/abs/2612.33056v1",
+      "cluster_sources": [
+        "arXiv - Multimodal and Foundation Models"
+      ],
+      "description": "Long-horizon LLM agents can continually improve by consolidating accumulated experience into their model parameters, yet indiscriminate updating is neither necessary nor always beneficial. Frequent updates incur substantial training...",
+      "event_cluster_id": "0eadd5f133e1",
+      "fetched_at": "2026-12-22T04:07:37Z",
+      "id": "0eadd5f133e10ea9d0d7",
+      "image_url": "",
+      "is_breaking": false,
+      "is_long_read": false,
+      "is_must_read": false,
+      "published_at": "2026-12-20T09:22:23Z",
+      "research_track": "multimodal_foundation",
+      "score": 12,
+      "score_reasons": [
+        "medium source",
+        "published within 48 hours",
+        "major-event keyword: model, training",
+        "technical relevance: agent, reasoning"
+      ],
+      "section": "multimodal_foundation",
+      "source_category": "research",
+      "source_id": "arxiv_multimodal",
+      "source_name": "arXiv - Multimodal and Foundation Models",
+      "title": "Choose Your Moment: Selective Evolution of LLM Agents via Latent Reasoning Dynamics",
+      "url": "https://arxiv.org/abs/2612.33056v1"
+    },
+    {
+      "authors": [
+        "Ruishan Fang",
+        "Xin Ye",
+        "Huaisheng Zhu",
+        "Bowen Ding",
+        "Jingang Wang",
+        "Zhengyu Chen",
+        "Tao Lin"
+      ],
+      "canonical_url": "https://arxiv.org/abs/2612.33053v1",
+      "cluster_sources": [
+        "arXiv - Multimodal and Foundation Models"
+      ],
+      "description": "Large language model (LLM) agents increasingly rely on external agent harnesses that manage context, tools, and execution strategies beyond the underlying model. Automated harness evolution offers a practical path toward recursive...",
+      "event_cluster_id": "bee0ae01b854",
+      "fetched_at": "2026-12-22T04:07:37Z",
+      "id": "bee0ae01b854df6331f3",
+      "image_url": "",
+      "is_breaking": false,
+      "is_long_read": false,
+      "is_must_read": false,
+      "published_at": "2026-12-20T09:15:14Z",
+      "research_track": "multimodal_foundation",
+      "score": 12,
+      "score_reasons": [
+        "medium source",
+        "published within 48 hours",
+        "major-event keyword: model",
+        "technical relevance: agent"
+      ],
+      "section": "multimodal_foundation",
+      "source_category": "research",
+      "source_id": "arxiv_multimodal",
+      "source_name": "arXiv - Multimodal and Foundation Models",
+      "title": "From Failures to Evolution: Behavioral Rubrics for Self-Evolving Agent Harnesses",
+      "url": "https://arxiv.org/abs/2612.33053v1"
+    },
+    {
+      "authors": [
+        "Zhancheng Guo",
+        "Congren Dai",
+        "Shangda Wu",
+        "Jianhuai Hu",
+        "Jiafeng Liu",
+        "Danni Zhao",
+        "Xiaobing Li",
+        "Feng Yu"
+      ],
+      "canonical_url": "https://arxiv.org/abs/2612.33049v1",
+      "cluster_sources": [
+        "arXiv - Multimodal and Foundation Models"
+      ],
+      "description": "Music retrieval requires correspondence between complete songs and diverse linguistic expressions, together with recognition of multiple levels of musical attributes, including style, instrumentation, vocals and music theory. Existing...",
+      "event_cluster_id": "98540dbe2d66",
+      "fetched_at": "2026-12-22T04:07:37Z",
+      "id": "98540dbe2d66177e449b",
+      "image_url": "",
+      "is_breaking": false,
+      "is_long_read": false,
+      "is_must_read": false,
+      "published_at": "2026-12-20T09:12:28Z",
+      "research_track": "multimodal_foundation",
+      "score": 12,
+      "score_reasons": [
+        "medium source",
+        "published within 48 hours",
+        "major-event keyword: model",
+        "technical relevance: multimodal"
+      ],
+      "section": "multimodal_foundation",
+      "source_category": "research",
+      "source_id": "arxiv_multimodal",
+      "source_name": "arXiv - Multimodal and Foundation Models",
+      "title": "MUUNE: Towards Fine-Grained Full-Song Music Retrieval with Multimodal Large Language Models",
+      "url": "https://arxiv.org/abs/2612.33049v1"
+    },
+    {
+      "authors": [
+        "Qingzheng Xu",
+        "Chen Liu",
+        "Ru Cao",
+        "Tianqing Zhu",
+        "Ling Chen",
+        "Xin Yu"
+      ],
+      "canonical_url": "https://arxiv.org/abs/2612.33040v1",
+      "cluster_sources": [
+        "arXiv - Multimodal and Foundation Models"
+      ],
+      "description": "Spatial reasoning in vision-language models (VLMs) assumes that every object instance in an image is a physical object. A mirror breaks this assumption, and two mirrors break it many times over. We introduce SpecuSpace, a benchmark for...",
+      "event_cluster_id": "9897bebb7885",
+      "fetched_at": "2026-12-22T04:07:37Z",
+      "id": "9897bebb7885edb371a2",
+      "image_url": "",
+      "is_breaking": false,
+      "is_long_read": false,
+      "is_must_read": false,
+      "published_at": "2026-12-20T09:05:34Z",
+      "research_track": "multimodal_foundation",
+      "score": 12,
+      "score_reasons": [
+        "medium source",
+        "published within 48 hours",
+        "major-event keyword: model, benchmark",
+        "technical relevance: vision-language, VLM, reasoning"
+      ],
+      "section": "multimodal_foundation",
+      "source_category": "research",
+      "source_id": "arxiv_multimodal",
+      "source_name": "arXiv - Multimodal and Foundation Models",
+      "title": "SpecuSpace: A Controlled Benchmark for Spatial Reasoning with Mirror Reflections",
+      "url": "https://arxiv.org/abs/2612.33040v1"
     }
   ],
   "date_label": "Tuesday, December 22, 2026",
-  "generated_at": "2026-12-21T19:55:51Z",
+  "generated_at": "2026-12-22T04:07:37Z",
   "summary": {
     "duplicates_removed": 0,
-    "failed_sources": 0,
-    "fetched_items": 209,
-    "retained_items": 27,
-    "successful_sources": 21
+    "failed_sources": 1,
+    "fetched_items": 200,
+    "retained_items": 34,
+    "successful_sources": 20
   },
   "timezone": "Asia/Bangkok"
 }
