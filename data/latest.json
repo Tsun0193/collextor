@@ -69,45 +69,71 @@
       "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models"
     },
     {
+      "authors": [
+        "swyx .ai"
+      ],
+      "canonical_url": "https://latent.space/p/ainews-agent-oversight",
+      "cluster_sources": [
+        "Latent Space"
+      ],
+      "description": "December 23, 2026 — How three labs supervise the agents helping build their next models.",
+      "event_cluster_id": "179e6b4e3609",
+      "fetched_at": "2026-12-24T11:52:25Z",
+      "id": "179e6b4e36091a02e021",
+      "image_url": "",
+      "is_breaking": true,
+      "is_long_read": true,
+      "is_must_read": true,
+      "published_at": "2026-12-24T08:09:05Z",
+      "research_track": "",
+      "score": 20,
+      "score_reasons": [
+        "high source",
+        "published within 6 hours",
+        "major-event keyword: model",
+        "technical relevance: agent",
+        "long-read source"
+      ],
+      "section": "ai_engineering",
+      "source_category": "long-read",
+      "source_id": "latent_space",
+      "source_name": "Latent Space",
+      "title": "[AINews] Agent Oversight at OpenAI (EIM-1), Anthropic and Thinking Machines",
+      "url": "https://latent.space/p/ainews-agent-oversight"
+    },
+    {
       "also_covered_by": [],
       "authors": [
-        "Bangwei Guo",
-        "Guoning Zhang",
-        "Yang Zhou",
-        "Difei Gu",
-        "Jiaojiao Han",
-        "Wujiang Xu",
-        "Leon Axel",
-        "Dimitris Metaxas"
+        "Tim Fernholz"
       ],
-      "canonical_url": "https://arxiv.org/abs/2612.36356v1",
+      "canonical_url": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system",
       "cluster_sources": [
-        "arXiv - Medical AI and Neuroimaging"
+        "TechCrunch AI"
       ],
-      "description": "Medical image analysis has long relied on specialist models developed for individual tasks. The emergence of increasingly capable general-purpose multimodal large language models (MLLMs), such as GPT-6.3 Astra, raises a fundamental...",
-      "event_cluster_id": "c949f1fe48bc",
-      "fetched_at": "2026-12-23T03:36:15Z",
-      "id": "c949f1fe48bccfc83637",
+      "description": "Earendil, the makers of the coding harness Pi, have raised $25 million in seed funding and launched Pi Roam, an open source agentic operating system.",
+      "event_cluster_id": "03c0ca85acbc",
+      "fetched_at": "2026-12-21T19:55:51Z",
+      "id": "03c0ca85acbc4827aca7",
       "image_url": "",
-      "is_breaking": false,
+      "is_breaking": true,
       "is_long_read": false,
       "is_must_read": true,
-      "published_at": "2026-12-22T06:09:38Z",
-      "research_track": "medical_neuroimaging",
-      "score": 19,
+      "published_at": "2026-12-21T17:00:00Z",
+      "research_track": "",
+      "score": 20,
       "score_reasons": [
-        "medium source",
-        "published within 24 hours",
-        "major-event keyword: model",
-        "research relevance: medical imaging, medical image",
-        "technical relevance: multimodal"
+        "high source",
+        "published within 6 hours",
+        "major-event keyword: launch, release, open source",
+        "technical relevance: agent",
+        "startup/product signal: seed, funding, raised"
       ],
-      "section": "medical_neuroimaging",
-      "source_category": "research",
-      "source_id": "arxiv_medical_neuro",
-      "source_name": "arXiv - Medical AI and Neuroimaging",
-      "title": "Does GPT-6.3 Astra End the Era of Task-Specific Models in Medical Imaging? An Empirical Study Across Multiple Tasks and Datasets",
-      "url": "https://arxiv.org/abs/2612.36356v1"
+      "section": "startup_product",
+      "source_category": "industry",
+      "source_id": "techcrunch_ai",
+      "source_name": "TechCrunch AI",
+      "title": "Earendil releases Pi Roam, an open source agentic operating system",
+      "url": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system"
     },
     {
       "also_covered_by": [],
@@ -344,6 +370,45 @@
     },
     {
       "authors": [
+        "Johannes Moll",
+        "Jean-Philippe Corbeil",
+        "Ruochen Li",
+        "Juampablo E. Heras Rivera",
+        "Jingsong Liu",
+        "Tristan Lemke",
+        "Lea Schumann",
+        "Lena Schmitzer"
+      ],
+      "canonical_url": "https://arxiv.org/abs/2612.39475v1",
+      "cluster_sources": [
+        "arXiv - Medical AI and Neuroimaging"
+      ],
+      "description": "Report generation now extends beyond chest X-ray to CT, MRI, ultrasound and histopathology. However, the automatic metrics used to evaluate these reports were mostly designed, trained and validated on chest X-ray reports, and their...",
+      "event_cluster_id": "0bc5b6bfc3e6",
+      "fetched_at": "2026-12-24T11:52:25Z",
+      "id": "0bc5b6bfc3e608f9579e",
+      "image_url": "",
+      "is_breaking": false,
+      "is_long_read": false,
+      "is_must_read": true,
+      "published_at": "2026-12-23T16:37:15Z",
+      "research_track": "medical_neuroimaging",
+      "score": 16,
+      "score_reasons": [
+        "medium source",
+        "published within 24 hours",
+        "research relevance: MRI",
+        "technical relevance: evaluation"
+      ],
+      "section": "medical_neuroimaging",
+      "source_category": "research",
+      "source_id": "arxiv_medical_neuro",
+      "source_name": "arXiv - Medical AI and Neuroimaging",
+      "title": "RadFACETS: A Multi-Modality Resource of Physician Ratings of Generated Reports for Validating Report Evaluation Metrics",
+      "url": "https://arxiv.org/abs/2612.39475v1"
+    },
+    {
+      "authors": [
         "Luca Barco",
         "Marco Galatola",
         "Andrea Bragagnolo",
@@ -483,6 +548,38 @@
     },
     {
       "authors": [
+        "whisper_of_moon"
+      ],
+      "canonical_url": "https://pydantic.dev/articles/ai-agent-quality-gates",
+      "cluster_sources": [
+        "Hacker News"
+      ],
+      "description": "Hacker News discussion",
+      "event_cluster_id": "3398b1f1a47f",
+      "fetched_at": "2026-12-24T11:52:25Z",
+      "id": "hn-51036190",
+      "image_url": "",
+      "is_breaking": false,
+      "is_long_read": false,
+      "is_must_read": false,
+      "published_at": "2026-12-24T11:35:18Z",
+      "research_track": "",
+      "score": 15,
+      "score_reasons": [
+        "medium source",
+        "published within 6 hours",
+        "major-event keyword: release",
+        "technical relevance: agent"
+      ],
+      "section": "ai_engineering",
+      "source_category": "community",
+      "source_id": "hacker_news",
+      "source_name": "Hacker News",
+      "title": "Quality gates for AI agents: block a release when evals fail",
+      "url": "https://pydantic.dev/articles/ai-agent-quality-gates"
+    },
+    {
+      "authors": [
         "gmays"
       ],
       "canonical_url": "https://fireworks.ai/blog/flex-spot-generally-available",
@@ -514,6 +611,7 @@
       "url": "https://fireworks.ai/blog/flex-spot-generally-available"
     },
     {
+      "also_covered_by": [],
       "authors": [
         "Amanda Silberling"
       ],
@@ -705,38 +803,7 @@
       "url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls"
     },
     {
-      "authors": [
-        "fatepartner"
-      ],
-      "canonical_url": "https://github.com/liu17513567-blip/bazi-solar-term-mcp",
-      "cluster_sources": [
-        "Hacker News"
-      ],
-      "description": "Hacker News discussion",
-      "event_cluster_id": "dfca3b48fb1b",
-      "fetched_at": "2026-12-24T03:39:55Z",
-      "id": "hn-51032754",
-      "image_url": "",
-      "is_breaking": false,
-      "is_long_read": false,
-      "is_must_read": false,
-      "published_at": "2026-12-24T03:31:02Z",
-      "research_track": "",
-      "score": 14,
-      "score_reasons": [
-        "medium source",
-        "published within 6 hours",
-        "major-event keyword: model, benchmark",
-        "startup/product signal: Show HN"
-      ],
-      "section": "startup_product",
-      "source_category": "community",
-      "source_id": "hacker_news",
-      "source_name": "Hacker News",
-      "title": "Show HN: 6-Model 100-Case Solar-Term Benchmark and <2ms Zero-Auth BaZi MCP (MIT)",
-      "url": "https://github.com/liu17513567-blip/bazi-solar-term-mcp"
-    },
-    {
+      "also_covered_by": [],
       "authors": [],
       "canonical_url": "https://simonwillison.net/2026/Dec/23/datasette-edit",
       "cluster_sources": [
@@ -766,22 +833,132 @@
     },
     {
       "authors": [
-        "Alejandro Flores Sepúlveda",
-        "Jean-Louis Reymond"
+        "Weijie Lyu",
+        "Dingyi Dai",
+        "Ming-Hsuan Yang"
       ],
-      "canonical_url": "https://arxiv.org/abs/2612.38860v1",
+      "canonical_url": "https://arxiv.org/abs/2612.39769v1",
       "cluster_sources": [
         "arXiv - Multimodal and Foundation Models"
       ],
-      "description": "Language-model systems for chemical synthesis planning typically wrap base models inside specialized chemistry harnesses built around search trees, reaction-template libraries, route retrieval databases and custom repair loops. Under the...",
-      "event_cluster_id": "48cc02e9635e",
-      "fetched_at": "2026-12-24T03:39:55Z",
-      "id": "48cc02e9635eab392146",
+      "description": "Classic psychology experiments are increasingly used to study language-model agents, but agents may already know them from their training data. The usual fix disguises the experiment as a new task, but the agent is still given this task...",
+      "event_cluster_id": "4608e266a540",
+      "fetched_at": "2026-12-24T11:52:25Z",
+      "id": "4608e266a540b5bb5283",
       "image_url": "",
       "is_breaking": false,
       "is_long_read": false,
       "is_must_read": false,
-      "published_at": "2026-12-23T11:18:34Z",
+      "published_at": "2026-12-23T18:59:57Z",
+      "research_track": "multimodal_foundation",
+      "score": 14,
+      "score_reasons": [
+        "medium source",
+        "published within 24 hours",
+        "major-event keyword: model, training",
+        "technical relevance: agent"
+      ],
+      "section": "multimodal_foundation",
+      "source_category": "research",
+      "source_id": "arxiv_multimodal",
+      "source_name": "arXiv - Multimodal and Foundation Models",
+      "title": "Busy Agents Act Like Humans: Embedding Psychology Experiments in Ordinary Work",
+      "url": "https://arxiv.org/abs/2612.39769v1"
+    },
+    {
+      "authors": [
+        "Yuxuan Zhang",
+        "Yiwen Xie",
+        "Haoxiang Cao",
+        "Shaoyong Li",
+        "Hao Zhang",
+        "Dingjie Song",
+        "Junwen Miao",
+        "Tianlin Qu"
+      ],
+      "canonical_url": "https://arxiv.org/abs/2612.39766v1",
+      "cluster_sources": [
+        "arXiv - Multimodal and Foundation Models"
+      ],
+      "description": "Can AI agents rebuild a website simply by interacting with it? We introduce WebsiteBench, a benchmark of 70 full-stack websites built and reviewed by experts. In each task, an agent has 16 hours to explore a reference website through a...",
+      "event_cluster_id": "4d044ecda83d",
+      "fetched_at": "2026-12-24T11:52:25Z",
+      "id": "4d044ecda83ddfc45087",
+      "image_url": "",
+      "is_breaking": false,
+      "is_long_read": false,
+      "is_must_read": false,
+      "published_at": "2026-12-23T18:59:41Z",
+      "research_track": "multimodal_foundation",
+      "score": 14,
+      "score_reasons": [
+        "medium source",
+        "published within 24 hours",
+        "major-event keyword: benchmark",
+        "technical relevance: agent"
+      ],
+      "section": "multimodal_foundation",
+      "source_category": "research",
+      "source_id": "arxiv_multimodal",
+      "source_name": "arXiv - Multimodal and Foundation Models",
+      "title": "WebsiteBench: Can AI Agents Rebuild Websites Through Browser Exploration?",
+      "url": "https://arxiv.org/abs/2612.39766v1"
+    },
+    {
+      "authors": [
+        "Jihyuk Byun",
+        "Jungmyung Wi",
+        "Geewook Kim"
+      ],
+      "canonical_url": "https://arxiv.org/abs/2612.39754v1",
+      "cluster_sources": [
+        "arXiv - Multimodal and Foundation Models"
+      ],
+      "description": "Web agents now book, buy, and post for users on real websites, but doing everything a user asks can harm other people. Booking five restaurants for a user who will visit only one leaves four tables empty, while just refusing the request...",
+      "event_cluster_id": "06f0008ab193",
+      "fetched_at": "2026-12-24T11:52:25Z",
+      "id": "06f0008ab193ec6ecfed",
+      "image_url": "",
+      "is_breaking": false,
+      "is_long_read": false,
+      "is_must_read": false,
+      "published_at": "2026-12-23T18:58:02Z",
+      "research_track": "multimodal_foundation",
+      "score": 14,
+      "score_reasons": [
+        "medium source",
+        "published within 24 hours",
+        "major-event keyword: benchmark",
+        "technical relevance: agent"
+      ],
+      "section": "multimodal_foundation",
+      "source_category": "research",
+      "source_id": "arxiv_multimodal",
+      "source_name": "arXiv - Multimodal and Foundation Models",
+      "title": "Helpful to the User, Harmless to Others? A Live-Service Benchmark for Helpful and Harmless Web Agents When the Two Conflict",
+      "url": "https://arxiv.org/abs/2612.39754v1"
+    },
+    {
+      "authors": [
+        "Shang Li",
+        "Muheng Li",
+        "Mohan Jiang",
+        "Dequan Wang",
+        "Wenlong Mou"
+      ],
+      "canonical_url": "https://arxiv.org/abs/2612.39749v1",
+      "cluster_sources": [
+        "arXiv - Multimodal and Foundation Models"
+      ],
+      "description": "We asked two teams of AI agents to tighten the ground-state energy bound for the 76-orbital model of nitrogenase's iron-molybdenum cofactor (FeMoCo). Although the exact energy is unknown, each trial wavefunction gives a verifiable upper...",
+      "event_cluster_id": "d2cf893812f6",
+      "fetched_at": "2026-12-24T11:52:25Z",
+      "id": "d2cf893812f6d712b574",
+      "image_url": "",
+      "is_breaking": false,
+      "is_long_read": false,
+      "is_must_read": false,
+      "published_at": "2026-12-23T18:56:11Z",
       "research_track": "multimodal_foundation",
       "score": 14,
       "score_reasons": [
@@ -794,111 +971,43 @@
       "source_category": "research",
       "source_id": "arxiv_multimodal",
       "source_name": "arXiv - Multimodal and Foundation Models",
-      "title": "The Bitter Lesson in Retrosynthesis: Minimal Agent Shells vs. Specialized LLM Harnesses",
-      "url": "https://arxiv.org/abs/2612.38860v1"
+      "title": "New Record Variational Energy Certificate for FeMoCo via an AI-Discovered Orbital Basis",
+      "url": "https://arxiv.org/abs/2612.39749v1"
     },
     {
       "authors": [
-        "Ting Liu"
+        "Johannes Hertrich",
+        "Erich Kobler",
+        "Lisa Krimbacher",
+        "Sebastian Neumayer"
       ],
-      "canonical_url": "https://arxiv.org/abs/2612.38845v1",
+      "canonical_url": "https://arxiv.org/abs/2612.39524v1",
       "cluster_sources": [
-        "arXiv - Multimodal and Foundation Models"
+        "arXiv - Medical AI and Neuroimaging"
       ],
-      "description": "Activation sparsity speeds up language decoding only when zero inputs are omitted from arithmetic and memory traffic while preserving model quality. SymbolicLight V1 (arXiv:2605.21333) trained at high sparsity but ran slower on dense...",
-      "event_cluster_id": "c1ce404d2be0",
-      "fetched_at": "2026-12-24T03:39:55Z",
-      "id": "c1ce404d2be0f74142b5",
+      "description": "Recent reconstruction foundation models such as RAM solve many inverse problems with one feed-forward network, but their objective is implicit and tied to the training operators. Explicit learned regularizers work with any forward model...",
+      "event_cluster_id": "cbabe862fc70",
+      "fetched_at": "2026-12-24T11:52:25Z",
+      "id": "cbabe862fc70a3a0a19d",
       "image_url": "",
       "is_breaking": false,
       "is_long_read": false,
       "is_must_read": false,
-      "published_at": "2026-12-23T11:10:40Z",
-      "research_track": "multimodal_foundation",
+      "published_at": "2026-12-23T17:07:48Z",
+      "research_track": "medical_neuroimaging",
       "score": 14,
       "score_reasons": [
         "medium source",
         "published within 24 hours",
-        "major-event keyword: model",
-        "technical relevance: serving"
+        "major-event keyword: model, training",
+        "technical relevance: foundation model"
       ],
-      "section": "multimodal_foundation",
+      "section": "medical_neuroimaging",
       "source_category": "research",
-      "source_id": "arxiv_multimodal",
-      "source_name": "arXiv - Multimodal and Foundation Models",
-      "title": "SymbolicLight V3: Native Activation-Sparse Dual-Path Language Modeling, Gaussian Sparsity Fixed Points, and Cross-Tier Hardware Execution",
-      "url": "https://arxiv.org/abs/2612.38845v1"
-    },
-    {
-      "authors": [
-        "Linyi Li",
-        "Zhenyuan Chen",
-        "Zitang Wang",
-        "Ming-Ming Cheng",
-        "Xiang Li"
-      ],
-      "canonical_url": "https://arxiv.org/abs/2612.38821v1",
-      "cluster_sources": [
-        "arXiv - Multimodal and Foundation Models"
-      ],
-      "description": "Questions in screenshots, documents, and examination pages require multimodal large language models (MLLMs) to read visual text, locate evidence, and reason over shared visual content. We introduce Raster-200k, a Chinese-English...",
-      "event_cluster_id": "6e7d3b0daff4",
-      "fetched_at": "2026-12-24T03:39:55Z",
-      "id": "6e7d3b0daff4ceddd8fd",
-      "image_url": "",
-      "is_breaking": false,
-      "is_long_read": false,
-      "is_must_read": false,
-      "published_at": "2026-12-23T10:54:53Z",
-      "research_track": "multimodal_foundation",
-      "score": 14,
-      "score_reasons": [
-        "medium source",
-        "published within 24 hours",
-        "major-event keyword: model",
-        "technical relevance: multimodal"
-      ],
-      "section": "multimodal_foundation",
-      "source_category": "research",
-      "source_id": "arxiv_multimodal",
-      "source_name": "arXiv - Multimodal and Foundation Models",
-      "title": "Raster-200k: Exposing and Bridging the Modality Gap in Visually-Rendered Question Answering",
-      "url": "https://arxiv.org/abs/2612.38821v1"
-    },
-    {
-      "authors": [
-        "Sriram Sundararajan",
-        "Anuj Nitin Bharambe",
-        "Sreerama Vyshnavi",
-        "Chakkarapani Vijayakumar"
-      ],
-      "canonical_url": "https://arxiv.org/abs/2612.38804v1",
-      "cluster_sources": [
-        "arXiv - Multimodal and Foundation Models"
-      ],
-      "description": "An agent powered by a large language model (LLM) can stay within its permissions and still pursue the wrong objective. Tool rules determine what the agent may do; the users goal determines which actions belong in the task. We call a...",
-      "event_cluster_id": "8b3707f3d0c4",
-      "fetched_at": "2026-12-24T03:39:55Z",
-      "id": "8b3707f3d0c4c38c37fe",
-      "image_url": "",
-      "is_breaking": false,
-      "is_long_read": false,
-      "is_must_read": false,
-      "published_at": "2026-12-23T10:42:58Z",
-      "research_track": "multimodal_foundation",
-      "score": 14,
-      "score_reasons": [
-        "medium source",
-        "published within 24 hours",
-        "major-event keyword: model",
-        "technical relevance: agent"
-      ],
-      "section": "multimodal_foundation",
-      "source_category": "research",
-      "source_id": "arxiv_multimodal",
-      "source_name": "arXiv - Multimodal and Foundation Models",
-      "title": "Agentic Sentinel: A Digital Immunity Framework for Detecting and Correcting Intent Drift in LLM Agents",
-      "url": "https://arxiv.org/abs/2612.38804v1"
+      "source_id": "arxiv_medical_neuro",
+      "source_name": "arXiv - Medical AI and Neuroimaging",
+      "title": "Variational Imaging with Total Deep Variation: A Foundational Regularizer for Inverse Problems",
+      "url": "https://arxiv.org/abs/2612.39524v1"
     },
     {
       "also_covered_by": [],
@@ -962,6 +1071,7 @@
       "url": "https://simonwillison.net/2026/Dec/22/opentelemetry-traces"
     },
     {
+      "also_covered_by": [],
       "authors": [
         "Saurav Dosi",
         "Wanbin Tan",
@@ -997,6 +1107,7 @@
       "url": "https://arxiv.org/abs/2612.38638v1"
     },
     {
+      "also_covered_by": [],
       "authors": [
         "Do-Gyeom Kim",
         "Sung Hoon Jung"
@@ -1066,6 +1177,36 @@
       "url": "https://arxiv.org/abs/2612.37076v1"
     },
     {
+      "authors": [
+        "Lee Vinsel"
+      ],
+      "canonical_url": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock",
+      "cluster_sources": [
+        "MIT Technology Review - Artificial Intelligence"
+      ],
+      "description": "Last August, Louis Hyman, a professor of history at Johns Hopkins University, was at the beach in Ocean City, Maryland, playing with his son. While Hyman rested and enjoyed some quality time, Anthropic’s AI software Claude was toiling...",
+      "event_cluster_id": "85040f7b2560",
+      "fetched_at": "2026-12-24T11:52:25Z",
+      "id": "85040f7b25602da6b9ac",
+      "image_url": "",
+      "is_breaking": false,
+      "is_long_read": true,
+      "is_must_read": false,
+      "published_at": "2026-12-24T10:00:00Z",
+      "research_track": "",
+      "score": 12,
+      "score_reasons": [
+        "high source",
+        "published within 6 hours"
+      ],
+      "section": "long_reads",
+      "source_category": "analysis",
+      "source_id": "mit_tr_ai",
+      "source_name": "MIT Technology Review - Artificial Intelligence",
+      "title": "AI is giving people an extreme case of future shock",
+      "url": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock"
+    },
+    {
       "also_covered_by": [],
       "authors": [
         "Thomas Macaulay"
@@ -1129,37 +1270,6 @@
     },
     {
       "also_covered_by": [],
-      "authors": [
-        "Daniel Grushkin"
-      ],
-      "canonical_url": "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered",
-      "cluster_sources": [
-        "MIT Technology Review - Artificial Intelligence"
-      ],
-      "description": "The first robot designed to perform scientific research all on its own was called Adam. Not exactly an android with a fig leaf, it had three mechanical arms, a centrifuge, and an AI brain loaded with scientific facts. Back in the...",
-      "event_cluster_id": "4caad70aeebe",
-      "fetched_at": "2026-12-22T11:59:25Z",
-      "id": "4caad70aeebeb5e081c0",
-      "image_url": "",
-      "is_breaking": false,
-      "is_long_read": true,
-      "is_must_read": false,
-      "published_at": "2026-12-22T10:00:00Z",
-      "research_track": "",
-      "score": 12,
-      "score_reasons": [
-        "high source",
-        "published within 6 hours"
-      ],
-      "section": "long_reads",
-      "source_category": "analysis",
-      "source_id": "mit_tr_ai",
-      "source_name": "MIT Technology Review - Artificial Intelligence",
-      "title": "AI in science: 5 existential questions, answered",
-      "url": "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered"
-    },
-    {
-      "also_covered_by": [],
       "authors": [],
       "canonical_url": "https://research.google/blog/transforming-raw-nmr-spectra-into-precise-molecular-structures",
       "cluster_sources": [
@@ -1189,12 +1299,12 @@
     }
   ],
   "date_label": "Thursday, December 24, 2026",
-  "generated_at": "2026-12-24T03:39:55Z",
+  "generated_at": "2026-12-24T11:52:25Z",
   "summary": {
-    "duplicates_removed": 1,
+    "duplicates_removed": 0,
     "failed_sources": 1,
-    "fetched_items": 208,
-    "retained_items": 36,
+    "fetched_items": 205,
+    "retained_items": 39,
     "successful_sources": 20
   },
   "timezone": "Asia/Bangkok"
