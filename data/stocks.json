@@ -1,9 +1,9 @@
 {
   "analysis": {
     "bullets": [
-      "Chip names look firmer: the configured chip basket averages +6.22%, with ASML at +1.20% and NVDA at +10.74%.",
+      "Chip names look firmer: the configured chip basket averages +8.29%, with ASML at +2.67% and NVDA at +14.22%.",
       "AI platform stocks are split: 4 up and 0 down across the tracked cloud/lab names.",
-      "Largest tracked moves: NVDA +10.74%, AVGO +9.63%, AMZN +8.42%."
+      "Largest tracked moves: NVDA +14.22%, AVGO +10.80%, ARM +9.84%."
     ],
     "disclaimer": "Delayed public market data and rule-based context only. Not investment advice.",
     "headline": "AI market tape is broadly bid",
@@ -19,13 +19,13 @@
         "url": "https://huggingface.co/blog/nvidia/nemotron-decide-handoff"
       },
       {
-        "source_name": "Latent Space",
-        "title": "🔬 A GPU for Biology — Adrian Veres & Sam Sinai, Dyno Therapeutics",
-        "url": "https://latent.space/p/dyno"
+        "source_name": "Anthropic News",
+        "title": "Updating Claude’s constitution We’ve updated Claude’s constitution, which describes the character and behavior we’re aiming for in training Claude.",
+        "url": "https://www.anthropic.com/news/updating-claudes-constitution"
       }
     ]
   },
-  "generated_at": "2026-12-23T17:32:40Z",
+  "generated_at": "2026-12-24T03:41:15Z",
   "source": {
     "name": "Yahoo Finance",
     "note": "Delayed public market quotes from Yahoo Finance chart data. No API key or account is required.",
@@ -34,153 +34,153 @@
   "symbols": [
     {
       "category": "chips",
-      "change": 13.246,
-      "change_percent": 10.74,
+      "change": 17.53,
+      "change_percent": 14.22,
       "currency": "USD",
       "date": "2026-12-23",
-      "high": 136.73,
+      "high": 141.15,
       "low": 133.607,
       "name": "NVIDIA",
-      "price": 136.526,
+      "price": 140.81,
       "symbol": "NVDA",
-      "time": "2026-12-23T17:32:39Z",
+      "time": "2026-12-23T21:00:00Z",
       "url": "https://finance.yahoo.com/quote/NVDA",
-      "volume": 83645189
+      "volume": 196558036
     },
     {
       "category": "chips",
-      "change": 20.005,
-      "change_percent": 4.4,
+      "change": 33.17,
+      "change_percent": 7.3,
       "currency": "USD",
       "date": "2026-12-23",
-      "high": 480.0,
+      "high": 490.21,
       "low": 467.397,
       "name": "AMD",
-      "price": 474.455,
+      "price": 487.62,
       "symbol": "AMD",
-      "time": "2026-12-23T17:32:39Z",
+      "time": "2026-12-23T21:00:01Z",
       "url": "https://finance.yahoo.com/quote/AMD",
-      "volume": 6827895
+      "volume": 15608814
     },
     {
       "category": "chips",
-      "change": 11.119,
-      "change_percent": 3.34,
+      "change": 16.45,
+      "change_percent": 4.93,
       "currency": "USD",
       "date": "2026-12-23",
-      "high": 346.136,
+      "high": 350.345,
       "low": 338.97,
       "name": "TSMC",
-      "price": 344.519,
+      "price": 349.85,
       "symbol": "TSM",
-      "time": "2026-12-23T17:32:38Z",
+      "time": "2026-12-23T21:00:02Z",
       "url": "https://finance.yahoo.com/quote/TSM",
-      "volume": 3772506
+      "volume": 8077896
     },
     {
       "category": "chips",
-      "change": 15.91,
-      "change_percent": 1.2,
+      "change": 35.55,
+      "change_percent": 2.67,
       "currency": "USD",
       "date": "2026-12-23",
-      "high": 1352.5,
+      "high": 1368.69,
       "low": 1333.73,
       "name": "ASML",
-      "price": 1345.37,
+      "price": 1365.01,
       "symbol": "ASML",
-      "time": "2026-12-23T17:32:39Z",
+      "time": "2026-12-23T21:00:01Z",
       "url": "https://finance.yahoo.com/quote/ASML",
-      "volume": 471476
+      "volume": 1059264
     },
     {
       "category": "chips",
-      "change": 34.72,
-      "change_percent": 9.63,
+      "change": 38.97,
+      "change_percent": 10.8,
       "currency": "USD",
       "date": "2026-12-23",
-      "high": 398.02,
+      "high": 400.68,
       "low": 384.0,
       "name": "Broadcom",
-      "price": 395.4,
+      "price": 399.65,
       "symbol": "AVGO",
-      "time": "2026-12-23T17:32:39Z",
+      "time": "2026-12-23T21:00:01Z",
       "url": "https://finance.yahoo.com/quote/AVGO",
-      "volume": 8085640
+      "volume": 18022823
     },
     {
       "category": "hyperscaler",
-      "change": 35.06,
-      "change_percent": 8.3,
+      "change": 37.92,
+      "change_percent": 8.98,
       "currency": "USD",
       "date": "2026-12-23",
       "high": 460.32,
       "low": 454.6,
       "name": "Microsoft",
-      "price": 457.35,
+      "price": 460.21,
       "symbol": "MSFT",
-      "time": "2026-12-23T17:32:38Z",
+      "time": "2026-12-23T21:00:01Z",
       "url": "https://finance.yahoo.com/quote/MSFT",
-      "volume": 4508939
+      "volume": 12419035
     },
     {
       "category": "lab",
-      "change": 22.125,
-      "change_percent": 8.32,
+      "change": 23.42,
+      "change_percent": 8.8,
       "currency": "USD",
       "date": "2026-12-23",
       "high": 290.25,
       "low": 286.89,
       "name": "Alphabet",
-      "price": 288.125,
+      "price": 289.42,
       "symbol": "GOOGL",
-      "time": "2026-12-23T17:32:38Z",
+      "time": "2026-12-23T21:00:00Z",
       "url": "https://finance.yahoo.com/quote/GOOGL",
-      "volume": 6985596
+      "volume": 17970158
     },
     {
       "category": "lab",
-      "change": 52.86,
-      "change_percent": 7.8,
+      "change": 52.31,
+      "change_percent": 7.72,
       "currency": "USD",
       "date": "2026-12-23",
       "high": 736.98,
       "low": 722.78,
       "name": "Meta",
-      "price": 730.77,
+      "price": 730.22,
       "symbol": "META",
-      "time": "2026-12-23T17:32:37Z",
+      "time": "2026-12-23T21:00:01Z",
       "url": "https://finance.yahoo.com/quote/META",
-      "volume": 4073707
+      "volume": 8088818
     },
     {
       "category": "cloud",
-      "change": 21.085,
-      "change_percent": 8.42,
+      "change": 22.95,
+      "change_percent": 9.17,
       "currency": "USD",
       "date": "2026-12-23",
-      "high": 273.2,
+      "high": 273.3,
       "low": 270.01,
       "name": "Amazon",
-      "price": 271.375,
+      "price": 273.24,
       "symbol": "AMZN",
-      "time": "2026-12-23T17:32:39Z",
+      "time": "2026-12-23T21:00:01Z",
       "url": "https://finance.yahoo.com/quote/AMZN",
-      "volume": 9016743
+      "volume": 22760861
     },
     {
       "category": "chips",
-      "change": 13.665,
-      "change_percent": 8.0,
+      "change": 16.81,
+      "change_percent": 9.84,
       "currency": "USD",
       "date": "2026-12-23",
       "high": 188.36,
       "low": 183.02,
       "name": "Arm",
-      "price": 184.455,
+      "price": 187.6,
       "symbol": "ARM",
-      "time": "2026-12-23T17:32:36Z",
+      "time": "2026-12-23T21:00:01Z",
       "url": "https://finance.yahoo.com/quote/ARM",
-      "volume": 1880109
+      "volume": 3680167
     }
   ]
 }
