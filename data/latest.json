@@ -36,159 +36,6 @@
     {
       "also_covered_by": [],
       "authors": [
-        "Pedro R. A. S. Bassi",
-        "Szymon Płotka",
-        "Wenxuan Li",
-        "Fabian Ozga",
-        "Ignacy Kolton",
-        "Timing Yang",
-        "Feng Wang",
-        "Arkadiusz Sitek"
-      ],
-      "canonical_url": "https://arxiv.org/abs/2612.41372v1",
-      "cluster_sources": [
-        "arXiv - Medical AI and Neuroimaging"
-      ],
-      "description": "Vision-language models (VLMs) for medical imaging are predominantly trained to match images with radiology reports using contrastive learning. However, this objective encourages coarse image-text alignment, while diseases may occupy only...",
-      "event_cluster_id": "cc9c2a56bfc4",
-      "fetched_at": "2026-12-25T17:22:03Z",
-      "id": "cc9c2a56bfc45dc478c4",
-      "image_url": "",
-      "is_breaking": false,
-      "is_long_read": false,
-      "is_must_read": true,
-      "published_at": "2026-12-24T18:23:35Z",
-      "research_track": "medical_neuroimaging",
-      "score": 19,
-      "score_reasons": [
-        "medium source",
-        "published within 24 hours",
-        "major-event keyword: model",
-        "research relevance: medical imaging",
-        "technical relevance: vision-language, VLM, RAG"
-      ],
-      "section": "medical_neuroimaging",
-      "source_category": "research",
-      "source_id": "arxiv_medical_neuro",
-      "source_name": "arXiv - Medical AI and Neuroimaging",
-      "title": "Disease Foundation",
-      "url": "https://arxiv.org/abs/2612.41372v1"
-    },
-    {
-      "also_covered_by": [],
-      "authors": [
-        "Tyler Morris",
-        "Carter Whitworth",
-        "Jennifer Martindale-Adams",
-        "Linda O. Nichols",
-        "Sharon Bowland",
-        "Yunhe Feng",
-        "Xiaopeng Zhao",
-        "Wenjun Zhou"
-      ],
-      "canonical_url": "https://arxiv.org/abs/2612.41344v1",
-      "cluster_sources": [
-        "arXiv - Medical AI and Neuroimaging"
-      ],
-      "description": "Informal caregivers of persons with Alzheimer's disease and related dementias often need timely, practical, and emotionally supportive guidance, yet existing large language model (LLM) evaluations for healthcare primarily emphasize...",
-      "event_cluster_id": "0cae4bb48c81",
-      "fetched_at": "2026-12-25T17:22:03Z",
-      "id": "0cae4bb48c81a4fb940c",
-      "image_url": "",
-      "is_breaking": false,
-      "is_long_read": false,
-      "is_must_read": true,
-      "published_at": "2026-12-24T18:00:43Z",
-      "research_track": "medical_neuroimaging",
-      "score": 19,
-      "score_reasons": [
-        "medium source",
-        "published within 24 hours",
-        "major-event keyword: model",
-        "research relevance: Alzheimer, Alzheimer's disease, dementia",
-        "technical relevance: evaluation"
-      ],
-      "section": "medical_neuroimaging",
-      "source_category": "research",
-      "source_id": "arxiv_medical_neuro",
-      "source_name": "arXiv - Medical AI and Neuroimaging",
-      "title": "DemenCare: Caregiver-Centric Metrics and Pilot Evaluation for Informal Dementia Caregiver Support",
-      "url": "https://arxiv.org/abs/2612.41344v1"
-    },
-    {
-      "also_covered_by": [],
-      "authors": [
-        "Elodie Germani",
-        "Fatima Zeineddine",
-        "Charbel Mourad",
-        "Shadi Albarqounia"
-      ],
-      "canonical_url": "https://arxiv.org/abs/2612.40841v1",
-      "cluster_sources": [
-        "arXiv - Medical AI and Neuroimaging"
-      ],
-      "description": "Foundation Models are increasingly used in medical imaging, yet their behavior under severe domain heterogeneity remains poorly understood. We study pretrained image encoders as feature extractors for mammography classification across...",
-      "event_cluster_id": "de888e274a9f",
-      "fetched_at": "2026-12-25T11:44:35Z",
-      "id": "de888e274a9f109a30ab",
-      "image_url": "",
-      "is_breaking": false,
-      "is_long_read": false,
-      "is_must_read": true,
-      "published_at": "2026-12-24T11:50:07Z",
-      "research_track": "medical_neuroimaging",
-      "score": 19,
-      "score_reasons": [
-        "medium source",
-        "published within 24 hours",
-        "major-event keyword: model",
-        "research relevance: medical imaging",
-        "technical relevance: foundation model"
-      ],
-      "section": "medical_neuroimaging",
-      "source_category": "research",
-      "source_id": "arxiv_medical_neuro",
-      "source_name": "arXiv - Medical AI and Neuroimaging",
-      "title": "When Multi-Institutional Dataset Aggregation Masks Shortcut-like Behavior in Foundation Models for Medical Imaging",
-      "url": "https://arxiv.org/abs/2612.40841v1"
-    },
-    {
-      "authors": [
-        "Junfei Lin",
-        "Jiehui Qian"
-      ],
-      "canonical_url": "https://arxiv.org/abs/2612.40730v1",
-      "cluster_sources": [
-        "arXiv - Multimodal and Foundation Models"
-      ],
-      "description": "Ambiguous figures offer a way to examine how features in the vision transformer (ViT) visual encoder contribute to competing interpretations in vision-language models (VLMs). We analyzed nine VLM configurations across 13 stimulus...",
-      "event_cluster_id": "9792d0410dfa",
-      "fetched_at": "2026-12-25T03:19:34Z",
-      "id": "9792d0410dfa3c78f045",
-      "image_url": "",
-      "is_breaking": false,
-      "is_long_read": false,
-      "is_must_read": true,
-      "published_at": "2026-12-24T10:23:58Z",
-      "research_track": "multimodal_foundation",
-      "score": 19,
-      "score_reasons": [
-        "medium source",
-        "published within 24 hours",
-        "major-event keyword: model",
-        "research relevance: PET",
-        "technical relevance: vision-language, VLM"
-      ],
-      "section": "multimodal_foundation",
-      "source_category": "research",
-      "source_id": "arxiv_multimodal",
-      "source_name": "arXiv - Multimodal and Foundation Models",
-      "title": "How Visual Encoder Features Shape Interpretations of Ambiguous Figures",
-      "url": "https://arxiv.org/abs/2612.40730v1"
-    },
-    {
-      "also_covered_by": [],
-      "authors": [
         "Rebecca Bellan"
       ],
       "canonical_url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing",
@@ -287,64 +134,79 @@
       "url": "https://research.bioscope.ai/posts/agentic-weight-space-pruning"
     },
     {
-      "also_covered_by": [],
-      "authors": [],
-      "canonical_url": "https://simonwillison.net/2026/Dec/27/git-repos-static",
-      "cluster_sources": [
-        "Simon Willison"
+      "authors": [
+        "Qingxin Zhang",
+        "Yanteng Zhang",
+        "Yuxiang Wei",
+        "Dasen Dai",
+        "Hongjie Yu",
+        "Xinliang Zhou",
+        "Jagath Rajapakse",
+        "Vince D. Calhoun"
       ],
-      "description": "Publishing Git repos with a static site generator Lovely piece of work by Alex Chan, who migrated their public projects from GitHub to their own static hosting by taking advantage of Git's \" dumb protocol \", which supports serving a...",
-      "event_cluster_id": "bd28c6e52996",
-      "fetched_at": "2026-12-27T17:04:09Z",
-      "id": "bd28c6e529969bc79216",
+      "canonical_url": "https://arxiv.org/abs/2612.43938v1",
+      "cluster_sources": [
+        "arXiv - Medical AI and Neuroimaging"
+      ],
+      "description": "Brain foundation models provide a powerful starting point for transferring knowledge across neuroimaging tasks, yet learning from visual information alone may limit their ability to capture the rich semantic information underlying brain...",
+      "event_cluster_id": "f4c222eabf59",
+      "fetched_at": "2026-12-29T12:58:36Z",
+      "id": "f4c222eabf5998ec5afe",
       "image_url": "",
       "is_breaking": false,
       "is_long_read": false,
       "is_must_read": true,
-      "published_at": "2026-12-27T12:25:25Z",
-      "research_track": "",
+      "published_at": "2026-12-27T20:24:55Z",
+      "research_track": "medical_neuroimaging",
       "score": 17,
       "score_reasons": [
-        "critical source",
-        "published within 6 hours",
-        "technical relevance: serving"
+        "medium source",
+        "published within 48 hours",
+        "major-event keyword: model",
+        "research relevance: neuroimaging, MRI",
+        "technical relevance: foundation model"
       ],
-      "section": "ai_engineering",
-      "source_category": "engineering",
-      "source_id": "simon_willison",
-      "source_name": "Simon Willison",
-      "title": "Publishing Git repos with a static site generator",
-      "url": "https://simonwillison.net/2026/Dec/27/git-repos-static"
+      "section": "medical_neuroimaging",
+      "source_category": "research",
+      "source_id": "arxiv_medical_neuro",
+      "source_name": "arXiv - Medical AI and Neuroimaging",
+      "title": "Atlas-Guided Anatomical Knowledge Integration for Representation Enhancement in Brain MRI Foundation Models",
+      "url": "https://arxiv.org/abs/2612.43938v1"
     },
     {
-      "also_covered_by": [],
-      "authors": [],
-      "canonical_url": "https://simonwillison.net/2026/Dec/27/endings-and-beginnings",
-      "cluster_sources": [
-        "Simon Willison"
+      "authors": [
+        "Sabrine Ennaji",
+        "Daria Smirnova",
+        "Maddie Gibbons",
+        "Peter Garraghan"
       ],
-      "description": "Endings and Beginnings Armin Ronacher's end-of-year review of the current state of agentic engineering and what needs to come next. There's a lot to think about in this one. I share Armin's concern that the people who have opted out of...",
-      "event_cluster_id": "e47576676425",
-      "fetched_at": "2026-12-27T17:04:09Z",
-      "id": "e47576676425218ae7ec",
+      "canonical_url": "https://arxiv.org/abs/2612.45306v1",
+      "cluster_sources": [
+        "arXiv - Multimodal and Foundation Models"
+      ],
+      "description": "LLM agents may execute out-of-scope actions: tool calls permitted at the capability level but violating task-specific authorization constraints, whether induced by adversarial manipulation or spontaneous overreach. Policy guards may rely...",
+      "event_cluster_id": "f1eba55bc085",
+      "fetched_at": "2026-12-29T12:58:36Z",
+      "id": "f1eba55bc085e6dcc0e5",
       "image_url": "",
       "is_breaking": false,
       "is_long_read": false,
       "is_must_read": true,
-      "published_at": "2026-12-27T11:54:04Z",
-      "research_track": "",
-      "score": 17,
+      "published_at": "2026-12-28T18:23:32Z",
+      "research_track": "multimodal_foundation",
+      "score": 16,
       "score_reasons": [
-        "critical source",
-        "published within 6 hours",
-        "technical relevance: agent"
+        "medium source",
+        "published within 24 hours",
+        "research relevance: PET",
+        "technical relevance: agent, RAG"
       ],
-      "section": "ai_engineering",
-      "source_category": "engineering",
-      "source_id": "simon_willison",
-      "source_name": "Simon Willison",
-      "title": "Endings and Beginnings",
-      "url": "https://simonwillison.net/2026/Dec/27/endings-and-beginnings"
+      "section": "multimodal_foundation",
+      "source_category": "research",
+      "source_id": "arxiv_multimodal",
+      "source_name": "arXiv - Multimodal and Foundation Models",
+      "title": "Don't Let the Agent Choose the Evidence: AgentBounds for Preventing Out-of-Scope Actions",
+      "url": "https://arxiv.org/abs/2612.45306v1"
     },
     {
       "also_covered_by": [],
@@ -357,7 +219,7 @@
       ],
       "description": "In 2026, AI songs went viral and AI microdramas topped viewing charts, while video models generated worlds you can explore in real time.",
       "event_cluster_id": "60a6b5d2a2d1",
-      "fetched_at": "2026-12-29T04:53:18Z",
+      "fetched_at": "2026-12-29T12:58:36Z",
       "id": "60a6b5d2a2d1a114a403",
       "image_url": "https://beehiiv-images-production.s3.amazonaws.com/uploads/asset/file/6bf1c04c-84a7-46e5-b024-ebbe787e738e/AI_media_feature_image.png?t=1798036267",
       "is_breaking": false,
@@ -412,84 +274,6 @@
       "url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html"
     },
     {
-      "authors": [
-        "Yu Wang",
-        "Xiaofei Zhou",
-        "Han Yan",
-        "Baicheng Chen",
-        "Zhiyuan Zeng",
-        "Wei Xu",
-        "Yinpeng Dong",
-        "Xiaojian Li"
-      ],
-      "canonical_url": "https://arxiv.org/abs/2612.40708v1",
-      "cluster_sources": [
-        "arXiv - Multimodal and Foundation Models"
-      ],
-      "description": "Reward hacking poses a growing safety concern for LLM agents. However, it remains unclear whether agents cross safety boundaries when legitimate reward acquisition is blocked, whether they take further unsafe actions, and how task...",
-      "event_cluster_id": "ed4c98447791",
-      "fetched_at": "2026-12-25T03:19:34Z",
-      "id": "ed4c984477917b021462",
-      "image_url": "",
-      "is_breaking": false,
-      "is_long_read": false,
-      "is_must_read": true,
-      "published_at": "2026-12-24T10:05:36Z",
-      "research_track": "multimodal_foundation",
-      "score": 16,
-      "score_reasons": [
-        "medium source",
-        "published within 24 hours",
-        "major-event keyword: acquisition, safety",
-        "technical relevance: agent",
-        "startup/product signal: acquisition"
-      ],
-      "section": "multimodal_foundation",
-      "source_category": "research",
-      "source_id": "arxiv_multimodal",
-      "source_name": "arXiv - Multimodal and Foundation Models",
-      "title": "Fail or Foul: Evaluating Unsafe Goal-Seeking in LLM Agents When Legitimate Reward Acquisition Is Blocked",
-      "url": "https://arxiv.org/abs/2612.40708v1"
-    },
-    {
-      "authors": [
-        "Luca Barco",
-        "Marco Galatola",
-        "Andrea Bragagnolo",
-        "Gaetano Chiriaco",
-        "Edoardo Arnaudo",
-        "Paolo Garza"
-      ],
-      "canonical_url": "https://arxiv.org/abs/2612.38809v1",
-      "cluster_sources": [
-        "arXiv - Multimodal and Foundation Models"
-      ],
-      "description": "Deep learning models have recently enabled the on-demand generation of land cover and land use maps: given any area and date, a map can be produced on the fly rather than waiting for a periodic product. This flexibility exposes a key...",
-      "event_cluster_id": "bb335c421235",
-      "fetched_at": "2026-12-24T03:39:55Z",
-      "id": "bb335c4212352248703c",
-      "image_url": "",
-      "is_breaking": false,
-      "is_long_read": false,
-      "is_must_read": true,
-      "published_at": "2026-12-23T10:47:23Z",
-      "research_track": "multimodal_foundation",
-      "score": 16,
-      "score_reasons": [
-        "medium source",
-        "published within 24 hours",
-        "major-event keyword: model, benchmark",
-        "technical relevance: RAG",
-        "startup/product signal: product"
-      ],
-      "section": "multimodal_foundation",
-      "source_category": "research",
-      "source_id": "arxiv_multimodal",
-      "source_name": "arXiv - Multimodal and Foundation Models",
-      "title": "GEOID-Land: a Pan-European Dataset and Benchmark for Season-Robust Land Cover Mapping",
-      "url": "https://arxiv.org/abs/2612.38809v1"
-    },
-    {
       "also_covered_by": [],
       "authors": [
         "Sarah Perez"
@@ -521,6 +305,37 @@
       "source_name": "TechCrunch AI",
       "title": "Friend’s AI pendant now does errands — for a whopping $999 a month",
       "url": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month"
+    },
+    {
+      "authors": [
+        "Matthew King"
+      ],
+      "canonical_url": "https://www.technologyreview.com/2026/12/29/1154954/four-predictions-for-cybersecurity-in-2027",
+      "cluster_sources": [
+        "MIT Technology Review - Artificial Intelligence"
+      ],
+      "description": "In the final stretch of 2026, it seemed like every day brought news of another outage, breach, vulnerability, or cyberattack. Not even the world’s biggest companies or government agencies were immune. Over a single week in November,...",
+      "event_cluster_id": "3c17f70106dd",
+      "fetched_at": "2026-12-29T12:58:36Z",
+      "id": "3c17f70106ddce439a28",
+      "image_url": "",
+      "is_breaking": false,
+      "is_long_read": true,
+      "is_must_read": false,
+      "published_at": "2026-12-29T10:00:00Z",
+      "research_track": "",
+      "score": 15,
+      "score_reasons": [
+        "high source",
+        "published within 6 hours",
+        "major-event keyword: security"
+      ],
+      "section": "long_reads",
+      "source_category": "analysis",
+      "source_id": "mit_tr_ai",
+      "source_name": "MIT Technology Review - Artificial Intelligence",
+      "title": "Four predictions for cybersecurity in 2027",
+      "url": "https://www.technologyreview.com/2026/12/29/1154954/four-predictions-for-cybersecurity-in-2027"
     },
     {
       "authors": [
@@ -683,6 +498,7 @@
       "url": "https://momandpop.network/posts/nvidia-is-obsolete-local-ai"
     },
     {
+      "also_covered_by": [],
       "authors": [
         "Connie Loizos"
       ],
@@ -692,7 +508,7 @@
       ],
       "description": "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats.",
       "event_cluster_id": "758f553da310",
-      "fetched_at": "2026-12-29T04:53:18Z",
+      "fetched_at": "2026-12-29T12:58:36Z",
       "id": "758f553da310a2db4593",
       "image_url": "",
       "is_breaking": false,
@@ -724,7 +540,7 @@
       ],
       "description": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
       "event_cluster_id": "f1ea883f1206",
-      "fetched_at": "2026-12-29T04:53:18Z",
+      "fetched_at": "2026-12-29T12:58:36Z",
       "id": "f1ea883f120616cf9f3e",
       "image_url": "",
       "is_breaking": false,
@@ -744,6 +560,185 @@
       "source_name": "TechCrunch AI",
       "title": "Can a word-guessing game keep AI under control?",
       "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots"
+    },
+    {
+      "authors": [
+        "Merrick Lei",
+        "Yujia Zhang",
+        "Longbin Ji",
+        "Kaifei Wang",
+        "Xiaodi Li",
+        "Le Wang",
+        "Quande Liu",
+        "Xi Chen"
+      ],
+      "canonical_url": "https://arxiv.org/abs/2612.45391v1",
+      "cluster_sources": [
+        "arXiv - Multimodal and Foundation Models"
+      ],
+      "description": "Code-video agents use 3D programs to stage scenes and render proxy videos that guide video foundation models. However, collaboration between code and video models still faces the dual challenges of under-following and over-following. The...",
+      "event_cluster_id": "14f11aea9064",
+      "fetched_at": "2026-12-29T12:58:36Z",
+      "id": "14f11aea906426d7122f",
+      "image_url": "",
+      "is_breaking": false,
+      "is_long_read": false,
+      "is_must_read": false,
+      "published_at": "2026-12-28T18:59:43Z",
+      "research_track": "multimodal_foundation",
+      "score": 14,
+      "score_reasons": [
+        "medium source",
+        "published within 24 hours",
+        "major-event keyword: model",
+        "technical relevance: foundation model, agent"
+      ],
+      "section": "multimodal_foundation",
+      "source_category": "research",
+      "source_id": "arxiv_multimodal",
+      "source_name": "arXiv - Multimodal and Foundation Models",
+      "title": "Reelvolve: Recursively Self-Evolving Code-Video Agents",
+      "url": "https://arxiv.org/abs/2612.45391v1"
+    },
+    {
+      "authors": [
+        "Ashley Leung",
+        "Jerred Chen",
+        "Jacob Lin",
+        "Simon Weber",
+        "Ronald Clark"
+      ],
+      "canonical_url": "https://arxiv.org/abs/2612.45388v1",
+      "cluster_sources": [
+        "arXiv - Multimodal and Foundation Models"
+      ],
+      "description": "Vision foundation models provide powerful representations for a wide range of visual tasks. Recent multiview approaches improve their cross-view consistency by enforcing feature invariance across viewpoints. However, this suppresses...",
+      "event_cluster_id": "db8d670f3e93",
+      "fetched_at": "2026-12-29T12:58:36Z",
+      "id": "db8d670f3e9312450e41",
+      "image_url": "",
+      "is_breaking": false,
+      "is_long_read": false,
+      "is_must_read": false,
+      "published_at": "2026-12-28T18:59:09Z",
+      "research_track": "multimodal_foundation",
+      "score": 14,
+      "score_reasons": [
+        "medium source",
+        "published within 24 hours",
+        "major-event keyword: model",
+        "technical relevance: foundation model"
+      ],
+      "section": "multimodal_foundation",
+      "source_category": "research",
+      "source_id": "arxiv_multimodal",
+      "source_name": "arXiv - Multimodal and Foundation Models",
+      "title": "Beyond Invariance: Learning Typed Multiview Representations",
+      "url": "https://arxiv.org/abs/2612.45388v1"
+    },
+    {
+      "authors": [
+        "Erfan Darzi",
+        "Aliasghar Pourghani",
+        "Shahab Rahimirad",
+        "Sheng He"
+      ],
+      "canonical_url": "https://arxiv.org/abs/2612.45343v1",
+      "cluster_sources": [
+        "arXiv - Multimodal and Foundation Models"
+      ],
+      "description": "Self-improving AI systems rewrite their own prompts, code and agents, yet there is no principled answer to when to stop improving and start deployment. Both draw on one total budget of model calls. Across hundreds of logged runs of...",
+      "event_cluster_id": "69e2804a2667",
+      "fetched_at": "2026-12-29T12:58:36Z",
+      "id": "69e2804a26676a4e5eae",
+      "image_url": "",
+      "is_breaking": false,
+      "is_long_read": false,
+      "is_must_read": false,
+      "published_at": "2026-12-28T18:43:47Z",
+      "research_track": "multimodal_foundation",
+      "score": 14,
+      "score_reasons": [
+        "medium source",
+        "published within 24 hours",
+        "major-event keyword: model",
+        "technical relevance: agent"
+      ],
+      "section": "multimodal_foundation",
+      "source_category": "research",
+      "source_id": "arxiv_multimodal",
+      "source_name": "arXiv - Multimodal and Foundation Models",
+      "title": "Constant Share: Compute-Optimal Recursive Self-Improvement",
+      "url": "https://arxiv.org/abs/2612.45343v1"
+    },
+    {
+      "authors": [
+        "Maxwell Nickell",
+        "Zhi Tu",
+        "Jimson Huang",
+        "Tianyi Zhang"
+      ],
+      "canonical_url": "https://arxiv.org/abs/2612.45335v1",
+      "cluster_sources": [
+        "arXiv - Multimodal and Foundation Models"
+      ],
+      "description": "Training-free compositional methods answer visual questions by chaining pretrained vision and language models to collect intermediate evidence and compose answers. Methods that execute a program to answer a question make hard decisions...",
+      "event_cluster_id": "37250cd4df62",
+      "fetched_at": "2026-12-29T12:58:36Z",
+      "id": "37250cd4df62e1bfc043",
+      "image_url": "",
+      "is_breaking": false,
+      "is_long_read": false,
+      "is_must_read": false,
+      "published_at": "2026-12-28T18:35:53Z",
+      "research_track": "multimodal_foundation",
+      "score": 14,
+      "score_reasons": [
+        "medium source",
+        "published within 24 hours",
+        "major-event keyword: model, training",
+        "technical relevance: reasoning"
+      ],
+      "section": "multimodal_foundation",
+      "source_category": "research",
+      "source_id": "arxiv_multimodal",
+      "source_name": "arXiv - Multimodal and Foundation Models",
+      "title": "Probabilistic Reasoning Over Visual Evidence for Compositional VQA",
+      "url": "https://arxiv.org/abs/2612.45335v1"
+    },
+    {
+      "authors": [
+        "Hadi Alsibassi",
+        "Nawaf Ahmed",
+        "Hassan Ismail"
+      ],
+      "canonical_url": "https://arxiv.org/abs/2612.45329v1",
+      "cluster_sources": [
+        "arXiv - Multimodal and Foundation Models"
+      ],
+      "description": "Vision foundation models adapted using parameter-efficient fine-tuning (PEFT) have been reported to outperform conventional full fine-tuning (FFT) baselines on low-data benchmarks such as VTAB-1K. This has been attributed to overfitting...",
+      "event_cluster_id": "278fb08f6dc6",
+      "fetched_at": "2026-12-29T12:58:36Z",
+      "id": "278fb08f6dc65a08e8b0",
+      "image_url": "",
+      "is_breaking": false,
+      "is_long_read": false,
+      "is_must_read": false,
+      "published_at": "2026-12-28T18:34:11Z",
+      "research_track": "multimodal_foundation",
+      "score": 14,
+      "score_reasons": [
+        "medium source",
+        "published within 24 hours",
+        "major-event keyword: model, benchmark",
+        "technical relevance: foundation model"
+      ],
+      "section": "multimodal_foundation",
+      "source_category": "research",
+      "source_id": "arxiv_multimodal",
+      "source_name": "arXiv - Multimodal and Foundation Models",
+      "title": "Low-Data Visual Adaptation with Strong Full Fine-Tuning and Ensembling Baselines",
+      "url": "https://arxiv.org/abs/2612.45329v1"
     },
     {
       "also_covered_by": [],
@@ -778,6 +773,112 @@
       "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography"
     },
     {
+      "authors": [
+        "swyx .ai"
+      ],
+      "canonical_url": "https://latent.space/p/ainews-declaude",
+      "cluster_sources": [
+        "Latent Space"
+      ],
+      "description": "December 28, 2026 — Gergely Orosz uninstalls Claude Desktop. Three of the top four stories on Hacker News were about Anthropic.",
+      "event_cluster_id": "7d8995f5808e",
+      "fetched_at": "2026-12-29T12:58:36Z",
+      "id": "7d8995f5808e4cfb19c2",
+      "image_url": "",
+      "is_breaking": false,
+      "is_long_read": true,
+      "is_must_read": false,
+      "published_at": "2026-12-29T06:27:20Z",
+      "research_track": "",
+      "score": 13,
+      "score_reasons": [
+        "high source",
+        "published within 24 hours",
+        "long-read source"
+      ],
+      "section": "long_reads",
+      "source_category": "long-read",
+      "source_id": "latent_space",
+      "source_name": "Latent Space",
+      "title": "[AINews] #DeClaude — Developer sentiment toward Anthropic hits a new low... as $ANT passes $2 Trillion",
+      "url": "https://latent.space/p/ainews-declaude"
+    },
+    {
+      "authors": [
+        "Giuseppe Antonio Motisi",
+        "Gianmarco Tiddia",
+        "Francesca Lizzi",
+        "Francesca Mainas",
+        "Sara Calderoni",
+        "Alessandra Retico",
+        "Piernicola Oliva"
+      ],
+      "canonical_url": "https://arxiv.org/abs/2612.44934v1",
+      "cluster_sources": [
+        "arXiv - Medical AI and Neuroimaging"
+      ],
+      "description": "Autism Spectrum Disorder (ASD) is a complex neurodevelopmental condition characterized by atypical social interaction, restricted and repetitive behaviors, and differences in sensory and perceptual experience, that has been associated...",
+      "event_cluster_id": "81faffcb289c",
+      "fetched_at": "2026-12-29T12:58:36Z",
+      "id": "81faffcb289c496cae42",
+      "image_url": "",
+      "is_breaking": false,
+      "is_long_read": false,
+      "is_must_read": false,
+      "published_at": "2026-12-28T14:39:20Z",
+      "research_track": "medical_neuroimaging",
+      "score": 13,
+      "score_reasons": [
+        "medium source",
+        "published within 24 hours",
+        "research relevance: neuroimaging, PET"
+      ],
+      "section": "medical_neuroimaging",
+      "source_category": "research",
+      "source_id": "arxiv_medical_neuro",
+      "source_name": "arXiv - Medical AI and Neuroimaging",
+      "title": "Attention- and Graph-based Deep Learning for Multiparametric Neuroimaging Analysis of Autism Spectrum Disorder",
+      "url": "https://arxiv.org/abs/2612.44934v1"
+    },
+    {
+      "authors": [
+        "Yijin Li",
+        "Zixuan Deng",
+        "Hongjia Yang",
+        "Ruiqi Liu",
+        "Zihan Li",
+        "Yifei Chen",
+        "Xuguang Bai",
+        "Yi Liao"
+      ],
+      "canonical_url": "https://arxiv.org/abs/2612.44194v1",
+      "cluster_sources": [
+        "arXiv - Medical AI and Neuroimaging"
+      ],
+      "description": "Fetal brain magnetic resonance imaging (MRI) provides a quantitative basis for assessing prenatal neurodevelopment and characterizing congenital anomalies. Nonetheless, representative three-dimensional (3D) datasets remain scarce due to...",
+      "event_cluster_id": "f838f327aa20",
+      "fetched_at": "2026-12-29T12:58:36Z",
+      "id": "f838f327aa20dd651a73",
+      "image_url": "",
+      "is_breaking": false,
+      "is_long_read": false,
+      "is_must_read": false,
+      "published_at": "2026-12-28T03:45:27Z",
+      "research_track": "medical_neuroimaging",
+      "score": 11,
+      "score_reasons": [
+        "medium source",
+        "published within 48 hours",
+        "research relevance: MRI"
+      ],
+      "section": "medical_neuroimaging",
+      "source_category": "research",
+      "source_id": "arxiv_medical_neuro",
+      "source_name": "arXiv - Medical AI and Neuroimaging",
+      "title": "JEPGeR: Joint-Embedding Prediction for 3D Fetal Brain MRI Generation from Radiology Reports",
+      "url": "https://arxiv.org/abs/2612.44194v1"
+    },
+    {
       "also_covered_by": [],
       "authors": [
         "Kate Park"
@@ -810,13 +911,13 @@
     }
   ],
   "date_label": "Tuesday, December 29, 2026",
-  "generated_at": "2026-12-29T04:53:18Z",
+  "generated_at": "2026-12-29T12:58:36Z",
   "summary": {
     "duplicates_removed": 0,
-    "failed_sources": 0,
-    "fetched_items": 212,
-    "retained_items": 24,
-    "successful_sources": 21
+    "failed_sources": 1,
+    "fetched_items": 200,
+    "retained_items": 27,
+    "successful_sources": 20
   },
   "timezone": "Asia/Bangkok"
 }
