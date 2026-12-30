@@ -1,6 +1,7 @@
 {
   "articles": [
     {
+      "also_covered_by": [],
       "authors": [
         "Latent.Space"
       ],
@@ -67,6 +68,7 @@
       "url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027"
     },
     {
+      "also_covered_by": [],
       "authors": [
         "Siddhant Ujjain",
         "Vaibhav Kagathara",
@@ -206,6 +208,7 @@
       "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing"
     },
     {
+      "also_covered_by": [],
       "authors": [],
       "canonical_url": "https://simonwillison.net/2026/Dec/30/jarvis",
       "cluster_sources": [
@@ -235,6 +238,7 @@
       "url": "https://simonwillison.net/2026/Dec/30/jarvis"
     },
     {
+      "also_covered_by": [],
       "authors": [
         "Kirsten Korosec",
         "Zack Whittaker"
@@ -335,6 +339,44 @@
       "url": "https://research.bioscope.ai/posts/agentic-weight-space-pruning"
     },
     {
+      "authors": [
+        "Xiangru Jian",
+        "Zhiang Wu",
+        "Lingwei Gu",
+        "Wei Pang",
+        "Jimmy Lin",
+        "Hong Zhang"
+      ],
+      "canonical_url": "https://arxiv.org/abs/2612.47105v1",
+      "cluster_sources": [
+        "arXiv - Multimodal and Foundation Models"
+      ],
+      "description": "Computer-use agents (CUAs) alternate between multimodal LLM calls and post-action waits for the graphical interface to update. Existing CUAs generate repetitive outputs during decoding and rely on fixed post-action delays, making them...",
+      "event_cluster_id": "8cc368fda1c9",
+      "fetched_at": "2026-12-30T12:10:35Z",
+      "id": "8cc368fda1c980948513",
+      "image_url": "",
+      "is_breaking": false,
+      "is_long_read": false,
+      "is_must_read": true,
+      "published_at": "2026-12-29T18:18:49Z",
+      "research_track": "multimodal_foundation",
+      "score": 16,
+      "score_reasons": [
+        "medium source",
+        "published within 24 hours",
+        "research relevance: PET",
+        "technical relevance: multimodal, agent"
+      ],
+      "section": "multimodal_foundation",
+      "source_category": "research",
+      "source_id": "arxiv_multimodal",
+      "source_name": "arXiv - Multimodal and Foundation Models",
+      "title": "EchoCUA: Accelerating Computer-Use Agents with Lossless Speculation on Tokens and Screenshots",
+      "url": "https://arxiv.org/abs/2612.47105v1"
+    },
+    {
+      "also_covered_by": [],
       "authors": [
         "Chulong Zhang",
         "Chenghao Qiu",
@@ -567,38 +609,38 @@
       "url": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever"
     },
     {
-      "also_covered_by": [],
       "authors": [
-        "Anthony Ha"
+        "swyx .ai"
       ],
-      "canonical_url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable",
+      "canonical_url": "https://latent.space/p/ainews-gemini-4-breach",
       "cluster_sources": [
-        "TechCrunch AI"
+        "Latent Space"
       ],
-      "description": "A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls “could end up, literally, in World War III.\"",
-      "event_cluster_id": "7f5263816587",
-      "fetched_at": "2026-12-28T03:13:14Z",
-      "id": "7f526381658765fe3047",
+      "description": "December 29, 2026 — CFP closes tomorrow!",
+      "event_cluster_id": "dc54a4d66734",
+      "fetched_at": "2026-12-30T12:10:35Z",
+      "id": "dc54a4d66734c30f501b",
       "image_url": "",
       "is_breaking": false,
-      "is_long_read": false,
+      "is_long_read": true,
       "is_must_read": false,
-      "published_at": "2026-12-27T22:15:00Z",
+      "published_at": "2026-12-30T10:40:07Z",
       "research_track": "",
-      "score": 15,
+      "score": 14,
       "score_reasons": [
         "high source",
         "published within 6 hours",
-        "major-event keyword: chip"
+        "long-read source"
       ],
-      "section": "business_policy",
-      "source_category": "industry",
-      "source_id": "techcrunch_ai",
-      "source_name": "TechCrunch AI",
-      "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
-      "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable"
+      "section": "long_reads",
+      "source_category": "long-read",
+      "source_id": "latent_space",
+      "source_name": "Latent Space",
+      "title": "[AINews] AI Engineer Europe: the Major Themes of 2027",
+      "url": "https://latent.space/p/ainews-gemini-4-breach"
     },
     {
+      "also_covered_by": [],
       "authors": [],
       "canonical_url": "https://simonwillison.net/2026/Dec/30/amos-wenger",
       "cluster_sources": [
@@ -625,6 +667,161 @@
       "source_name": "Simon Willison",
       "title": "Quoting Amos Wenger",
       "url": "https://simonwillison.net/2026/Dec/30/amos-wenger"
+    },
+    {
+      "authors": [
+        "Yawen Luo",
+        "Nanxuan Zhao",
+        "Ziwen Chen",
+        "Difan Liu",
+        "Haitian Zheng",
+        "Krishna Kumar Singh",
+        "Yiran Xu",
+        "Tianfan Xue"
+      ],
+      "canonical_url": "https://arxiv.org/abs/2612.47191v1",
+      "cluster_sources": [
+        "arXiv - Multimodal and Foundation Models"
+      ],
+      "description": "Existing unified multimodal models (UMMs) struggle with fine-grained image generation and editing, such as multi-object composition and precise spatial manipulation. This limitation mainly stems from an internal capability disconnect:...",
+      "event_cluster_id": "f0abd71ad619",
+      "fetched_at": "2026-12-30T12:10:35Z",
+      "id": "f0abd71ad619b159b278",
+      "image_url": "",
+      "is_breaking": false,
+      "is_long_read": false,
+      "is_must_read": false,
+      "published_at": "2026-12-29T18:59:57Z",
+      "research_track": "multimodal_foundation",
+      "score": 14,
+      "score_reasons": [
+        "medium source",
+        "published within 24 hours",
+        "major-event keyword: model",
+        "technical relevance: multimodal"
+      ],
+      "section": "multimodal_foundation",
+      "source_category": "research",
+      "source_id": "arxiv_multimodal",
+      "source_name": "arXiv - Multimodal and Foundation Models",
+      "title": "PreciseGen: Enabling Precise Image Generation and Editing in Unified Multimodal Models",
+      "url": "https://arxiv.org/abs/2612.47191v1"
+    },
+    {
+      "authors": [
+        "Egor Surkov",
+        "Andrey Savochkin",
+        "Grigorii Gulii",
+        "Konstantin Sozykin",
+        "Dmitry Osin",
+        "Albert Bogdanov",
+        "Aleksei Shestov",
+        "Artem Sakhno"
+      ],
+      "canonical_url": "https://arxiv.org/abs/2612.47169v1",
+      "cluster_sources": [
+        "arXiv - Multimodal and Foundation Models"
+      ],
+      "description": "Self-supervised learning (SSL) aims to learn reusable representations. However, existing benchmarks, particularly for event-sequence data, provide limited evidence of how effectively the same pretrained encoder can serve multiple...",
+      "event_cluster_id": "df2b0830df85",
+      "fetched_at": "2026-12-30T12:10:35Z",
+      "id": "df2b0830df85203f9f65",
+      "image_url": "",
+      "is_breaking": false,
+      "is_long_read": false,
+      "is_must_read": false,
+      "published_at": "2026-12-29T18:53:31Z",
+      "research_track": "multimodal_foundation",
+      "score": 14,
+      "score_reasons": [
+        "medium source",
+        "published within 24 hours",
+        "major-event keyword: benchmark",
+        "technical relevance: self-supervised"
+      ],
+      "section": "multimodal_foundation",
+      "source_category": "research",
+      "source_id": "arxiv_multimodal",
+      "source_name": "arXiv - Multimodal and Foundation Models",
+      "title": "Towards a Universal Sequence Embedding: A Multi-Domain, Multi-Task Benchmark for Self-Supervised Methods",
+      "url": "https://arxiv.org/abs/2612.47169v1"
+    },
+    {
+      "authors": [
+        "Suhwan Choi",
+        "Jaeyoon Jung",
+        "Seonghu Jeon",
+        "Woojin Cheong",
+        "MinSeo Kim",
+        "Tongmin Kim",
+        "Jin Hyeon Kim",
+        "Junsu Kim"
+      ],
+      "canonical_url": "https://arxiv.org/abs/2612.47164v1",
+      "cluster_sources": [
+        "arXiv - Multimodal and Foundation Models"
+      ],
+      "description": "Frontier vision-language models (VLMs) can control robots through their native text interface even on tasks that require memory and reasoning. On RoboMME, zero-shot success reaches 92.1% for GPT-6 Astra but only 2.6-18.5% for the three...",
+      "event_cluster_id": "aaaef4b1aea8",
+      "fetched_at": "2026-12-30T12:10:35Z",
+      "id": "aaaef4b1aea8f0995880",
+      "image_url": "",
+      "is_breaking": false,
+      "is_long_read": false,
+      "is_must_read": false,
+      "published_at": "2026-12-29T18:51:40Z",
+      "research_track": "multimodal_foundation",
+      "score": 14,
+      "score_reasons": [
+        "medium source",
+        "published within 24 hours",
+        "major-event keyword: model",
+        "technical relevance: vision-language, VLM, reasoning"
+      ],
+      "section": "multimodal_foundation",
+      "source_category": "research",
+      "source_id": "arxiv_multimodal",
+      "source_name": "arXiv - Multimodal and Foundation Models",
+      "title": "WoRV-0: Native Robot Control with Memory and Reasoning from Simulated Demonstrations",
+      "url": "https://arxiv.org/abs/2612.47164v1"
+    },
+    {
+      "authors": [
+        "Xuejun Zhang",
+        "Jiateng Liu",
+        "Jeonghwan Kim",
+        "Cheng Qian",
+        "Jiarui Yao",
+        "Hui Ren",
+        "Heng Ji"
+      ],
+      "canonical_url": "https://arxiv.org/abs/2612.47136v1",
+      "cluster_sources": [
+        "arXiv - Multimodal and Foundation Models"
+      ],
+      "description": "Despite recent advances in video understanding, vision-language models (VLMs) still struggle to understand and reason about motion. A key challenge is establishing how a scene changes across frames and connecting those dynamics to the...",
+      "event_cluster_id": "564c9e309dce",
+      "fetched_at": "2026-12-30T12:10:35Z",
+      "id": "564c9e309dcef9b321fd",
+      "image_url": "",
+      "is_breaking": false,
+      "is_long_read": false,
+      "is_must_read": false,
+      "published_at": "2026-12-29T18:35:23Z",
+      "research_track": "multimodal_foundation",
+      "score": 14,
+      "score_reasons": [
+        "medium source",
+        "published within 24 hours",
+        "major-event keyword: model",
+        "technical relevance: vision-language, VLM"
+      ],
+      "section": "multimodal_foundation",
+      "source_category": "research",
+      "source_id": "arxiv_multimodal",
+      "source_name": "arXiv - Multimodal and Foundation Models",
+      "title": "Grounding Video Understanding in 4D Motion Evidence",
+      "url": "https://arxiv.org/abs/2612.47136v1"
     },
     {
       "also_covered_by": [],
@@ -658,182 +855,6 @@
       "source_name": "TechCrunch AI",
       "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
       "url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments"
-    },
-    {
-      "authors": [
-        "Zidan Zhu"
-      ],
-      "canonical_url": "https://arxiv.org/abs/2612.46406v1",
-      "cluster_sources": [
-        "arXiv - Multimodal and Foundation Models"
-      ],
-      "description": "Enterprise risk agents face correlated outages when nominally redundant suppliers share an unobserved upstream component. Most multi-period benchmarks summarize trajectories with a single terminal score and evaluate tool-calling large...",
-      "event_cluster_id": "dd115e535c46",
-      "fetched_at": "2026-12-30T03:42:14Z",
-      "id": "dd115e535c46dc5cbccd",
-      "image_url": "",
-      "is_breaking": false,
-      "is_long_read": false,
-      "is_must_read": false,
-      "published_at": "2026-12-29T11:16:52Z",
-      "research_track": "multimodal_foundation",
-      "score": 14,
-      "score_reasons": [
-        "medium source",
-        "published within 24 hours",
-        "major-event keyword: model, benchmark",
-        "technical relevance: agent, evaluation"
-      ],
-      "section": "multimodal_foundation",
-      "source_category": "research",
-      "source_id": "arxiv_multimodal",
-      "source_name": "arXiv - Multimodal and Foundation Models",
-      "title": "SPOF-Bench: Matched-Budget Evaluation of Multi-Hop Fourth-Party Risk Across LLM Agents and System-1 Decision Models",
-      "url": "https://arxiv.org/abs/2612.46406v1"
-    },
-    {
-      "authors": [
-        "Junming Liu",
-        "Zhicheng Zhang",
-        "Gongsheng Li",
-        "Yuze Zhao",
-        "Yingda Chen"
-      ],
-      "canonical_url": "https://arxiv.org/abs/2612.46397v1",
-      "cluster_sources": [
-        "arXiv - Multimodal and Foundation Models"
-      ],
-      "description": "Reinforcement learning with verifiable rewards (RLVR) has unlocked strong reasoning and tool-use capabilities in large language models, yet bringing recursive self-improvement (RSI) to personal agents remains constrained by the cost of...",
-      "event_cluster_id": "9e9c25ceb4e7",
-      "fetched_at": "2026-12-30T03:42:14Z",
-      "id": "9e9c25ceb4e7ff2b13e0",
-      "image_url": "",
-      "is_breaking": false,
-      "is_long_read": false,
-      "is_must_read": false,
-      "published_at": "2026-12-29T11:12:43Z",
-      "research_track": "multimodal_foundation",
-      "score": 14,
-      "score_reasons": [
-        "medium source",
-        "published within 24 hours",
-        "major-event keyword: model",
-        "technical relevance: agent, reasoning"
-      ],
-      "section": "multimodal_foundation",
-      "source_category": "research",
-      "source_id": "arxiv_multimodal",
-      "source_name": "arXiv - Multimodal and Foundation Models",
-      "title": "Continual Self-Improvement for Personal Agents",
-      "url": "https://arxiv.org/abs/2612.46397v1"
-    },
-    {
-      "authors": [
-        "Weixian Deng",
-        "Zhiwei Xu",
-        "Xiaolin Peng",
-        "Tian Qiu",
-        "Jiabao Gao",
-        "Zirui Li",
-        "Xuyang Liu",
-        "Hai Wan"
-      ],
-      "canonical_url": "https://arxiv.org/abs/2612.46389v1",
-      "cluster_sources": [
-        "arXiv - Multimodal and Foundation Models"
-      ],
-      "description": "Detect-then-remove defenses protect language model agents from indirect prompt injection by stripping suspicious spans from untrusted tool outputs. These spans can also contain facts essential to the task. We show how this overlap turns...",
-      "event_cluster_id": "e9260a56b5f8",
-      "fetched_at": "2026-12-30T03:42:14Z",
-      "id": "e9260a56b5f86b212264",
-      "image_url": "",
-      "is_breaking": false,
-      "is_long_read": false,
-      "is_must_read": false,
-      "published_at": "2026-12-29T11:05:28Z",
-      "research_track": "multimodal_foundation",
-      "score": 14,
-      "score_reasons": [
-        "medium source",
-        "published within 24 hours",
-        "major-event keyword: model",
-        "technical relevance: agent"
-      ],
-      "section": "multimodal_foundation",
-      "source_category": "research",
-      "source_id": "arxiv_multimodal",
-      "source_name": "arXiv - Multimodal and Foundation Models",
-      "title": "Delete-to-Deceive: Weaponizing Prompt Injection Sanitizers in LLM Agents",
-      "url": "https://arxiv.org/abs/2612.46389v1"
-    },
-    {
-      "authors": [
-        "Anya Ji",
-        "Akshit Bhalla",
-        "Fabian Caba Heilbron",
-        "Alane Suhr",
-        "Zhihong Ding",
-        "Luis Figueroa"
-      ],
-      "canonical_url": "https://arxiv.org/abs/2612.46362v1",
-      "cluster_sources": [
-        "arXiv - Multimodal and Foundation Models"
-      ],
-      "description": "In instruction-guided image editing, users' requests are often underspecified, leaving editing models to make assumptions that may not align with users' intentions. We train a proactive image editing agent that, when presented with...",
-      "event_cluster_id": "f85887b37582",
-      "fetched_at": "2026-12-30T03:42:14Z",
-      "id": "f85887b375820d723600",
-      "image_url": "",
-      "is_breaking": false,
-      "is_long_read": false,
-      "is_must_read": false,
-      "published_at": "2026-12-29T10:38:49Z",
-      "research_track": "multimodal_foundation",
-      "score": 14,
-      "score_reasons": [
-        "medium source",
-        "published within 24 hours",
-        "major-event keyword: model",
-        "technical relevance: agent"
-      ],
-      "section": "multimodal_foundation",
-      "source_category": "research",
-      "source_id": "arxiv_multimodal",
-      "source_name": "arXiv - Multimodal and Foundation Models",
-      "title": "Clarify Before You Edit: Resolving Ambiguity in Intent-Aligned Image Editing",
-      "url": "https://arxiv.org/abs/2612.46362v1"
-    },
-    {
-      "authors": [
-        "Kofoworola David-Okesola"
-      ],
-      "canonical_url": "https://arxiv.org/abs/2612.46346v1",
-      "cluster_sources": [
-        "arXiv - Multimodal and Foundation Models"
-      ],
-      "description": "Agents that act through external tools draft replies from tool results, and a reply can state something the result does not support. Decision models, which return a probability for a typed question instead of generating text, can...",
-      "event_cluster_id": "4907f3b5d471",
-      "fetched_at": "2026-12-30T03:42:14Z",
-      "id": "4907f3b5d471c4b2832c",
-      "image_url": "",
-      "is_breaking": false,
-      "is_long_read": false,
-      "is_must_read": false,
-      "published_at": "2026-12-29T10:25:08Z",
-      "research_track": "multimodal_foundation",
-      "score": 14,
-      "score_reasons": [
-        "medium source",
-        "published within 24 hours",
-        "major-event keyword: model",
-        "technical relevance: agent"
-      ],
-      "section": "multimodal_foundation",
-      "source_category": "research",
-      "source_id": "arxiv_multimodal",
-      "source_name": "arXiv - Multimodal and Foundation Models",
-      "title": "Human-Readable Values Improve Hallucination Detection by Decision Models: A Pre-Specified Study of Tool-Result Formats for Reply Validation",
-      "url": "https://arxiv.org/abs/2612.46346v1"
     },
     {
       "also_covered_by": [],
@@ -900,6 +921,7 @@
       "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots"
     },
     {
+      "also_covered_by": [],
       "authors": [],
       "canonical_url": "https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective",
       "cluster_sources": [
@@ -907,7 +929,7 @@
       ],
       "description": "From December 1st to 25th I published a short daily video illustrating one of the features that we added to the Datasette ecosystem of tools over the course of 2026. I recorded 22 of these videos and Alex Garcia made the other 3. Here's a..",
       "event_cluster_id": "b43fb694a889",
-      "fetched_at": "2026-12-30T03:42:14Z",
+      "fetched_at": "2026-12-30T12:10:35Z",
       "id": "b43fb694a8894f0715bc",
       "image_url": "https://static.simonwillison.net/static/2026/datasette-advent-grid.webp",
       "is_breaking": false,
@@ -999,6 +1021,37 @@
     },
     {
       "authors": [
+        "Casey Crownhart, James Temple"
+      ],
+      "canonical_url": "https://www.technologyreview.com/2026/12/30/1153957/climate-good-news-bad-news-2026",
+      "cluster_sources": [
+        "MIT Technology Review - Artificial Intelligence"
+      ],
+      "description": "Covering climate change in any given year requires making sense of a mishmash of advances and setbacks. We’re constantly bombarded with news of technological breakthroughs, market stumbles, policy progress, and worsening climate impacts....",
+      "event_cluster_id": "33d2912f81c0",
+      "fetched_at": "2026-12-30T12:10:35Z",
+      "id": "33d2912f81c07753724e",
+      "image_url": "",
+      "is_breaking": false,
+      "is_long_read": true,
+      "is_must_read": false,
+      "published_at": "2026-12-30T10:00:00Z",
+      "research_track": "",
+      "score": 12,
+      "score_reasons": [
+        "high source",
+        "published within 6 hours"
+      ],
+      "section": "business_policy",
+      "source_category": "analysis",
+      "source_id": "mit_tr_ai",
+      "source_name": "MIT Technology Review - Artificial Intelligence",
+      "title": "Here are the climate highs and lows of 2026",
+      "url": "https://www.technologyreview.com/2026/12/30/1153957/climate-good-news-bad-news-2026"
+    },
+    {
+      "also_covered_by": [],
+      "authors": [
         "Jing Wu",
         "Yinan Wang",
         "Xiaoyang Wang",
@@ -1035,45 +1088,45 @@
       "url": "https://arxiv.org/abs/2612.46237v1"
     },
     {
-      "also_covered_by": [],
       "authors": [
-        "Yijin Li",
-        "Zixuan Deng",
-        "Hongjia Yang",
-        "Ruiqi Liu",
-        "Zihan Li",
-        "Yifei Chen",
-        "Xuguang Bai",
-        "Yi Liao"
+        "Xinyuan Hu",
+        "Liang Zhang",
+        "Han Zhang",
+        "Bingxue Du",
+        "Bei Zhu",
+        "Xuehao Gao",
+        "Tao Wei",
+        "Shijie Zhao"
       ],
-      "canonical_url": "https://arxiv.org/abs/2612.44194v1",
+      "canonical_url": "https://arxiv.org/abs/2612.46472v1",
       "cluster_sources": [
         "arXiv - Medical AI and Neuroimaging"
       ],
-      "description": "Fetal brain magnetic resonance imaging (MRI) provides a quantitative basis for assessing prenatal neurodevelopment and characterizing congenital anomalies. Nonetheless, representative three-dimensional (3D) datasets remain scarce due to...",
-      "event_cluster_id": "f838f327aa20",
-      "fetched_at": "2026-12-30T03:42:14Z",
-      "id": "f838f327aa20dd651a73",
+      "description": "Electroencephalography abnormalities can manifest as transient waveform changes or sustained rhythmic alterations, requiring representations that capture both temporal morphology and spectral structure. Auxiliary reconstruction can help...",
+      "event_cluster_id": "f96770c19f5b",
+      "fetched_at": "2026-12-30T12:10:35Z",
+      "id": "f96770c19f5ba829984a",
       "image_url": "",
       "is_breaking": false,
       "is_long_read": false,
       "is_must_read": false,
-      "published_at": "2026-12-28T03:45:27Z",
+      "published_at": "2026-12-29T12:06:55Z",
       "research_track": "medical_neuroimaging",
-      "score": 11,
+      "score": 9,
       "score_reasons": [
         "medium source",
         "published within 48 hours",
-        "research relevance: MRI"
+        "technical relevance: representation learning"
       ],
       "section": "medical_neuroimaging",
       "source_category": "research",
       "source_id": "arxiv_medical_neuro",
       "source_name": "arXiv - Medical AI and Neuroimaging",
-      "title": "JEPGeR: Joint-Embedding Prediction for 3D Fetal Brain MRI Generation from Radiology Reports",
-      "url": "https://arxiv.org/abs/2612.44194v1"
+      "title": "Bio-MATR: Rhythm-Aware Spectral Encoding and Sensitivity-Guided Reconstruction for EEG Representation Learning",
+      "url": "https://arxiv.org/abs/2612.46472v1"
     },
     {
+      "also_covered_by": [],
       "authors": [
         "Marius Schmitz",
         "Lars Linsen"
@@ -1106,12 +1159,12 @@
     }
   ],
   "date_label": "Wednesday, December 30, 2026",
-  "generated_at": "2026-12-30T03:42:14Z",
+  "generated_at": "2026-12-30T12:10:35Z",
   "summary": {
     "duplicates_removed": 0,
     "failed_sources": 1,
-    "fetched_items": 204,
-    "retained_items": 33,
+    "fetched_items": 201,
+    "retained_items": 34,
     "successful_sources": 20
   },
   "timezone": "Asia/Bangkok"
