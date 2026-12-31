@@ -273,6 +273,7 @@
       "url": "https://www.tomshardware.com/pc-components/gpus/moore-threads-s180-graphics-card-touts-rtx-5080-class-performance-with-96gb-of-vram-new-high-end-chinese-gpu-promises-to-do-it-all-for-gaming-and-local-ai"
     },
     {
+      "also_covered_by": [],
       "authors": [
         "Basil Chatha"
       ],
@@ -432,6 +433,76 @@
       "url": "https://teale.com"
     },
     {
+      "authors": [
+        "swyx .ai"
+      ],
+      "canonical_url": "https://latent.space/p/ainews-alibaba-ships-the-3-image-model-and-the-1-tts-model-qwen-image-3-5-and-qwen-audio-4-but-no-lo",
+      "cluster_sources": [
+        "Latent Space"
+      ],
+      "description": "December 30, 2026 — Qwen Image 3.5 and Audio 4 TTS",
+      "event_cluster_id": "c35b107a1ee4",
+      "fetched_at": "2026-12-31T12:39:15Z",
+      "id": "c35b107a1ee42b691858",
+      "image_url": "",
+      "is_breaking": false,
+      "is_long_read": true,
+      "is_must_read": true,
+      "published_at": "2026-12-31T06:33:49Z",
+      "research_track": "",
+      "score": 16,
+      "score_reasons": [
+        "high source",
+        "published within 24 hours",
+        "major-event keyword: model",
+        "long-read source"
+      ],
+      "section": "long_reads",
+      "source_category": "long-read",
+      "source_id": "latent_space",
+      "source_name": "Latent Space",
+      "title": "[AINews] Alibaba ships the #3 Image model (and the #1 TTS model): Qwen Image 3.5 and Qwen Audio 4... but no longer open",
+      "url": "https://latent.space/p/ainews-alibaba-ships-the-3-image-model-and-the-1-tts-model-qwen-image-3-5-and-qwen-audio-4-but-no-lo"
+    },
+    {
+      "authors": [
+        "Johannes Roth",
+        "Josefine Zerbe",
+        "Heiko H. Schütt",
+        "Colin Conwell",
+        "Nikolaus Kriegeskorte",
+        "Martin N. Hebart",
+        "Tal Golan"
+      ],
+      "canonical_url": "https://arxiv.org/abs/2612.48753v1",
+      "cluster_sources": [
+        "arXiv - Medical AI and Neuroimaging"
+      ],
+      "description": "Deep neural networks have emerged as powerful models of human cortical representation, and comparing their predictions with brain responses promises to reveal the computational principles underlying neural processing. However, even...",
+      "event_cluster_id": "1dcfd62bfe05",
+      "fetched_at": "2026-12-31T12:39:15Z",
+      "id": "1dcfd62bfe05d4974590",
+      "image_url": "",
+      "is_breaking": false,
+      "is_long_read": false,
+      "is_must_read": true,
+      "published_at": "2026-12-30T16:13:58Z",
+      "research_track": "medical_neuroimaging",
+      "score": 16,
+      "score_reasons": [
+        "medium source",
+        "published within 24 hours",
+        "major-event keyword: model",
+        "research relevance: PET"
+      ],
+      "section": "medical_neuroimaging",
+      "source_category": "research",
+      "source_id": "arxiv_medical_neuro",
+      "source_name": "arXiv - Medical AI and Neuroimaging",
+      "title": "Discrimination-guided experiments reveal hidden differences among competing models of human visual cortex",
+      "url": "https://arxiv.org/abs/2612.48753v1"
+    },
+    {
       "also_covered_by": [],
       "authors": [
         "Xiangru Jian",
@@ -470,165 +541,95 @@
       "url": "https://arxiv.org/abs/2612.47105v1"
     },
     {
-      "also_covered_by": [],
       "authors": [
-        "Chulong Zhang",
-        "Chenghao Qiu",
-        "Feiyang Du",
-        "Zhenyu Yang"
+        "J_Shelby_J"
       ],
-      "canonical_url": "https://arxiv.org/abs/2612.45907v1",
+      "canonical_url": "https://news.ycombinator.com/item?id=51128386",
       "cluster_sources": [
-        "arXiv - Medical AI and Neuroimaging"
+        "Hacker News"
       ],
-      "description": "Classical medical image classifiers typically learn from a fixed set of measurements. We investigated whether large language models (LLMs) could design the measurements themselves and produce classical predictors competitive with modern...",
-      "event_cluster_id": "84fbc5a31d72",
-      "fetched_at": "2026-12-30T03:42:14Z",
-      "id": "84fbc5a31d724f809e87",
+      "description": "Hacker News discussion",
+      "event_cluster_id": "2c538050095f",
+      "fetched_at": "2026-12-31T03:50:19Z",
+      "id": "hn-51128386",
       "image_url": "",
       "is_breaking": false,
       "is_long_read": false,
-      "is_must_read": true,
-      "published_at": "2026-12-29T04:24:12Z",
-      "research_track": "medical_neuroimaging",
-      "score": 16,
-      "score_reasons": [
-        "medium source",
-        "published within 24 hours",
-        "major-event keyword: model",
-        "research relevance: PET, medical image"
-      ],
-      "section": "medical_neuroimaging",
-      "source_category": "research",
-      "source_id": "arxiv_medical_neuro",
-      "source_name": "arXiv - Medical AI and Neuroimaging",
-      "title": "MedRule: Rethinking rule-based medical image analysis in the era of large language models",
-      "url": "https://arxiv.org/abs/2612.45907v1"
-    },
-    {
-      "also_covered_by": [],
-      "authors": [
-        "Matthew King"
-      ],
-      "canonical_url": "https://www.technologyreview.com/2026/12/29/1154954/four-predictions-for-cybersecurity-in-2027",
-      "cluster_sources": [
-        "MIT Technology Review - Artificial Intelligence"
-      ],
-      "description": "In the final stretch of 2026, it seemed like every day brought news of another outage, breach, vulnerability, or cyberattack. Not even the world’s biggest companies or government agencies were immune. Over a single week in November,...",
-      "event_cluster_id": "3c17f70106dd",
-      "fetched_at": "2026-12-29T12:58:36Z",
-      "id": "3c17f70106ddce439a28",
-      "image_url": "",
-      "is_breaking": false,
-      "is_long_read": true,
       "is_must_read": false,
-      "published_at": "2026-12-29T10:00:00Z",
+      "published_at": "2026-12-31T03:48:26Z",
       "research_track": "",
       "score": 15,
       "score_reasons": [
-        "high source",
+        "medium source",
         "published within 6 hours",
-        "major-event keyword: security"
+        "major-event keyword: inference",
+        "technical relevance: inference"
       ],
-      "section": "long_reads",
-      "source_category": "analysis",
-      "source_id": "mit_tr_ai",
-      "source_name": "MIT Technology Review - Artificial Intelligence",
-      "title": "Four predictions for cybersecurity in 2027",
-      "url": "https://www.technologyreview.com/2026/12/29/1154954/four-predictions-for-cybersecurity-in-2027"
+      "section": "ai_engineering",
+      "source_category": "community",
+      "source_id": "hacker_news",
+      "source_name": "Hacker News",
+      "title": "The state of Rust LLM inference",
+      "url": "https://news.ycombinator.com/item?id=51128386"
     },
     {
       "authors": [
-        "Awais Rauf",
-        "Ahmed Hasssan",
-        "Gabriel Weisz",
-        "Gregory Slabaugh"
+        "Song Fei",
+        "Tian Ye",
+        "Sicheng Yang",
+        "Wenxue Li",
+        "Lei Zhu"
       ],
-      "canonical_url": "https://arxiv.org/abs/2612.48287v1",
+      "canonical_url": "https://arxiv.org/abs/2612.49100v1",
       "cluster_sources": [
         "arXiv - Multimodal and Foundation Models"
       ],
-      "description": "As large language models (LLMs) based agents increasingly serve as interfaces for retrieving and reasoning over multimodal information, structured video descriptions offer an efficient textual representation of video content. Existing...",
-      "event_cluster_id": "51f9fbee1ccd",
-      "fetched_at": "2026-12-31T03:50:19Z",
-      "id": "51f9fbee1ccd121203ad",
+      "description": "Real-world photographs often exhibit interacting degradations, making restoration quality sensitive to the order of operations. For many restoration agents, planning with language or vision-language models and testing candidate tools...",
+      "event_cluster_id": "e5878244af87",
+      "fetched_at": "2026-12-31T12:39:15Z",
+      "id": "e5878244af87a881fa80",
       "image_url": "",
       "is_breaking": false,
       "is_long_read": false,
       "is_must_read": false,
-      "published_at": "2026-12-30T11:41:01Z",
+      "published_at": "2026-12-30T18:46:38Z",
       "research_track": "multimodal_foundation",
       "score": 14,
       "score_reasons": [
         "medium source",
         "published within 24 hours",
         "major-event keyword: model",
-        "technical relevance: multimodal, agent, reasoning"
+        "technical relevance: vision-language, agent"
       ],
       "section": "multimodal_foundation",
       "source_category": "research",
       "source_id": "arxiv_multimodal",
       "source_name": "arXiv - Multimodal and Foundation Models",
-      "title": "Segment-Level Reward Optimization for Temporally Grounded and Fine-Grained Video Descriptions",
-      "url": "https://arxiv.org/abs/2612.48287v1"
+      "title": "RestoreJev: Learning Agentic Image Restoration with System One Decisions",
+      "url": "https://arxiv.org/abs/2612.49100v1"
     },
     {
       "authors": [
-        "Ruiyi Yang",
-        "Du Yin",
-        "Zechen Li",
-        "Lihuan Li",
-        "Baiyu Chen",
-        "Jiru Wang",
-        "Imran Razzak",
-        "Hao Xue"
+        "Jianfeng Xiang",
+        "Sicheng Xu",
+        "Ruicheng Wang",
+        "Zelong Lv",
+        "Yue Dong",
+        "Jiaolong Yang"
       ],
-      "canonical_url": "https://arxiv.org/abs/2612.48281v1",
+      "canonical_url": "https://arxiv.org/abs/2612.49085v1",
       "cluster_sources": [
         "arXiv - Multimodal and Foundation Models"
       ],
-      "description": "When policies conflict, agents can perform worse with successful peer demonstrations than with no memory. A peer can show an agent what to check and then take an action the agent's policy forbids. We present FLEET, a training-free method...",
-      "event_cluster_id": "dac7b3eb75e4",
-      "fetched_at": "2026-12-31T03:50:19Z",
-      "id": "dac7b3eb75e46ae9f26f",
+      "description": "In the agent era, 3D creation is increasingly shifting from single-pass synthesis toward closed-loop workflows that flexibly compose generation, inspection, and modification. Existing 3D generative systems, however, typically rely on...",
+      "event_cluster_id": "18c4947045e0",
+      "fetched_at": "2026-12-31T12:39:15Z",
+      "id": "18c4947045e05cc4c7d9",
       "image_url": "",
       "is_breaking": false,
       "is_long_read": false,
       "is_must_read": false,
-      "published_at": "2026-12-30T11:38:29Z",
-      "research_track": "multimodal_foundation",
-      "score": 14,
-      "score_reasons": [
-        "medium source",
-        "published within 24 hours",
-        "major-event keyword: training",
-        "technical relevance: agent"
-      ],
-      "section": "multimodal_foundation",
-      "source_category": "research",
-      "source_id": "arxiv_multimodal",
-      "source_name": "arXiv - Multimodal and Foundation Models",
-      "title": "What Should LLM Agents Learn from Their Peers? Selective Experience Transfer with FLEET",
-      "url": "https://arxiv.org/abs/2612.48281v1"
-    },
-    {
-      "authors": [
-        "Niranjan Chebrolu",
-        "Kokil Jaidka"
-      ],
-      "canonical_url": "https://arxiv.org/abs/2612.48259v1",
-      "cluster_sources": [
-        "arXiv - Multimodal and Foundation Models"
-      ],
-      "description": "Language-model agents increasingly interact with one another, yet studies of multi-agent games assign roles or shared goals, leaving open which social structures agents build when coordination pays but is not required. We study 100...",
-      "event_cluster_id": "c57bed70f780",
-      "fetched_at": "2026-12-31T03:50:19Z",
-      "id": "c57bed70f78015ed67dc",
-      "image_url": "",
-      "is_breaking": false,
-      "is_long_read": false,
-      "is_must_read": false,
-      "published_at": "2026-12-30T11:22:30Z",
+      "published_at": "2026-12-30T18:43:11Z",
       "research_track": "multimodal_foundation",
       "score": 14,
       "score_reasons": [
@@ -641,80 +642,109 @@
       "source_category": "research",
       "source_id": "arxiv_multimodal",
       "source_name": "arXiv - Multimodal and Foundation Models",
-      "title": "Survivors: Coalitions, Brokers, and Double Agents in LLM Gameplay",
-      "url": "https://arxiv.org/abs/2612.48259v1"
+      "title": "A Unified 3D Generation Model for the Agent Era",
+      "url": "https://arxiv.org/abs/2612.49085v1"
     },
     {
       "authors": [
-        "Zengmao Wang",
-        "Wei Gao",
-        "Shuhan Sheng",
-        "Kaicheng Zhang",
-        "Run Wang",
-        "Qian Zhang",
-        "Guoli Wang"
+        "Anikait Singh",
+        "Chelsea Finn",
+        "Aviral Kumar",
+        "Rémi Munos"
       ],
-      "canonical_url": "https://arxiv.org/abs/2612.48247v1",
+      "canonical_url": "https://arxiv.org/abs/2612.49083v1",
       "cluster_sources": [
         "arXiv - Multimodal and Foundation Models"
       ],
-      "description": "Autonomous driving simulation requires changing the camera viewpoint or scene layout within a recorded driving scenario and generating realistic videos consistent with those interventions. Existing generative world models often lack a...",
-      "event_cluster_id": "b292f5036406",
-      "fetched_at": "2026-12-31T03:50:19Z",
-      "id": "b292f503640622f25360",
+      "description": "Large language model (LLM) agents are increasingly deployed in open-ended environments where task objectives are under-specified and no task-specific evaluator is available. Reinforcement learning (RL) and inference-time search have...",
+      "event_cluster_id": "f897b7b3dad7",
+      "fetched_at": "2026-12-31T12:39:15Z",
+      "id": "f897b7b3dad7e86a9239",
       "image_url": "",
       "is_breaking": false,
       "is_long_read": false,
       "is_must_read": false,
-      "published_at": "2026-12-30T11:16:32Z",
+      "published_at": "2026-12-30T18:41:28Z",
+      "research_track": "multimodal_foundation",
+      "score": 14,
+      "score_reasons": [
+        "medium source",
+        "published within 24 hours",
+        "major-event keyword: model, inference",
+        "technical relevance: agent, inference"
+      ],
+      "section": "multimodal_foundation",
+      "source_category": "research",
+      "source_id": "arxiv_multimodal",
+      "source_name": "arXiv - Multimodal and Foundation Models",
+      "title": "Meta-Rubrics: Learning to Discover Rubrics at Deployment for Efficient Task Adaptation",
+      "url": "https://arxiv.org/abs/2612.49083v1"
+    },
+    {
+      "authors": [
+        "Keyi Li",
+        "Ziao Xiao",
+        "Yufei Ma"
+      ],
+      "canonical_url": "https://arxiv.org/abs/2612.49068v1",
+      "cluster_sources": [
+        "arXiv - Multimodal and Foundation Models"
+      ],
+      "description": "Continuous diffusion and flow language models (CDLMs) achieve strong reasoning, coding, and instruction-following performance through iterative bidirectional refinement. However, in blockwise generation, waiting for each block to finish...",
+      "event_cluster_id": "2798ef1740f5",
+      "fetched_at": "2026-12-31T12:39:15Z",
+      "id": "2798ef1740f50d8f0d17",
+      "image_url": "",
+      "is_breaking": false,
+      "is_long_read": false,
+      "is_must_read": false,
+      "published_at": "2026-12-30T18:37:51Z",
       "research_track": "multimodal_foundation",
       "score": 14,
       "score_reasons": [
         "medium source",
         "published within 24 hours",
         "major-event keyword: model",
-        "technical relevance: agent"
+        "technical relevance: reasoning"
       ],
       "section": "multimodal_foundation",
       "source_category": "research",
       "source_id": "arxiv_multimodal",
       "source_name": "arXiv - Multimodal and Foundation Models",
-      "title": "CodeDrive: An Agentic Code World Model for Autonomous Driving",
-      "url": "https://arxiv.org/abs/2612.48247v1"
+      "title": "CD-Spec: Lossless Cross-Block Self-Speculative Decoding for Continuous Diffusion Language Models",
+      "url": "https://arxiv.org/abs/2612.49068v1"
     },
     {
       "authors": [
-        "Augusto B. Corrêa",
-        "André G. Pereira",
-        "Jendrik Seipp"
+        "Aditi Patodiya"
       ],
-      "canonical_url": "https://arxiv.org/abs/2612.48240v1",
+      "canonical_url": "https://arxiv.org/abs/2612.49058v1",
       "cluster_sources": [
         "arXiv - Multimodal and Foundation Models"
       ],
-      "description": "Automated planners rely on decades of algorithmic research and engineering. So far, large language models (LLMs) have helped planning mostly by generating plans directly or writing single components inside existing planners. In this...",
-      "event_cluster_id": "bf7ca65e78e2",
-      "fetched_at": "2026-12-31T03:50:19Z",
-      "id": "bf7ca65e78e245c0d5fe",
+      "description": "Template-generated reasoning benchmarks can state in each question the calculation it expects. We present an executable-reasoning pipeline for such benchmarks that calls no language model at prediction time. It identifies each question's...",
+      "event_cluster_id": "9c1b587d1671",
+      "fetched_at": "2026-12-31T12:39:15Z",
+      "id": "9c1b587d16714ee617a8",
       "image_url": "",
       "is_breaking": false,
       "is_long_read": false,
       "is_must_read": false,
-      "published_at": "2026-12-30T11:13:05Z",
+      "published_at": "2026-12-30T18:34:34Z",
       "research_track": "multimodal_foundation",
       "score": 14,
       "score_reasons": [
         "medium source",
         "published within 24 hours",
-        "major-event keyword: model",
-        "technical relevance: agent"
+        "major-event keyword: model, benchmark",
+        "technical relevance: reasoning"
       ],
       "section": "multimodal_foundation",
       "source_category": "research",
       "source_id": "arxiv_multimodal",
       "source_name": "arXiv - Multimodal and Foundation Models",
-      "title": "Automating Planning Research with AI Agents",
-      "url": "https://arxiv.org/abs/2612.48240v1"
+      "title": "Executable Financial Reasoning in the FinReason Cup: Program Induction and Rule-Based Audit Verification",
+      "url": "https://arxiv.org/abs/2612.49058v1"
     },
     {
       "also_covered_by": [],
@@ -778,6 +808,7 @@
       "url": "https://simonwillison.net/2026/Dec/30/amos-wenger"
     },
     {
+      "also_covered_by": [],
       "authors": [
         "Dmytro Klepachevskyi",
         "Markiian Leshchyshyn",
@@ -792,7 +823,7 @@
       ],
       "description": "Object re-identification (ReID) aims to retrieve images of the same instance across changes in viewpoint, illumination, background, and acquisition conditions. Most existing ReID pipelines are specialized to a narrow domain, such as...",
       "event_cluster_id": "50cb84588446",
-      "fetched_at": "2026-12-31T03:50:19Z",
+      "fetched_at": "2026-12-31T12:39:15Z",
       "id": "50cb8458844607e3f46e",
       "image_url": "",
       "is_breaking": false,
@@ -876,38 +907,6 @@
       "source_name": "Simon Willison",
       "title": "Datasette video advent calendar retrospective",
       "url": "https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective"
-    },
-    {
-      "also_covered_by": [],
-      "authors": [
-        "swyx .ai"
-      ],
-      "canonical_url": "https://latent.space/p/ainews-declaude",
-      "cluster_sources": [
-        "Latent Space"
-      ],
-      "description": "December 28, 2026 — Gergely Orosz uninstalls Claude Desktop. Three of the top four stories on Hacker News were about Anthropic.",
-      "event_cluster_id": "7d8995f5808e",
-      "fetched_at": "2026-12-30T03:42:14Z",
-      "id": "7d8995f5808e4cfb19c2",
-      "image_url": "",
-      "is_breaking": false,
-      "is_long_read": true,
-      "is_must_read": false,
-      "published_at": "2026-12-29T06:27:20Z",
-      "research_track": "",
-      "score": 13,
-      "score_reasons": [
-        "high source",
-        "published within 24 hours",
-        "long-read source"
-      ],
-      "section": "long_reads",
-      "source_category": "long-read",
-      "source_id": "latent_space",
-      "source_name": "Latent Space",
-      "title": "[AINews] #DeClaude — Developer sentiment toward Anthropic hits a new low... as $ANT passes $2 Trillion",
-      "url": "https://latent.space/p/ainews-declaude"
     },
     {
       "also_covered_by": [],
@@ -1061,125 +1060,16 @@
       "source_name": "TechCrunch AI",
       "title": "XPeng CEO says humanoid robots could become more profitable than its cars",
       "url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars"
-    },
-    {
-      "also_covered_by": [],
-      "authors": [
-        "Jing Wu",
-        "Yinan Wang",
-        "Xiaoyang Wang",
-        "Jiawei Huang",
-        "Shi Liu",
-        "Tiancheng Li",
-        "Han Wang"
-      ],
-      "canonical_url": "https://arxiv.org/abs/2612.46237v1",
-      "cluster_sources": [
-        "arXiv - Medical AI and Neuroimaging"
-      ],
-      "description": "Finite-temperature molecular dynamics requires accurate interatomic potentials and extensive sampling. Here we introduce DPA4-OpenMD, a universal machine-learning interatomic potential for such simulations. Its open training dataset,...",
-      "event_cluster_id": "a43b8773c0f5",
-      "fetched_at": "2026-12-30T03:42:14Z",
-      "id": "a43b8773c0f552732bdb",
-      "image_url": "",
-      "is_breaking": false,
-      "is_long_read": false,
-      "is_must_read": false,
-      "published_at": "2026-12-29T08:59:42Z",
-      "research_track": "medical_neuroimaging",
-      "score": 11,
-      "score_reasons": [
-        "medium source",
-        "published within 24 hours",
-        "major-event keyword: training"
-      ],
-      "section": "medical_neuroimaging",
-      "source_category": "research",
-      "source_id": "arxiv_medical_neuro",
-      "source_name": "arXiv - Medical AI and Neuroimaging",
-      "title": "Accurate and efficient finite-temperature molecular dynamics across materials with a universal interatomic potential",
-      "url": "https://arxiv.org/abs/2612.46237v1"
-    },
-    {
-      "also_covered_by": [],
-      "authors": [
-        "Xinyuan Hu",
-        "Liang Zhang",
-        "Han Zhang",
-        "Bingxue Du",
-        "Bei Zhu",
-        "Xuehao Gao",
-        "Tao Wei",
-        "Shijie Zhao"
-      ],
-      "canonical_url": "https://arxiv.org/abs/2612.46472v1",
-      "cluster_sources": [
-        "arXiv - Medical AI and Neuroimaging"
-      ],
-      "description": "Electroencephalography abnormalities can manifest as transient waveform changes or sustained rhythmic alterations, requiring representations that capture both temporal morphology and spectral structure. Auxiliary reconstruction can help...",
-      "event_cluster_id": "f96770c19f5b",
-      "fetched_at": "2026-12-31T03:50:19Z",
-      "id": "f96770c19f5ba829984a",
-      "image_url": "",
-      "is_breaking": false,
-      "is_long_read": false,
-      "is_must_read": false,
-      "published_at": "2026-12-29T12:06:55Z",
-      "research_track": "medical_neuroimaging",
-      "score": 9,
-      "score_reasons": [
-        "medium source",
-        "published within 48 hours",
-        "technical relevance: representation learning"
-      ],
-      "section": "medical_neuroimaging",
-      "source_category": "research",
-      "source_id": "arxiv_medical_neuro",
-      "source_name": "arXiv - Medical AI and Neuroimaging",
-      "title": "Bio-MATR: Rhythm-Aware Spectral Encoding and Sensitivity-Guided Reconstruction for EEG Representation Learning",
-      "url": "https://arxiv.org/abs/2612.46472v1"
-    },
-    {
-      "also_covered_by": [],
-      "authors": [
-        "Marius Schmitz",
-        "Lars Linsen"
-      ],
-      "canonical_url": "https://arxiv.org/abs/2612.46443v1",
-      "cluster_sources": [
-        "arXiv - Medical AI and Neuroimaging"
-      ],
-      "description": "The linearization of spatial data is usually driven by one of two design goals: space-filling curves (SFCs) favor spatial coherence, while seriation favors attribute coherence. We argue for a third goal, feature coherence: connected...",
-      "event_cluster_id": "e8fb01fd2822",
-      "fetched_at": "2026-12-30T03:42:14Z",
-      "id": "e8fb01fd282266bb9bdb",
-      "image_url": "",
-      "is_breaking": false,
-      "is_long_read": false,
-      "is_must_read": false,
-      "published_at": "2026-12-29T11:46:31Z",
-      "research_track": "medical_neuroimaging",
-      "score": 8,
-      "score_reasons": [
-        "medium source",
-        "published within 24 hours"
-      ],
-      "section": "medical_neuroimaging",
-      "source_category": "research",
-      "source_id": "arxiv_medical_neuro",
-      "source_name": "arXiv - Medical AI and Neuroimaging",
-      "title": "Feature-Aware Space-Filling Curves",
-      "url": "https://arxiv.org/abs/2612.46443v1"
     }
   ],
   "date_label": "Thursday, December 31, 2026",
-  "generated_at": "2026-12-31T03:50:19Z",
+  "generated_at": "2026-12-31T12:39:15Z",
   "summary": {
     "duplicates_removed": 0,
-    "failed_sources": 1,
-    "fetched_items": 200,
-    "retained_items": 35,
-    "successful_sources": 20
+    "failed_sources": 0,
+    "fetched_items": 208,
+    "retained_items": 32,
+    "successful_sources": 21
   },
   "timezone": "Asia/Bangkok"
 }
