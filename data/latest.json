@@ -1,76 +1,34 @@
 {
   "articles": [
     {
-      "also_covered_by": [],
-      "authors": [
-        "Latent.Space"
-      ],
-      "canonical_url": "https://latent.space/p/dailygram",
+      "authors": [],
+      "canonical_url": "https://simonwillison.net/2026/Dec/31/unkernel",
       "cluster_sources": [
-        "Latent Space"
+        "Simon Willison"
       ],
-      "description": "You ask a conference concierge which talk to go to next. It finds the right session and gives you the right room number. How long did you spend listening to dead air? Kwindla Hultman Kramer, co-founder of Daily and Head of Open Source at...",
-      "event_cluster_id": "ec7ba3446722",
-      "fetched_at": "2026-12-30T03:42:14Z",
-      "id": "ec7ba34467225292d500",
-      "image_url": "https://i.ytimg.com/vi/Qsw8ZwEOick/maxresdefault.jpg",
+      "description": "unkernel unkernel describes itself as \"a real Linux kernel, compiled to WebAssembly\". It's a new project from Pooya Parsa , who has serious open source credentials as maintainer/creator of Nitro , H3 , and UnJS . I've previously...",
+      "event_cluster_id": "716bb1da2d4d",
+      "fetched_at": "2027-01-01T03:58:51Z",
+      "id": "716bb1da2d4dc130f5e4",
+      "image_url": "",
       "is_breaking": true,
-      "is_long_read": true,
+      "is_long_read": false,
       "is_must_read": true,
-      "published_at": "2026-12-29T21:57:06Z",
+      "published_at": "2026-12-31T23:47:39Z",
       "research_track": "",
       "score": 19,
       "score_reasons": [
-        "high source",
+        "critical source",
         "published within 6 hours",
         "major-event keyword: open source",
-        "startup/product signal: open source",
-        "long-read source"
+        "startup/product signal: open source"
       ],
-      "section": "long_reads",
-      "source_category": "long-read",
-      "source_id": "latent_space",
-      "source_name": "Latent Space",
-      "title": "The Future of Computing Is a Conversation — Kwindla Hultman Kramer, Deepgram",
-      "url": "https://latent.space/p/dailygram"
-    },
-    {
-      "also_covered_by": [],
-      "authors": [
-        "Siddhant Ujjain",
-        "Vaibhav Kagathara",
-        "Pooja Singh",
-        "Tapan Gandhi",
-        "Sandeep Kumar"
-      ],
-      "canonical_url": "https://arxiv.org/abs/2612.46307v1",
-      "cluster_sources": [
-        "arXiv - Medical AI and Neuroimaging"
-      ],
-      "description": "EEG-based dementia classification often degrades under clinically realistic subject-wise evaluation due to non-stationarity and large inter-subject variability. A key modeling limitation is relation compression: many EEG-GNN pipelines...",
-      "event_cluster_id": "553473d3d199",
-      "fetched_at": "2026-12-30T03:42:14Z",
-      "id": "553473d3d19935415ab3",
-      "image_url": "",
-      "is_breaking": false,
-      "is_long_read": false,
-      "is_must_read": true,
-      "published_at": "2026-12-29T09:51:17Z",
-      "research_track": "medical_neuroimaging",
-      "score": 19,
-      "score_reasons": [
-        "medium source",
-        "published within 24 hours",
-        "major-event keyword: model",
-        "research relevance: dementia",
-        "technical relevance: serving, evaluation"
-      ],
-      "section": "medical_neuroimaging",
-      "source_category": "research",
-      "source_id": "arxiv_medical_neuro",
-      "source_name": "arXiv - Medical AI and Neuroimaging",
-      "title": "ST-BiT: Spatio-Temporal Bipartite Transformer Network for Interaction-Preserving EEG-Based Dementia Subtyping",
-      "url": "https://arxiv.org/abs/2612.46307v1"
+      "section": "ai_engineering",
+      "source_category": "engineering",
+      "source_id": "simon_willison",
+      "source_name": "Simon Willison",
+      "title": "unkernel",
+      "url": "https://simonwillison.net/2026/Dec/31/unkernel"
     },
     {
       "also_covered_by": [],
@@ -173,6 +131,35 @@
       "source_name": "TechCrunch AI",
       "title": "2026 was the year AI pace-quitting became a thing",
       "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing"
+    },
+    {
+      "authors": [],
+      "canonical_url": "https://simonwillison.net/2026/Dec/31/grok-5-river-1",
+      "cluster_sources": [
+        "Simon Willison"
+      ],
+      "description": "It's the last day of 2026 and two separate labs are rushing out one last model. SpaceX Super Intelligence (they embraced the \"SI\" embarrassment by renaming from SpaceXSI earlier this year - the name switched in their Terms of Service on...",
+      "event_cluster_id": "1ccd002b76f4",
+      "fetched_at": "2027-01-01T03:58:51Z",
+      "id": "1ccd002b76f4572a309a",
+      "image_url": "https://static.simonwillison.net/static/2026/grok-5-pelican.webp",
+      "is_breaking": false,
+      "is_long_read": false,
+      "is_must_read": true,
+      "published_at": "2026-12-31T23:33:36Z",
+      "research_track": "",
+      "score": 17,
+      "score_reasons": [
+        "critical source",
+        "published within 6 hours",
+        "major-event keyword: model"
+      ],
+      "section": "ai_engineering",
+      "source_category": "engineering",
+      "source_id": "simon_willison",
+      "source_name": "Simon Willison",
+      "title": "Grok 5 and River-1-Base",
+      "url": "https://simonwillison.net/2026/Dec/31/grok-5-river-1"
     },
     {
       "authors": [
@@ -303,70 +290,6 @@
       "url": "https://simonwillison.net/2026/Dec/30/helen-toner"
     },
     {
-      "also_covered_by": [],
-      "authors": [],
-      "canonical_url": "https://simonwillison.net/2026/Dec/30/jarvis",
-      "cluster_sources": [
-        "Simon Willison"
-      ],
-      "description": "Using OpenAI's Skydive to voice control Bambu Studio on my Mac, describing a simple 3D object out loud which it then models and sends to the printer , is the most Tony Stark Jarvis experience I've ever had. Tags: generative-ai , openai ,...",
-      "event_cluster_id": "7576effde48e",
-      "fetched_at": "2026-12-30T03:42:14Z",
-      "id": "7576effde48e39524747",
-      "image_url": "",
-      "is_breaking": false,
-      "is_long_read": false,
-      "is_must_read": true,
-      "published_at": "2026-12-30T01:28:11Z",
-      "research_track": "",
-      "score": 17,
-      "score_reasons": [
-        "critical source",
-        "published within 6 hours",
-        "major-event keyword: model"
-      ],
-      "section": "ai_engineering",
-      "source_category": "engineering",
-      "source_id": "simon_willison",
-      "source_name": "Simon Willison",
-      "title": "Jarvis",
-      "url": "https://simonwillison.net/2026/Dec/30/jarvis"
-    },
-    {
-      "also_covered_by": [],
-      "authors": [
-        "Kirsten Korosec",
-        "Zack Whittaker"
-      ],
-      "canonical_url": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026",
-      "cluster_sources": [
-        "TechCrunch AI"
-      ],
-      "description": "Below is a list of some of our favorites that covered cybersecurity and defense, AI, EVs and autonomous vehicles, venture capital, and climate tech.",
-      "event_cluster_id": "38c697830291",
-      "fetched_at": "2026-12-30T03:42:14Z",
-      "id": "38c697830291ac26fc78",
-      "image_url": "",
-      "is_breaking": false,
-      "is_long_read": false,
-      "is_must_read": true,
-      "published_at": "2026-12-29T23:23:56Z",
-      "research_track": "",
-      "score": 17,
-      "score_reasons": [
-        "high source",
-        "published within 6 hours",
-        "major-event keyword: security",
-        "startup/product signal: API"
-      ],
-      "section": "ai_engineering",
-      "source_category": "industry",
-      "source_id": "techcrunch_ai",
-      "source_name": "TechCrunch AI",
-      "title": "We dug, we pestered, we published: our favorite scoops of 2026",
-      "url": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026"
-    },
-    {
       "authors": [
         "taylorhou"
       ],
@@ -400,38 +323,79 @@
       "url": "https://teale.com"
     },
     {
-      "also_covered_by": [],
       "authors": [
-        "shreyasfadnavis"
+        "Lauren Forristal",
+        "TechCrunch Staff"
       ],
-      "canonical_url": "https://research.bioscope.ai/posts/agentic-weight-space-pruning",
+      "canonical_url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it",
       "cluster_sources": [
-        "Hacker News"
+        "TechCrunch AI"
       ],
-      "description": "Hacker News discussion",
-      "event_cluster_id": "8182522d5b78",
-      "fetched_at": "2026-12-28T21:05:27Z",
-      "id": "hn-51093726",
+      "description": "From Apple's repeatedly delayed Siri AI to OpenAI's messy \"super app\" launch, here's a look at the AI projects that shut down or missed expectations.",
+      "event_cluster_id": "34c9f6034f0e",
+      "fetched_at": "2027-01-01T03:58:51Z",
+      "id": "34c9f6034f0eee03a4c5",
       "image_url": "",
       "is_breaking": false,
       "is_long_read": false,
       "is_must_read": true,
-      "published_at": "2026-12-28T20:29:28Z",
+      "published_at": "2026-12-31T18:30:00Z",
       "research_track": "",
-      "score": 17,
+      "score": 16,
       "score_reasons": [
-        "medium source",
-        "published within 6 hours",
-        "major-event keyword: model",
-        "technical relevance: agent",
-        "startup/product signal: Show HN"
+        "high source",
+        "published within 24 hours",
+        "major-event keyword: launch",
+        "startup/product signal: startup"
       ],
       "section": "startup_product",
-      "source_category": "community",
-      "source_id": "hacker_news",
-      "source_name": "Hacker News",
-      "title": "Show HN: Weight-space pruning - LLM agents prune models by editing weights",
-      "url": "https://research.bioscope.ai/posts/agentic-weight-space-pruning"
+      "source_category": "industry",
+      "source_id": "techcrunch_ai",
+      "source_name": "TechCrunch AI",
+      "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
+      "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it"
+    },
+    {
+      "also_covered_by": [
+        "arXiv - Multimodal and Foundation Models"
+      ],
+      "authors": [
+        "Yufeng Jiang",
+        "Mengfan Li",
+        "Ge Ren",
+        "Yuanpeng Zhang",
+        "Fan Zhang",
+        "Qingpei Lai",
+        "Yao Lu",
+        "Tian Li"
+      ],
+      "canonical_url": "https://arxiv.org/abs/2612.50210v1",
+      "cluster_sources": [
+        "arXiv - Medical AI and Neuroimaging"
+      ],
+      "description": "Precision oncology in breast cancer relies on molecular profiling, which is costly and slow, whereas pretreatment DCE-MRI is routine yet carries only indirect molecular signals. Learning using privileged information (LUPI) can use paired...",
+      "event_cluster_id": "ac851e6caeec",
+      "fetched_at": "2027-01-01T03:58:51Z",
+      "id": "ac851e6caeec0085f7f1",
+      "image_url": "",
+      "is_breaking": false,
+      "is_long_read": false,
+      "is_must_read": false,
+      "published_at": "2026-12-31T10:41:02Z",
+      "research_track": "medical_neuroimaging",
+      "score": 16,
+      "score_reasons": [
+        "medium source",
+        "published within 24 hours",
+        "research relevance: MRI",
+        "covered by multiple configured sources"
+      ],
+      "section": "medical_neuroimaging",
+      "source_category": "research",
+      "source_id": "arxiv_medical_neuro",
+      "source_name": "arXiv - Medical AI and Neuroimaging",
+      "title": "Learn Beyond Shortcuts, Teach With Selectivity: Multi-Omics Privileged Learning for Multitask Precision Oncology in Breast Cancer",
+      "url": "https://arxiv.org/abs/2612.50210v1"
     },
     {
       "also_covered_by": [],
@@ -444,7 +408,7 @@
       ],
       "description": "December 30, 2026 — Qwen Image 3.5 and Audio 4 TTS",
       "event_cluster_id": "c35b107a1ee4",
-      "fetched_at": "2026-12-31T18:04:44Z",
+      "fetched_at": "2027-01-01T03:58:51Z",
       "id": "c35b107a1ee42b691858",
       "image_url": "",
       "is_breaking": false,
@@ -504,44 +468,6 @@
       "source_name": "arXiv - Medical AI and Neuroimaging",
       "title": "Discrimination-guided experiments reveal hidden differences among competing models of human visual cortex",
       "url": "https://arxiv.org/abs/2612.48753v1"
-    },
-    {
-      "also_covered_by": [],
-      "authors": [
-        "Xiangru Jian",
-        "Zhiang Wu",
-        "Lingwei Gu",
-        "Wei Pang",
-        "Jimmy Lin",
-        "Hong Zhang"
-      ],
-      "canonical_url": "https://arxiv.org/abs/2612.47105v1",
-      "cluster_sources": [
-        "arXiv - Multimodal and Foundation Models"
-      ],
-      "description": "Computer-use agents (CUAs) alternate between multimodal LLM calls and post-action waits for the graphical interface to update. Existing CUAs generate repetitive outputs during decoding and rely on fixed post-action delays, making them...",
-      "event_cluster_id": "8cc368fda1c9",
-      "fetched_at": "2026-12-30T17:57:30Z",
-      "id": "8cc368fda1c980948513",
-      "image_url": "",
-      "is_breaking": false,
-      "is_long_read": false,
-      "is_must_read": true,
-      "published_at": "2026-12-29T18:18:49Z",
-      "research_track": "multimodal_foundation",
-      "score": 16,
-      "score_reasons": [
-        "medium source",
-        "published within 24 hours",
-        "research relevance: PET",
-        "technical relevance: multimodal, agent"
-      ],
-      "section": "multimodal_foundation",
-      "source_category": "research",
-      "source_id": "arxiv_multimodal",
-      "source_name": "arXiv - Multimodal and Foundation Models",
-      "title": "EchoCUA: Accelerating Computer-Use Agents with Lossless Speculation on Tokens and Screenshots",
-      "url": "https://arxiv.org/abs/2612.47105v1"
     },
     {
       "authors": [
@@ -608,183 +534,309 @@
       "url": "https://news.ycombinator.com/item?id=51128386"
     },
     {
-      "also_covered_by": [],
       "authors": [
-        "Song Fei",
-        "Tian Ye",
-        "Sicheng Yang",
-        "Wenxue Li",
-        "Lei Zhu"
+        "swyx .ai"
       ],
-      "canonical_url": "https://arxiv.org/abs/2612.49100v1",
+      "canonical_url": "https://latent.space/p/ainews-grok-5",
       "cluster_sources": [
-        "arXiv - Multimodal and Foundation Models"
+        "Latent Space"
       ],
-      "description": "Real-world photographs often exhibit interacting degradations, making restoration quality sensitive to the order of operations. For many restoration agents, planning with language or vision-language models and testing candidate tools...",
-      "event_cluster_id": "e5878244af87",
-      "fetched_at": "2026-12-31T18:04:44Z",
-      "id": "e5878244af87a881fa80",
+      "description": "December 31, 2026 — Grok 5 takes #1 on FrontierRSI. Would it still win if we dropped the four tasks Claude refused?",
+      "event_cluster_id": "efc7735ea2f7",
+      "fetched_at": "2027-01-01T03:58:51Z",
+      "id": "efc7735ea2f7f5ed0cd1",
+      "image_url": "",
+      "is_breaking": false,
+      "is_long_read": true,
+      "is_must_read": false,
+      "published_at": "2027-01-01T02:03:22Z",
+      "research_track": "",
+      "score": 14,
+      "score_reasons": [
+        "high source",
+        "published within 6 hours",
+        "long-read source"
+      ],
+      "section": "long_reads",
+      "source_category": "long-read",
+      "source_id": "latent_space",
+      "source_name": "Latent Space",
+      "title": "[AINews] Grok 5 beats Neon, puts SpaceXSI back on the frontier: #3 overall, #1 in knowledge work and AI research",
+      "url": "https://latent.space/p/ainews-grok-5"
+    },
+    {
+      "authors": [],
+      "canonical_url": "https://simonwillison.net/2027/Jan/1/ben-collins",
+      "cluster_sources": [
+        "Simon Willison"
+      ],
+      "description": "The best New Years Resolution I ever had was the year when I vowed if an article, song, joke, painting, TV show, movie, or anything moved me in some new or real way, I'd make a real effort to reach out to that person and let them know it...",
+      "event_cluster_id": "791bba1623b3",
+      "fetched_at": "2027-01-01T03:58:51Z",
+      "id": "791bba1623b3285366bc",
       "image_url": "",
       "is_breaking": false,
       "is_long_read": false,
       "is_must_read": false,
-      "published_at": "2026-12-30T18:46:38Z",
+      "published_at": "2027-01-01T01:39:12Z",
+      "research_track": "",
+      "score": 14,
+      "score_reasons": [
+        "critical source",
+        "published within 6 hours"
+      ],
+      "section": "ai_engineering",
+      "source_category": "engineering",
+      "source_id": "simon_willison",
+      "source_name": "Simon Willison",
+      "title": "Quoting Ben Collins",
+      "url": "https://simonwillison.net/2027/Jan/1/ben-collins"
+    },
+    {
+      "authors": [
+        "Zhiyan Wang",
+        "Xinyi Xu"
+      ],
+      "canonical_url": "https://arxiv.org/abs/2612.50264v1",
+      "cluster_sources": [
+        "arXiv - Multimodal and Foundation Models"
+      ],
+      "description": "A time series foundation model may have seen the years used to evaluate it, yet the short window after its cutoff can give a misleading picture of long-run performance. We learn the model's behavior from its forecasts on that window and...",
+      "event_cluster_id": "752328907230",
+      "fetched_at": "2027-01-01T03:58:51Z",
+      "id": "752328907230ccae9256",
+      "image_url": "",
+      "is_breaking": false,
+      "is_long_read": false,
+      "is_must_read": false,
+      "published_at": "2026-12-31T11:20:14Z",
       "research_track": "multimodal_foundation",
       "score": 14,
       "score_reasons": [
         "medium source",
         "published within 24 hours",
         "major-event keyword: model",
-        "technical relevance: vision-language, agent"
+        "technical relevance: foundation model"
       ],
       "section": "multimodal_foundation",
       "source_category": "research",
       "source_id": "arxiv_multimodal",
       "source_name": "arXiv - Multimodal and Foundation Models",
-      "title": "RestoreJev: Learning Agentic Image Restoration with System One Decisions",
-      "url": "https://arxiv.org/abs/2612.49100v1"
+      "title": "Distill, Then Backtest: Evaluating Time Series Foundation Models on Years They May Have Seen",
+      "url": "https://arxiv.org/abs/2612.50264v1"
     },
     {
-      "also_covered_by": [],
       "authors": [
-        "Jianfeng Xiang",
-        "Sicheng Xu",
-        "Ruicheng Wang",
-        "Zelong Lv",
-        "Yue Dong",
-        "Jiaolong Yang"
+        "Wenjie Xiao",
+        "Xinhong Duan",
+        "Sicheng He",
+        "Qingren Zhang",
+        "Biyu Zhou",
+        "Dongqin Liu",
+        "Wei Mi",
+        "Hongbin Shi"
       ],
-      "canonical_url": "https://arxiv.org/abs/2612.49085v1",
+      "canonical_url": "https://arxiv.org/abs/2612.50228v1",
       "cluster_sources": [
         "arXiv - Multimodal and Foundation Models"
       ],
-      "description": "In the agent era, 3D creation is increasingly shifting from single-pass synthesis toward closed-loop workflows that flexibly compose generation, inspection, and modification. Existing 3D generative systems, however, typically rely on...",
-      "event_cluster_id": "18c4947045e0",
-      "fetched_at": "2026-12-31T18:04:44Z",
-      "id": "18c4947045e05cc4c7d9",
+      "description": "The integration of AI agents into information systems introduces attack surfaces where agent safety failures and software vulnerabilities can interact across system components. Existing benchmarks largely evaluate these risks in...",
+      "event_cluster_id": "7fb6d43986a8",
+      "fetched_at": "2027-01-01T03:58:51Z",
+      "id": "7fb6d43986a88fb6b260",
       "image_url": "",
       "is_breaking": false,
       "is_long_read": false,
       "is_must_read": false,
-      "published_at": "2026-12-30T18:43:11Z",
+      "published_at": "2026-12-31T10:50:24Z",
       "research_track": "multimodal_foundation",
       "score": 14,
       "score_reasons": [
         "medium source",
         "published within 24 hours",
-        "major-event keyword: model",
+        "major-event keyword: benchmark, safety, security",
         "technical relevance: agent"
       ],
       "section": "multimodal_foundation",
       "source_category": "research",
       "source_id": "arxiv_multimodal",
       "source_name": "arXiv - Multimodal and Foundation Models",
-      "title": "A Unified 3D Generation Model for the Agent Era",
-      "url": "https://arxiv.org/abs/2612.49085v1"
+      "title": "Safety $\\times$ Security: AgentS$^2$Range for Evaluating Long-Horizon Cyber Attacks on Agent-based Systems",
+      "url": "https://arxiv.org/abs/2612.50228v1"
     },
     {
-      "also_covered_by": [],
       "authors": [
-        "Anikait Singh",
-        "Chelsea Finn",
-        "Aviral Kumar",
-        "Rémi Munos"
+        "Chao Pan"
       ],
-      "canonical_url": "https://arxiv.org/abs/2612.49083v1",
+      "canonical_url": "https://arxiv.org/abs/2612.50211v1",
       "cluster_sources": [
         "arXiv - Multimodal and Foundation Models"
       ],
-      "description": "Large language model (LLM) agents are increasingly deployed in open-ended environments where task objectives are under-specified and no task-specific evaluator is available. Reinforcement learning (RL) and inference-time search have...",
-      "event_cluster_id": "f897b7b3dad7",
-      "fetched_at": "2026-12-31T18:04:44Z",
-      "id": "f897b7b3dad7e86a9239",
+      "description": "Large Reasoning Models (LRMs) solve complex problems through extended chains of thought. However, variable-length decoding exposes serving systems to Reasoning Denial-of-Service (Reasoning-DoS) attacks, where prompt-only inputs inflate...",
+      "event_cluster_id": "b4e402bd45a8",
+      "fetched_at": "2027-01-01T03:58:51Z",
+      "id": "b4e402bd45a80c09a2c7",
       "image_url": "",
       "is_breaking": false,
       "is_long_read": false,
       "is_must_read": false,
-      "published_at": "2026-12-30T18:41:28Z",
-      "research_track": "multimodal_foundation",
-      "score": 14,
-      "score_reasons": [
-        "medium source",
-        "published within 24 hours",
-        "major-event keyword: model, inference",
-        "technical relevance: agent, inference"
-      ],
-      "section": "multimodal_foundation",
-      "source_category": "research",
-      "source_id": "arxiv_multimodal",
-      "source_name": "arXiv - Multimodal and Foundation Models",
-      "title": "Meta-Rubrics: Learning to Discover Rubrics at Deployment for Efficient Task Adaptation",
-      "url": "https://arxiv.org/abs/2612.49083v1"
-    },
-    {
-      "also_covered_by": [],
-      "authors": [
-        "Keyi Li",
-        "Ziao Xiao",
-        "Yufei Ma"
-      ],
-      "canonical_url": "https://arxiv.org/abs/2612.49068v1",
-      "cluster_sources": [
-        "arXiv - Multimodal and Foundation Models"
-      ],
-      "description": "Continuous diffusion and flow language models (CDLMs) achieve strong reasoning, coding, and instruction-following performance through iterative bidirectional refinement. However, in blockwise generation, waiting for each block to finish...",
-      "event_cluster_id": "2798ef1740f5",
-      "fetched_at": "2026-12-31T18:04:44Z",
-      "id": "2798ef1740f50d8f0d17",
-      "image_url": "",
-      "is_breaking": false,
-      "is_long_read": false,
-      "is_must_read": false,
-      "published_at": "2026-12-30T18:37:51Z",
+      "published_at": "2026-12-31T10:41:20Z",
       "research_track": "multimodal_foundation",
       "score": 14,
       "score_reasons": [
         "medium source",
         "published within 24 hours",
         "major-event keyword: model",
-        "technical relevance: reasoning"
+        "technical relevance: reasoning, serving"
       ],
       "section": "multimodal_foundation",
       "source_category": "research",
       "source_id": "arxiv_multimodal",
       "source_name": "arXiv - Multimodal and Foundation Models",
-      "title": "CD-Spec: Lossless Cross-Block Self-Speculative Decoding for Continuous Diffusion Language Models",
-      "url": "https://arxiv.org/abs/2612.49068v1"
+      "title": "Backstop First: Empirical Failure Modes of Reasoning-DoS Defenses and the Role of Deterministic Caps",
+      "url": "https://arxiv.org/abs/2612.50211v1"
     },
     {
-      "also_covered_by": [],
       "authors": [
-        "Aditi Patodiya"
+        "Quan Liu",
+        "Weihao Xuan",
+        "Junjue Wang",
+        "Naoto Yokoya",
+        "Ling Shao",
+        "Shijian Lu"
       ],
-      "canonical_url": "https://arxiv.org/abs/2612.49058v1",
+      "canonical_url": "https://arxiv.org/abs/2612.50188v1",
       "cluster_sources": [
         "arXiv - Multimodal and Foundation Models"
       ],
-      "description": "Template-generated reasoning benchmarks can state in each question the calculation it expects. We present an executable-reasoning pipeline for such benchmarks that calls no language model at prediction time. It identifies each question's...",
-      "event_cluster_id": "9c1b587d1671",
-      "fetched_at": "2026-12-31T18:04:44Z",
-      "id": "9c1b587d16714ee617a8",
+      "description": "Reliable 3D grounding requires large multimodal models (LMMs) to base their predictions on the visual evidence present in the point cloud. However, existing 3D LMMs tend to be dominated by language priors and dataset-level correlations,...",
+      "event_cluster_id": "ccca51922fc1",
+      "fetched_at": "2027-01-01T03:58:51Z",
+      "id": "ccca51922fc1b2ac2b20",
       "image_url": "",
       "is_breaking": false,
       "is_long_read": false,
       "is_must_read": false,
-      "published_at": "2026-12-30T18:34:34Z",
+      "published_at": "2026-12-31T10:19:30Z",
       "research_track": "multimodal_foundation",
       "score": 14,
       "score_reasons": [
         "medium source",
         "published within 24 hours",
         "major-event keyword: model, benchmark",
-        "technical relevance: reasoning"
+        "technical relevance: multimodal"
       ],
       "section": "multimodal_foundation",
       "source_category": "research",
       "source_id": "arxiv_multimodal",
       "source_name": "arXiv - Multimodal and Foundation Models",
-      "title": "Executable Financial Reasoning in the FinReason Cup: Program Induction and Rule-Based Audit Verification",
-      "url": "https://arxiv.org/abs/2612.49058v1"
+      "title": "CounterGround3D: Probing and Improving 3D LMM Grounding with a Counterfactual Intervention Benchmark",
+      "url": "https://arxiv.org/abs/2612.50188v1"
+    },
+    {
+      "authors": [
+        "Shrinidhi Sridhar",
+        "Adinath Madhavrao Dukre",
+        "Imran Razzak"
+      ],
+      "canonical_url": "https://arxiv.org/abs/2612.50182v1",
+      "cluster_sources": [
+        "arXiv - Multimodal and Foundation Models"
+      ],
+      "description": "Large vision-language models (LVLMs) often report findings unsupported by the reference report. Decoding methods counter this by contrasting the real and a perturbed image during generation, but we find this contrast is at chance at the...",
+      "event_cluster_id": "aa1be0d632f1",
+      "fetched_at": "2027-01-01T03:58:51Z",
+      "id": "aa1be0d632f1f9bdaa1b",
+      "image_url": "",
+      "is_breaking": false,
+      "is_long_read": false,
+      "is_must_read": false,
+      "published_at": "2026-12-31T10:17:21Z",
+      "research_track": "multimodal_foundation",
+      "score": 14,
+      "score_reasons": [
+        "medium source",
+        "published within 24 hours",
+        "major-event keyword: model",
+        "technical relevance: vision-language, VLM"
+      ],
+      "section": "multimodal_foundation",
+      "source_category": "research",
+      "source_id": "arxiv_multimodal",
+      "source_name": "arXiv - Multimodal and Foundation Models",
+      "title": "SecondLook: Post-Hoc Self-Verification of Radiology Reports Generated by Vision-Language Models",
+      "url": "https://arxiv.org/abs/2612.50182v1"
+    },
+    {
+      "authors": [
+        "Guojun Zhu",
+        "Chaoqi Wu",
+        "Mingshuo Liu",
+        "Zexi Cai",
+        "Doudou Zhou"
+      ],
+      "canonical_url": "https://arxiv.org/abs/2612.50175v1",
+      "cluster_sources": [
+        "arXiv - Multimodal and Foundation Models"
+      ],
+      "description": "The power of a two-sample test depends on how observations are compared. Most existing tests fix this comparison in advance and miss differences it does not capture, or learn it from part of the sample, which leaves fewer observations...",
+      "event_cluster_id": "308a287f7855",
+      "fetched_at": "2027-01-01T03:58:51Z",
+      "id": "308a287f785523e9a326",
+      "image_url": "",
+      "is_breaking": false,
+      "is_long_read": false,
+      "is_must_read": false,
+      "published_at": "2026-12-31T10:11:52Z",
+      "research_track": "multimodal_foundation",
+      "score": 14,
+      "score_reasons": [
+        "medium source",
+        "published within 24 hours",
+        "major-event keyword: model",
+        "technical relevance: foundation model"
+      ],
+      "section": "multimodal_foundation",
+      "source_category": "research",
+      "source_id": "arxiv_multimodal",
+      "source_name": "arXiv - Multimodal and Foundation Models",
+      "title": "A Foundation Model for Two-Sample Testing",
+      "url": "https://arxiv.org/abs/2612.50175v1"
+    },
+    {
+      "authors": [
+        "Yiming Ma",
+        "Vicky Goh",
+        "Sebastien Ourselin",
+        "Michela Antonelli"
+      ],
+      "canonical_url": "https://arxiv.org/abs/2612.49350v1",
+      "cluster_sources": [
+        "arXiv - Medical AI and Neuroimaging"
+      ],
+      "description": "DINOv3's multi-crop recipe makes its continued self-supervised learning (SSL) costly on high-resolution medical images. We introduce PAVE (Paired Asymmetric Views for Efficient continued SSL), which eliminates local crops and pairs a...",
+      "event_cluster_id": "cc3fd33ba630",
+      "fetched_at": "2027-01-01T03:58:51Z",
+      "id": "cc3fd33ba6307119abc2",
+      "image_url": "",
+      "is_breaking": false,
+      "is_long_read": false,
+      "is_must_read": false,
+      "published_at": "2026-12-30T20:57:41Z",
+      "research_track": "medical_neuroimaging",
+      "score": 14,
+      "score_reasons": [
+        "medium source",
+        "published within 48 hours",
+        "research relevance: medical image",
+        "technical relevance: self-supervised, representation learning"
+      ],
+      "section": "medical_neuroimaging",
+      "source_category": "research",
+      "source_id": "arxiv_medical_neuro",
+      "source_name": "arXiv - Medical AI and Neuroimaging",
+      "title": "PAVE: Paired Asymmetric Views for Efficient and Unified Medical Image Representation Learning",
+      "url": "https://arxiv.org/abs/2612.49350v1"
     },
     {
       "also_covered_by": [],
@@ -819,101 +871,35 @@
       "url": "https://latent.space/p/ainews-gemini-4-breach"
     },
     {
-      "also_covered_by": [],
-      "authors": [],
-      "canonical_url": "https://simonwillison.net/2026/Dec/30/amos-wenger",
-      "cluster_sources": [
-        "Simon Willison"
-      ],
-      "description": "I did enjoy writing code by hand, just like I enjoyed arguing over the merits of zero-based indexing over one-based indexing, in my twenties. Your mileage may vary: you’re entitled to your own deeply held convictions no matter your age....",
-      "event_cluster_id": "2e3587f89715",
-      "fetched_at": "2026-12-30T03:42:14Z",
-      "id": "2e3587f8971567adad58",
-      "image_url": "",
-      "is_breaking": false,
-      "is_long_read": false,
-      "is_must_read": false,
-      "published_at": "2026-12-30T01:19:23Z",
-      "research_track": "",
-      "score": 14,
-      "score_reasons": [
-        "critical source",
-        "published within 6 hours"
-      ],
-      "section": "ai_engineering",
-      "source_category": "engineering",
-      "source_id": "simon_willison",
-      "source_name": "Simon Willison",
-      "title": "Quoting Amos Wenger",
-      "url": "https://simonwillison.net/2026/Dec/30/amos-wenger"
-    },
-    {
-      "also_covered_by": [],
       "authors": [
-        "Dmytro Klepachevskyi",
-        "Markiian Leshchyshyn",
-        "Alexander Wong",
-        "Ashkan Ebadi",
-        "Sirisha Rambhatla",
-        "Yuhao Chen"
+        "Latent.Space"
       ],
-      "canonical_url": "https://arxiv.org/abs/2612.47441v1",
+      "canonical_url": "https://latent.space/p/2026-recap",
       "cluster_sources": [
-        "arXiv - Medical AI and Neuroimaging"
+        "Latent Space"
       ],
-      "description": "Object re-identification (ReID) aims to retrieve images of the same instance across changes in viewpoint, illumination, background, and acquisition conditions. Most existing ReID pipelines are specialized to a narrow domain, such as...",
-      "event_cluster_id": "50cb84588446",
-      "fetched_at": "2026-12-31T18:04:44Z",
-      "id": "50cb8458844607e3f46e",
-      "image_url": "",
+      "description": "I spent a year tweeting about JavaScript, TypeScript and React. Crickets. Then I watched JSConf Iceland from home, wrote up Dan Abramov’s React Suspense demo and Dan shared it. Was that luck? Gergely Orosz (@GergelyOrosz) (",
+      "event_cluster_id": "c66c256b9743",
+      "fetched_at": "2027-01-01T03:58:51Z",
+      "id": "c66c256b97437811cd1a",
+      "image_url": "https://i.ytimg.com/vi/yqnEXp6Zsi0/maxresdefault.jpg",
       "is_breaking": false,
-      "is_long_read": false,
+      "is_long_read": true,
       "is_must_read": false,
-      "published_at": "2026-12-29T22:48:16Z",
-      "research_track": "medical_neuroimaging",
-      "score": 14,
-      "score_reasons": [
-        "medium source",
-        "published within 48 hours",
-        "major-event keyword: model, acquisition",
-        "technical relevance: foundation model",
-        "startup/product signal: acquisition"
-      ],
-      "section": "medical_neuroimaging",
-      "source_category": "research",
-      "source_id": "arxiv_medical_neuro",
-      "source_name": "arXiv - Medical AI and Neuroimaging",
-      "title": "AnyReID: Unlock Powerful Representations with Foundation Model Adaptation for Generalizable Re-Identification on Unseen Categories",
-      "url": "https://arxiv.org/abs/2612.47441v1"
-    },
-    {
-      "also_covered_by": [],
-      "authors": [],
-      "canonical_url": "https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective",
-      "cluster_sources": [
-        "Simon Willison"
-      ],
-      "description": "From December 1st to 25th I published a short daily video illustrating one of the features that we added to the Datasette ecosystem of tools over the course of 2026. I recorded 22 of these videos and Alex Garcia made the other 3. Here's a..",
-      "event_cluster_id": "b43fb694a889",
-      "fetched_at": "2026-12-30T17:57:30Z",
-      "id": "b43fb694a8894f0715bc",
-      "image_url": "https://static.simonwillison.net/static/2026/datasette-advent-grid.webp",
-      "is_breaking": false,
-      "is_long_read": false,
-      "is_must_read": false,
-      "published_at": "2026-12-29T20:24:35Z",
+      "published_at": "2026-12-31T21:37:40Z",
       "research_track": "",
       "score": 13,
       "score_reasons": [
-        "critical source",
-        "published within 24 hours"
+        "high source",
+        "published within 24 hours",
+        "long-read source"
       ],
-      "section": "ai_engineering",
-      "source_category": "engineering",
-      "source_id": "simon_willison",
-      "source_name": "Simon Willison",
-      "title": "Datasette video advent calendar retrospective",
-      "url": "https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective"
+      "section": "long_reads",
+      "source_category": "long-read",
+      "source_id": "latent_space",
+      "source_name": "Latent Space",
+      "title": "Creating Luck and Latent Space ft Gergely Orosz and 2026 Greatest Hits (Year in Review)",
+      "url": "https://latent.space/p/2026-recap"
     },
     {
       "also_covered_by": [],
@@ -978,83 +964,22 @@
       "url": "https://www.technologyreview.com/2026/12/30/1153957/climate-good-news-bad-news-2026"
     },
     {
-      "also_covered_by": [],
       "authors": [
         "Connie Loizos"
       ],
-      "canonical_url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture",
+      "canonical_url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange",
       "cluster_sources": [
         "TechCrunch AI"
       ],
-      "description": "If you think anything is private anymore, ask Alexandr Wang how his day is going.",
-      "event_cluster_id": "307960b2b700",
-      "fetched_at": "2026-12-30T03:42:14Z",
-      "id": "307960b2b7004a7526bd",
+      "description": "AI may be coming up with ideas of its own now, including a strange new kind of math.",
+      "event_cluster_id": "0a9da094656c",
+      "fetched_at": "2027-01-01T03:58:51Z",
+      "id": "0a9da094656c9387d1cc",
       "image_url": "",
       "is_breaking": false,
       "is_long_read": false,
       "is_must_read": false,
-      "published_at": "2026-12-30T00:02:26Z",
-      "research_track": "",
-      "score": 12,
-      "score_reasons": [
-        "high source",
-        "published within 6 hours"
-      ],
-      "section": "ai_engineering",
-      "source_category": "industry",
-      "source_id": "techcrunch_ai",
-      "source_name": "TechCrunch AI",
-      "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
-      "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture"
-    },
-    {
-      "also_covered_by": [],
-      "authors": [],
-      "canonical_url": "https://pytorch.org/blog/faster-muse-spark-open-decoding-on-amd-mi350x-with-tlx-kernels",
-      "cluster_sources": [
-        "PyTorch Blog"
-      ],
-      "description": "",
-      "event_cluster_id": "8d6b8c10f4c7",
-      "fetched_at": "2026-12-30T17:57:30Z",
-      "id": "8d6b8c10f4c7276ab36e",
-      "image_url": "",
-      "is_breaking": false,
-      "is_long_read": false,
-      "is_must_read": false,
-      "published_at": "2026-12-30T00:00:00Z",
-      "research_track": "",
-      "score": 11,
-      "score_reasons": [
-        "high source",
-        "published within 24 hours"
-      ],
-      "section": "ai_engineering",
-      "source_category": "engineering",
-      "source_id": "pytorch_blog",
-      "source_name": "PyTorch Blog",
-      "title": "Faster Muse Spark Open decoding on AMD MI350X with TLX kernels",
-      "url": "https://pytorch.org/blog/faster-muse-spark-open-decoding-on-amd-mi350x-with-tlx-kernels"
-    },
-    {
-      "also_covered_by": [],
-      "authors": [
-        "Kate Park"
-      ],
-      "canonical_url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars",
-      "cluster_sources": [
-        "TechCrunch AI"
-      ],
-      "description": "XPeng founder and CEO He Xiaopeng told TechCrunch that he expects the company’s humanoid robotics business to generate more profit than its automotive business within three to four years.",
-      "event_cluster_id": "05ae997afa85",
-      "fetched_at": "2026-12-30T17:57:30Z",
-      "id": "05ae997afa8534001ef9",
-      "image_url": "",
-      "is_breaking": false,
-      "is_long_read": false,
-      "is_must_read": false,
-      "published_at": "2026-12-29T20:15:00Z",
+      "published_at": "2026-12-31T19:27:58Z",
       "research_track": "",
       "score": 11,
       "score_reasons": [
@@ -1065,18 +990,18 @@
       "source_category": "industry",
       "source_id": "techcrunch_ai",
       "source_name": "TechCrunch AI",
-      "title": "XPeng CEO says humanoid robots could become more profitable than its cars",
-      "url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars"
+      "title": "AI is coming up with math that even experts find strange",
+      "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange"
     }
   ],
   "date_label": "Friday, January 1, 2027",
-  "generated_at": "2026-12-31T18:04:44Z",
+  "generated_at": "2027-01-01T03:58:51Z",
   "summary": {
-    "duplicates_removed": 0,
-    "failed_sources": 0,
-    "fetched_items": 206,
-    "retained_items": 32,
-    "successful_sources": 21
+    "duplicates_removed": 1,
+    "failed_sources": 1,
+    "fetched_items": 203,
+    "retained_items": 30,
+    "successful_sources": 20
   },
   "timezone": "Asia/Bangkok"
 }
